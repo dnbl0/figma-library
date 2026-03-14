@@ -75,15 +75,10 @@ const config: Config = {
         src: 'img/logo.svg',
       },
       items: [
+        {to: '/', label: 'Home', position: 'left'},
         {to: '/brands', label: 'Brands', position: 'left'},
-        {to: '/tmca/lexus', label: 'TMCA · Lexus', position: 'left'},
-        {to: '/tmca/toyota', label: 'TMCA · Toyota', position: 'left'},
-        {to: '/docs/getting-started/value-of-a-design-system', label: 'Getting Started', position: 'left'},
-        {to: '/docs/foundations', label: 'Foundations', position: 'left'},
-        {to: '/docs/components', label: 'Components', position: 'left'},
-        {to: '/docs/layouts', label: 'Layouts', position: 'left'},
-        {to: '/docs/compositions', label: 'Compositions', position: 'left'},
-        {to: '/docs/resources-tools', label: 'Resources & Tools', position: 'left'},
+        {to: '/docs/intro', label: 'Docs', position: 'left'},
+        {to: '/docs/resources-tools', label: 'Resources', position: 'left'},
         {
           href: 'https://github.com/',
           label: 'GitHub',
@@ -103,7 +98,7 @@ const config: Config = {
             },
             {
               label: 'Getting Started',
-              to: '/docs/getting-started/value-of-a-design-system',
+              to: '/docs/getting-started',
             },
             {
               label: 'Foundations',

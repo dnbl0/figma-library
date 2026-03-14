@@ -1,0 +1,11 @@
+{
+  "label": "Composition reference",
+  "collapsed": true,
+  "collapsible": true,
+  "link": {
+    "type": "generated-index",
+    "title": "Composition reference",
+    "description": "One page per composition with preview and implementation metadata.",
+    "slug": "/compositions/reference"
+  }
+}

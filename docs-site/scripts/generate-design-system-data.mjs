@@ -11,7 +11,11 @@ const sourceGroups = [
 ];
 
 const outputDir = path.join(siteRoot, 'src', 'generated', 'design-system');
-const componentDocsDir = path.join(siteRoot, 'docs', 'components', 'catalog');
+const sectionDocsDirByGroup = {
+  components: path.join(siteRoot, 'docs', 'components', 'catalog'),
+  layouts: path.join(siteRoot, 'docs', 'layouts', 'catalog'),
+  compositions: path.join(siteRoot, 'docs', 'compositions', 'catalog'),
+};
 const tokensJsonPath = path.join(repoRoot, 'data', 'tokens.json');
 const brandsManifestPath = path.join(repoRoot, 'data', 'brands.manifest.json');
 
@@ -89,21 +93,26 @@ function collectComponents() {
 
   records.sort((a, b) => a.group.localeCompare(b.group) || a.name.localeCompare(b.name));
 
-  const componentSlugCounts = new Map();
+  const slugCountsByGroup = new Map();
   for (const record of records) {
-    if (record.group !== 'components') {
+    if (!sectionDocsDirByGroup[record.group]) {
       record.docSlug = null;
       record.docPath = null;
       continue;
     }
 
+    if (!slugCountsByGroup.has(record.group)) {
+      slugCountsByGroup.set(record.group, new Map());
+    }
+
+    const counts = slugCountsByGroup.get(record.group);
     const baseSlug = slugifyName(record.name);
-    const next = (componentSlugCounts.get(baseSlug) || 0) + 1;
-    componentSlugCounts.set(baseSlug, next);
+    const next = (counts.get(baseSlug) || 0) + 1;
+    counts.set(baseSlug, next);
     const docSlug = next === 1 ? baseSlug : `${baseSlug}-${next}`;
 
     record.docSlug = docSlug;
-    record.docPath = `/docs/components/${docSlug}`;
+    record.docPath = `/docs/${record.group}/${docSlug}`;
   }
 
   return records;
@@ -183,38 +192,53 @@ function writeRenderableRegistry(components) {
   fs.writeFileSync(path.join(outputDir, 'renderables.tsx'), lines.join('\n'));
 }
 
-function writeComponentDocs(components) {
-  ensureDir(componentDocsDir);
+function writeGroupDocs(components, groupKey) {
+  const docsDir = sectionDocsDirByGroup[groupKey];
+  if (!docsDir) return;
 
-  for (const entry of fs.readdirSync(componentDocsDir, {withFileTypes: true})) {
+  ensureDir(docsDir);
+
+  for (const entry of fs.readdirSync(docsDir, {withFileTypes: true})) {
     if (entry.isFile() && entry.name.endsWith('.mdx')) {
-      fs.unlinkSync(path.join(componentDocsDir, entry.name));
+      fs.unlinkSync(path.join(docsDir, entry.name));
     }
   }
 
+  const titleMap = {
+    components: 'Component reference',
+    layouts: 'Layout reference',
+    compositions: 'Composition reference',
+  };
+
+  const singularMap = {
+    components: 'component',
+    layouts: 'layout',
+    compositions: 'composition',
+  };
+
   const categoryMeta = {
-    label: 'Component reference',
+    label: titleMap[groupKey],
     collapsed: true,
     collapsible: true,
     link: {
       type: 'generated-index',
-      title: 'Component reference',
-      description: 'One page per component with preview and implementation metadata.',
-      slug: '/components/reference',
+      title: titleMap[groupKey],
+      description: `One page per ${singularMap[groupKey]} with preview and implementation metadata.`,
+      slug: `/${groupKey}/reference`,
     },
   };
 
-  fs.writeFileSync(path.join(componentDocsDir, '_category_.json'), JSON.stringify(categoryMeta, null, 2));
+  fs.writeFileSync(path.join(docsDir, '_category_.json'), JSON.stringify(categoryMeta, null, 2));
 
-  const componentItems = components
-    .filter((c) => c.group === 'components' && c.docSlug)
+  const items = components
+    .filter((c) => c.group === groupKey && c.docSlug)
     .sort((a, b) => a.name.localeCompare(b.name));
 
-  for (const c of componentItems) {
+  for (const c of items) {
     const frontmatter = [
       '---',
       `title: ${JSON.stringify(c.name)}`,
-      `slug: ${JSON.stringify(`/components/${c.docSlug}`)}`,
+      `slug: ${JSON.stringify(`/${groupKey}/${c.docSlug}`)}`,
       '---',
       '',
     ];
@@ -226,7 +250,7 @@ function writeComponentDocs(components) {
       '',
     ];
 
-    fs.writeFileSync(path.join(componentDocsDir, `${c.docSlug}.mdx`), [...frontmatter, ...body].join('\n'));
+    fs.writeFileSync(path.join(docsDir, `${c.docSlug}.mdx`), [...frontmatter, ...body].join('\n'));
   }
 }
 
@@ -249,7 +273,9 @@ function main() {
   fs.writeFileSync(path.join(outputDir, 'tokens.json'), JSON.stringify(tokens, null, 2));
   fs.writeFileSync(path.join(outputDir, 'brands.manifest.json'), JSON.stringify(brandsManifest, null, 2));
   writeRenderableRegistry(components);
-  writeComponentDocs(components);
+  writeGroupDocs(components, 'components');
+  writeGroupDocs(components, 'layouts');
+  writeGroupDocs(components, 'compositions');
 
   const summary = {
     generatedAt: new Date().toISOString(),

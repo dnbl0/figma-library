@@ -245,6 +245,13 @@ export function ComponentDocPage({componentKey}: {componentKey: string}): React.
     return <p>Component metadata is currently unavailable for <code>{componentKey}</code>.</p>;
   }
 
+  const docsBase = `/docs/${item.group}/${item.docSlug ?? ''}`;
+  const catalogLabel = item.group === 'components'
+    ? 'component catalog'
+    : item.group === 'layouts'
+      ? 'layout catalog'
+      : 'composition catalog';
+
   const propRows = useMemo(() => buildPropRows(item), [item]);
 
   return (
@@ -422,13 +429,13 @@ export function ComponentDocPage({componentKey}: {componentKey: string}): React.
       </div>
 
       <p className={styles.linkRow}>
-        <Link to={`/docs/components/${item.docSlug ?? ''}?tab=design`}>Design</Link>
+        <Link to={`${docsBase}?tab=design`}>Design</Link>
         {' · '}
-        <Link to={`/docs/components/${item.docSlug ?? ''}?tab=accessibility`}>Accessibility</Link>
+        <Link to={`${docsBase}?tab=accessibility`}>Accessibility</Link>
         {' · '}
-        <Link to={`/docs/components/${item.docSlug ?? ''}?tab=code`}>Code</Link>
+        <Link to={`${docsBase}?tab=code`}>Code</Link>
         {' · '}
-        <Link to="/design-system/components">Back to component catalog</Link>
+        <Link to={`/docs/${item.group}`}>Back to {catalogLabel}</Link>
       </p>
     </div>
   );

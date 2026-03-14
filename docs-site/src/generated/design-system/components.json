@@ -2501,8 +2501,8 @@
     "renderable": true,
     "sourceLines": 12,
     "cssVarRefs": 0,
-    "docSlug": null,
-    "docPath": null
+    "docSlug": "old",
+    "docPath": "/docs/compositions/old"
   },
   {
     "key": "compositions/↳  Documentation template",
@@ -2516,8 +2516,8 @@
     "renderable": true,
     "sourceLines": 12,
     "cssVarRefs": 0,
-    "docSlug": null,
-    "docPath": null
+    "docSlug": "documentation-template",
+    "docPath": "/docs/compositions/documentation-template"
   },
   {
     "key": "compositions/↳ Values",
@@ -2531,8 +2531,8 @@
     "renderable": true,
     "sourceLines": 12,
     "cssVarRefs": 0,
-    "docSlug": null,
-    "docPath": null
+    "docSlug": "values",
+    "docPath": "/docs/compositions/values"
   },
   {
     "key": "compositions/Accordion 🟢",
@@ -2546,8 +2546,8 @@
     "renderable": true,
     "sourceLines": 12,
     "cssVarRefs": 0,
-    "docSlug": null,
-    "docPath": null
+    "docSlug": "accordion",
+    "docPath": "/docs/compositions/accordion"
   },
   {
     "key": "compositions/AdvancedCheckbox",
@@ -2561,8 +2561,8 @@
     "renderable": true,
     "sourceLines": 20,
     "cssVarRefs": 0,
-    "docSlug": null,
-    "docPath": null
+    "docSlug": "advancedcheckbox",
+    "docPath": "/docs/compositions/advancedcheckbox"
   },
   {
     "key": "compositions/AdvancedRadio",
@@ -2576,8 +2576,8 @@
     "renderable": true,
     "sourceLines": 20,
     "cssVarRefs": 0,
-    "docSlug": null,
-    "docPath": null
+    "docSlug": "advancedradio",
+    "docPath": "/docs/compositions/advancedradio"
   },
   {
     "key": "compositions/Alert 🟢",
@@ -2591,8 +2591,8 @@
     "renderable": true,
     "sourceLines": 12,
     "cssVarRefs": 38,
-    "docSlug": null,
-    "docPath": null
+    "docSlug": "alert",
+    "docPath": "/docs/compositions/alert"
   },
   {
     "key": "compositions/Autocomplete 🟢",
@@ -2606,8 +2606,8 @@
     "renderable": true,
     "sourceLines": 12,
     "cssVarRefs": 0,
-    "docSlug": null,
-    "docPath": null
+    "docSlug": "autocomplete",
+    "docPath": "/docs/compositions/autocomplete"
   },
   {
     "key": "compositions/Bar Graph 🟢",
@@ -2621,8 +2621,8 @@
     "renderable": true,
     "sourceLines": 12,
     "cssVarRefs": 2,
-    "docSlug": null,
-    "docPath": null
+    "docSlug": "bar-graph",
+    "docPath": "/docs/compositions/bar-graph"
   },
   {
     "key": "compositions/Breadcrumbs, sticky nav, secondary nav (WIP)",
@@ -2636,8 +2636,8 @@
     "renderable": true,
     "sourceLines": 12,
     "cssVarRefs": 20,
-    "docSlug": null,
-    "docPath": null
+    "docSlug": "breadcrumbs-sticky-nav-secondary-nav-wip",
+    "docPath": "/docs/compositions/breadcrumbs-sticky-nav-secondary-nav-wip"
   },
   {
     "key": "compositions/Button  (docs change requred)🔴",
@@ -2651,8 +2651,8 @@
     "renderable": true,
     "sourceLines": 12,
     "cssVarRefs": 0,
-    "docSlug": null,
-    "docPath": null
+    "docSlug": "button-docs-change-requred",
+    "docPath": "/docs/compositions/button-docs-change-requred"
   },
   {
     "key": "compositions/ButtonGroup",
@@ -2666,8 +2666,8 @@
     "renderable": true,
     "sourceLines": 20,
     "cssVarRefs": 0,
-    "docSlug": null,
-    "docPath": null
+    "docSlug": "buttongroup",
+    "docPath": "/docs/compositions/buttongroup"
   },
   {
     "key": "compositions/Car Card",
@@ -2681,8 +2681,8 @@
     "renderable": true,
     "sourceLines": 12,
     "cssVarRefs": 0,
-    "docSlug": null,
-    "docPath": null
+    "docSlug": "car-card",
+    "docPath": "/docs/compositions/car-card"
   },
   {
     "key": "compositions/CarCard",
@@ -2696,8 +2696,8 @@
     "renderable": true,
     "sourceLines": 20,
     "cssVarRefs": 0,
-    "docSlug": null,
-    "docPath": null
+    "docSlug": "carcard",
+    "docPath": "/docs/compositions/carcard"
   },
   {
     "key": "compositions/Card table ",
@@ -2711,8 +2711,8 @@
     "renderable": true,
     "sourceLines": 12,
     "cssVarRefs": 0,
-    "docSlug": null,
-    "docPath": null
+    "docSlug": "card-table",
+    "docPath": "/docs/compositions/card-table"
   },
   {
     "key": "compositions/Card with header ",
@@ -2726,8 +2726,8 @@
     "renderable": true,
     "sourceLines": 12,
     "cssVarRefs": 0,
-    "docSlug": null,
-    "docPath": null
+    "docSlug": "card-with-header",
+    "docPath": "/docs/compositions/card-with-header"
   },
   {
     "key": "compositions/CardWithHeader",
@@ -2741,8 +2741,8 @@
     "renderable": true,
     "sourceLines": 20,
     "cssVarRefs": 0,
-    "docSlug": null,
-    "docPath": null
+    "docSlug": "cardwithheader",
+    "docPath": "/docs/compositions/cardwithheader"
   },
   {
     "key": "compositions/Carousel",
@@ -2756,8 +2756,8 @@
     "renderable": true,
     "sourceLines": 20,
     "cssVarRefs": 3,
-    "docSlug": null,
-    "docPath": null
+    "docSlug": "carousel",
+    "docPath": "/docs/compositions/carousel"
   },
   {
     "key": "compositions/Carousel (copy from GX) Docu needs updating",
@@ -2771,8 +2771,8 @@
     "renderable": true,
     "sourceLines": 12,
     "cssVarRefs": 3,
-    "docSlug": null,
-    "docPath": null
+    "docSlug": "carousel-copy-from-gx-docu-needs-updating",
+    "docPath": "/docs/compositions/carousel-copy-from-gx-docu-needs-updating"
   },
   {
     "key": "compositions/CarouselWithCards",
@@ -2786,8 +2786,8 @@
     "renderable": true,
     "sourceLines": 20,
     "cssVarRefs": 3,
-    "docSlug": null,
-    "docPath": null
+    "docSlug": "carouselwithcards",
+    "docPath": "/docs/compositions/carouselwithcards"
   },
   {
     "key": "compositions/Checkbox & Radio 🟢",
@@ -2801,8 +2801,8 @@
     "renderable": true,
     "sourceLines": 12,
     "cssVarRefs": 20,
-    "docSlug": null,
-    "docPath": null
+    "docSlug": "checkbox-radio",
+    "docPath": "/docs/compositions/checkbox-radio"
   },
   {
     "key": "compositions/Chip 🟠(DEV PRE-CHECKED)",
@@ -2816,8 +2816,8 @@
     "renderable": true,
     "sourceLines": 12,
     "cssVarRefs": 39,
-    "docSlug": null,
-    "docPath": null
+    "docSlug": "chip-dev-pre-checked",
+    "docPath": "/docs/compositions/chip-dev-pre-checked"
   },
   {
     "key": "compositions/Colour (Reference)",
@@ -2831,8 +2831,8 @@
     "renderable": true,
     "sourceLines": 12,
     "cssVarRefs": 2,
-    "docSlug": null,
-    "docPath": null
+    "docSlug": "colour-reference",
+    "docPath": "/docs/compositions/colour-reference"
   },
   {
     "key": "compositions/Content layouts",
@@ -2846,8 +2846,8 @@
     "renderable": true,
     "sourceLines": 12,
     "cssVarRefs": 7,
-    "docSlug": null,
-    "docPath": null
+    "docSlug": "content-layouts",
+    "docPath": "/docs/compositions/content-layouts"
   },
   {
     "key": "compositions/CookieConsent",
@@ -2861,8 +2861,8 @@
     "renderable": true,
     "sourceLines": 20,
     "cssVarRefs": 0,
-    "docSlug": null,
-    "docPath": null
+    "docSlug": "cookieconsent",
+    "docPath": "/docs/compositions/cookieconsent"
   },
   {
     "key": "compositions/Date Picker",
@@ -2876,8 +2876,8 @@
     "renderable": true,
     "sourceLines": 12,
     "cssVarRefs": 0,
-    "docSlug": null,
-    "docPath": null
+    "docSlug": "date-picker",
+    "docPath": "/docs/compositions/date-picker"
   },
   {
     "key": "compositions/Decorative Text, Decorative Car Card ",
@@ -2891,8 +2891,8 @@
     "renderable": true,
     "sourceLines": 12,
     "cssVarRefs": 0,
-    "docSlug": null,
-    "docPath": null
+    "docSlug": "decorative-text-decorative-car-card",
+    "docPath": "/docs/compositions/decorative-text-decorative-car-card"
   },
   {
     "key": "compositions/Disclaimer [Sitecore]",
@@ -2906,8 +2906,8 @@
     "renderable": true,
     "sourceLines": 12,
     "cssVarRefs": 0,
-    "docSlug": null,
-    "docPath": null
+    "docSlug": "disclaimer-sitecore",
+    "docPath": "/docs/compositions/disclaimer-sitecore"
   },
   {
     "key": "compositions/Discovery",
@@ -2921,8 +2921,8 @@
     "renderable": true,
     "sourceLines": 12,
     "cssVarRefs": 0,
-    "docSlug": null,
-    "docPath": null
+    "docSlug": "discovery",
+    "docPath": "/docs/compositions/discovery"
   },
   {
     "key": "compositions/Divider 🟢",
@@ -2936,8 +2936,8 @@
     "renderable": true,
     "sourceLines": 12,
     "cssVarRefs": 0,
-    "docSlug": null,
-    "docPath": null
+    "docSlug": "divider",
+    "docPath": "/docs/compositions/divider"
   },
   {
     "key": "compositions/Dot stack",
@@ -2951,8 +2951,8 @@
     "renderable": true,
     "sourceLines": 12,
     "cssVarRefs": 3,
-    "docSlug": null,
-    "docPath": null
+    "docSlug": "dot-stack",
+    "docPath": "/docs/compositions/dot-stack"
   },
   {
     "key": "compositions/Filter Slide",
@@ -2966,8 +2966,8 @@
     "renderable": true,
     "sourceLines": 12,
     "cssVarRefs": 0,
-    "docSlug": null,
-    "docPath": null
+    "docSlug": "filter-slide",
+    "docPath": "/docs/compositions/filter-slide"
   },
   {
     "key": "compositions/FilterSlide",
@@ -2981,8 +2981,8 @@
     "renderable": true,
     "sourceLines": 20,
     "cssVarRefs": 0,
-    "docSlug": null,
-    "docPath": null
+    "docSlug": "filterslide",
+    "docPath": "/docs/compositions/filterslide"
   },
   {
     "key": "compositions/Focus Outline 🟢",
@@ -2996,8 +2996,8 @@
     "renderable": true,
     "sourceLines": 12,
     "cssVarRefs": 1,
-    "docSlug": null,
-    "docPath": null
+    "docSlug": "focus-outline",
+    "docPath": "/docs/compositions/focus-outline"
   },
   {
     "key": "compositions/Form Section",
@@ -3011,8 +3011,8 @@
     "renderable": true,
     "sourceLines": 12,
     "cssVarRefs": 5,
-    "docSlug": null,
-    "docPath": null
+    "docSlug": "form-section",
+    "docPath": "/docs/compositions/form-section"
   },
   {
     "key": "compositions/Form Typography (NO DOC) - under form section right now",
@@ -3026,8 +3026,8 @@
     "renderable": true,
     "sourceLines": 12,
     "cssVarRefs": 0,
-    "docSlug": null,
-    "docPath": null
+    "docSlug": "form-typography-no-doc-under-form-section-right-now",
+    "docPath": "/docs/compositions/form-typography-no-doc-under-form-section-right-now"
   },
   {
     "key": "compositions/Generic Tile ",
@@ -3041,8 +3041,8 @@
     "renderable": true,
     "sourceLines": 12,
     "cssVarRefs": 0,
-    "docSlug": null,
-    "docPath": null
+    "docSlug": "generic-tile",
+    "docPath": "/docs/compositions/generic-tile"
   },
   {
     "key": "compositions/GenericTile",
@@ -3056,8 +3056,8 @@
     "renderable": true,
     "sourceLines": 20,
     "cssVarRefs": 0,
-    "docSlug": null,
-    "docPath": null
+    "docSlug": "generictile",
+    "docPath": "/docs/compositions/generictile"
   },
   {
     "key": "compositions/Global Footer, Footer",
@@ -3071,8 +3071,8 @@
     "renderable": true,
     "sourceLines": 12,
     "cssVarRefs": 2,
-    "docSlug": null,
-    "docPath": null
+    "docSlug": "global-footer-footer",
+    "docPath": "/docs/compositions/global-footer-footer"
   },
   {
     "key": "compositions/Global Menu (current components)",
@@ -3086,8 +3086,8 @@
     "renderable": true,
     "sourceLines": 12,
     "cssVarRefs": 2,
-    "docSlug": null,
-    "docPath": null
+    "docSlug": "global-menu-current-components",
+    "docPath": "/docs/compositions/global-menu-current-components"
   },
   {
     "key": "compositions/Global Menu (WIP)",
@@ -3101,8 +3101,8 @@
     "renderable": true,
     "sourceLines": 12,
     "cssVarRefs": 0,
-    "docSlug": null,
-    "docPath": null
+    "docSlug": "global-menu-wip",
+    "docPath": "/docs/compositions/global-menu-wip"
   },
   {
     "key": "compositions/Global Nav ",
@@ -3116,8 +3116,8 @@
     "renderable": true,
     "sourceLines": 12,
     "cssVarRefs": 0,
-    "docSlug": null,
-    "docPath": null
+    "docSlug": "global-nav",
+    "docPath": "/docs/compositions/global-nav"
   },
   {
     "key": "compositions/Graveyard",
@@ -3131,8 +3131,8 @@
     "renderable": true,
     "sourceLines": 12,
     "cssVarRefs": 0,
-    "docSlug": null,
-    "docPath": null
+    "docSlug": "graveyard",
+    "docPath": "/docs/compositions/graveyard"
   },
   {
     "key": "compositions/Grid (copy from GX)",
@@ -3146,8 +3146,8 @@
     "renderable": true,
     "sourceLines": 12,
     "cssVarRefs": 1,
-    "docSlug": null,
-    "docPath": null
+    "docSlug": "grid-copy-from-gx",
+    "docPath": "/docs/compositions/grid-copy-from-gx"
   },
   {
     "key": "compositions/GridWithCards",
@@ -3161,8 +3161,8 @@
     "renderable": true,
     "sourceLines": 20,
     "cssVarRefs": 0,
-    "docSlug": null,
-    "docPath": null
+    "docSlug": "gridwithcards",
+    "docPath": "/docs/compositions/gridwithcards"
   },
   {
     "key": "compositions/Gx components",
@@ -3176,8 +3176,8 @@
     "renderable": true,
     "sourceLines": 12,
     "cssVarRefs": 2,
-    "docSlug": null,
-    "docPath": null
+    "docSlug": "gx-components",
+    "docPath": "/docs/compositions/gx-components"
   },
   {
     "key": "compositions/Heading and Text 🟢",
@@ -3191,8 +3191,8 @@
     "renderable": true,
     "sourceLines": 12,
     "cssVarRefs": 1,
-    "docSlug": null,
-    "docPath": null
+    "docSlug": "heading-and-text",
+    "docPath": "/docs/compositions/heading-and-text"
   },
   {
     "key": "compositions/HeadingAndText",
@@ -3206,8 +3206,8 @@
     "renderable": true,
     "sourceLines": 20,
     "cssVarRefs": 0,
-    "docSlug": null,
-    "docPath": null
+    "docSlug": "headingandtext",
+    "docPath": "/docs/compositions/headingandtext"
   },
   {
     "key": "compositions/Headless but not LK components",
@@ -3221,8 +3221,8 @@
     "renderable": true,
     "sourceLines": 12,
     "cssVarRefs": 2,
-    "docSlug": null,
-    "docPath": null
+    "docSlug": "headless-but-not-lk-components",
+    "docPath": "/docs/compositions/headless-but-not-lk-components"
   },
   {
     "key": "compositions/Hero",
@@ -3236,8 +3236,8 @@
     "renderable": true,
     "sourceLines": 20,
     "cssVarRefs": 6,
-    "docSlug": null,
-    "docPath": null
+    "docSlug": "hero",
+    "docPath": "/docs/compositions/hero"
   },
   {
     "key": "compositions/Horizontal Scroll Control (in dev) [don't need anymore]",
@@ -3251,8 +3251,8 @@
     "renderable": true,
     "sourceLines": 12,
     "cssVarRefs": 0,
-    "docSlug": null,
-    "docPath": null
+    "docSlug": "horizontal-scroll-control-in-dev-don-t-need-anymore",
+    "docPath": "/docs/compositions/horizontal-scroll-control-in-dev-don-t-need-anymore"
   },
   {
     "key": "compositions/Icon Button",
@@ -3266,8 +3266,8 @@
     "renderable": true,
     "sourceLines": 12,
     "cssVarRefs": 0,
-    "docSlug": null,
-    "docPath": null
+    "docSlug": "icon-button",
+    "docPath": "/docs/compositions/icon-button"
   },
   {
     "key": "compositions/Icon Link 🟢",
@@ -3281,8 +3281,8 @@
     "renderable": true,
     "sourceLines": 12,
     "cssVarRefs": 1,
-    "docSlug": null,
-    "docPath": null
+    "docSlug": "icon-link",
+    "docPath": "/docs/compositions/icon-link"
   },
   {
     "key": "compositions/Icons",
@@ -3296,8 +3296,8 @@
     "renderable": true,
     "sourceLines": 12,
     "cssVarRefs": 0,
-    "docSlug": null,
-    "docPath": null
+    "docSlug": "icons",
+    "docPath": "/docs/compositions/icons"
   },
   {
     "key": "compositions/Image 🟢",
@@ -3311,8 +3311,8 @@
     "renderable": true,
     "sourceLines": 12,
     "cssVarRefs": 3,
-    "docSlug": null,
-    "docPath": null
+    "docSlug": "image",
+    "docPath": "/docs/compositions/image"
   },
   {
     "key": "compositions/Item Switcher",
@@ -3326,8 +3326,8 @@
     "renderable": true,
     "sourceLines": 12,
     "cssVarRefs": 0,
-    "docSlug": null,
-    "docPath": null
+    "docSlug": "item-switcher",
+    "docPath": "/docs/compositions/item-switcher"
   },
   {
     "key": "compositions/Labels and Values 🟢",
@@ -3341,8 +3341,8 @@
     "renderable": true,
     "sourceLines": 12,
     "cssVarRefs": 0,
-    "docSlug": null,
-    "docPath": null
+    "docSlug": "labels-and-values",
+    "docPath": "/docs/compositions/labels-and-values"
   },
   {
     "key": "compositions/Layout (container and section) to delete",
@@ -3356,8 +3356,8 @@
     "renderable": true,
     "sourceLines": 12,
     "cssVarRefs": 7,
-    "docSlug": null,
-    "docPath": null
+    "docSlug": "layout-container-and-section-to-delete",
+    "docPath": "/docs/compositions/layout-container-and-section-to-delete"
   },
   {
     "key": "compositions/Layouts Content v2 test",
@@ -3371,8 +3371,8 @@
     "renderable": true,
     "sourceLines": 12,
     "cssVarRefs": 7,
-    "docSlug": null,
-    "docPath": null
+    "docSlug": "layouts-content-v2-test",
+    "docPath": "/docs/compositions/layouts-content-v2-test"
   },
   {
     "key": "compositions/Lexus Logos",
@@ -3386,8 +3386,8 @@
     "renderable": true,
     "sourceLines": 12,
     "cssVarRefs": 0,
-    "docSlug": null,
-    "docPath": null
+    "docSlug": "lexus-logos",
+    "docPath": "/docs/compositions/lexus-logos"
   },
   {
     "key": "compositions/Link, Link List",
@@ -3401,8 +3401,8 @@
     "renderable": true,
     "sourceLines": 12,
     "cssVarRefs": 1,
-    "docSlug": null,
-    "docPath": null
+    "docSlug": "link-link-list",
+    "docPath": "/docs/compositions/link-link-list"
   },
   {
     "key": "compositions/LinkList",
@@ -3416,8 +3416,8 @@
     "renderable": true,
     "sourceLines": 20,
     "cssVarRefs": 0,
-    "docSlug": null,
-    "docPath": null
+    "docSlug": "linklist",
+    "docPath": "/docs/compositions/linklist"
   },
   {
     "key": "compositions/Loading Spinner ",
@@ -3431,8 +3431,8 @@
     "renderable": true,
     "sourceLines": 12,
     "cssVarRefs": 0,
-    "docSlug": null,
-    "docPath": null
+    "docSlug": "loading-spinner",
+    "docPath": "/docs/compositions/loading-spinner"
   },
   {
     "key": "compositions/LookupForm",
@@ -3446,8 +3446,8 @@
     "renderable": true,
     "sourceLines": 20,
     "cssVarRefs": 0,
-    "docSlug": null,
-    "docPath": null
+    "docSlug": "lookupform",
+    "docPath": "/docs/compositions/lookupform"
   },
   {
     "key": "compositions/Modal",
@@ -3461,8 +3461,8 @@
     "renderable": true,
     "sourceLines": 12,
     "cssVarRefs": 0,
-    "docSlug": null,
-    "docPath": null
+    "docSlug": "modal",
+    "docPath": "/docs/compositions/modal"
   },
   {
     "key": "compositions/Modal Sheet",
@@ -3476,8 +3476,8 @@
     "renderable": true,
     "sourceLines": 12,
     "cssVarRefs": 4,
-    "docSlug": null,
-    "docPath": null
+    "docSlug": "modal-sheet",
+    "docPath": "/docs/compositions/modal-sheet"
   },
   {
     "key": "compositions/ModalSheet",
@@ -3491,8 +3491,8 @@
     "renderable": true,
     "sourceLines": 20,
     "cssVarRefs": 8,
-    "docSlug": null,
-    "docPath": null
+    "docSlug": "modalsheet",
+    "docPath": "/docs/compositions/modalsheet"
   },
   {
     "key": "compositions/MultiRow",
@@ -3506,8 +3506,8 @@
     "renderable": true,
     "sourceLines": 20,
     "cssVarRefs": 0,
-    "docSlug": null,
-    "docPath": null
+    "docSlug": "multirow",
+    "docPath": "/docs/compositions/multirow"
   },
   {
     "key": "compositions/Page Header 🟢",
@@ -3521,8 +3521,8 @@
     "renderable": true,
     "sourceLines": 12,
     "cssVarRefs": 0,
-    "docSlug": null,
-    "docPath": null
+    "docSlug": "page-header",
+    "docPath": "/docs/compositions/page-header"
   },
   {
     "key": "compositions/PageHeader",
@@ -3536,8 +3536,8 @@
     "renderable": true,
     "sourceLines": 20,
     "cssVarRefs": 0,
-    "docSlug": null,
-    "docPath": null
+    "docSlug": "pageheader",
+    "docPath": "/docs/compositions/pageheader"
   },
   {
     "key": "compositions/Popover (slot is here too)",
@@ -3551,8 +3551,8 @@
     "renderable": true,
     "sourceLines": 12,
     "cssVarRefs": 1,
-    "docSlug": null,
-    "docPath": null
+    "docSlug": "popover-slot-is-here-too",
+    "docPath": "/docs/compositions/popover-slot-is-here-too"
   },
   {
     "key": "compositions/Progress bar",
@@ -3566,8 +3566,8 @@
     "renderable": true,
     "sourceLines": 12,
     "cssVarRefs": 2,
-    "docSlug": null,
-    "docPath": null
+    "docSlug": "progress-bar",
+    "docPath": "/docs/compositions/progress-bar"
   },
   {
     "key": "compositions/Progress Stepper 🟢",
@@ -3581,8 +3581,8 @@
     "renderable": true,
     "sourceLines": 12,
     "cssVarRefs": 1,
-    "docSlug": null,
-    "docPath": null
+    "docSlug": "progress-stepper",
+    "docPath": "/docs/compositions/progress-stepper"
   },
   {
     "key": "compositions/PWABottomNav",
@@ -3596,8 +3596,8 @@
     "renderable": true,
     "sourceLines": 20,
     "cssVarRefs": 0,
-    "docSlug": null,
-    "docPath": null
+    "docSlug": "pwabottomnav",
+    "docPath": "/docs/compositions/pwabottomnav"
   },
   {
     "key": "compositions/Row",
@@ -3611,8 +3611,8 @@
     "renderable": true,
     "sourceLines": 20,
     "cssVarRefs": 0,
-    "docSlug": null,
-    "docPath": null
+    "docSlug": "row",
+    "docPath": "/docs/compositions/row"
   },
   {
     "key": "compositions/Row, cell, multirow, container",
@@ -3626,8 +3626,8 @@
     "renderable": true,
     "sourceLines": 12,
     "cssVarRefs": 5,
-    "docSlug": null,
-    "docPath": null
+    "docSlug": "row-cell-multirow-container",
+    "docPath": "/docs/compositions/row-cell-multirow-container"
   },
   {
     "key": "compositions/Scrollable Container 🟠 (Design input required)",
@@ -3641,8 +3641,8 @@
     "renderable": true,
     "sourceLines": 12,
     "cssVarRefs": 12,
-    "docSlug": null,
-    "docPath": null
+    "docSlug": "scrollable-container-design-input-required",
+    "docPath": "/docs/compositions/scrollable-container-design-input-required"
   },
   {
     "key": "compositions/Search card",
@@ -3656,8 +3656,8 @@
     "renderable": true,
     "sourceLines": 12,
     "cssVarRefs": 0,
-    "docSlug": null,
-    "docPath": null
+    "docSlug": "search-card",
+    "docPath": "/docs/compositions/search-card"
   },
   {
     "key": "compositions/Search Preview Popover",
@@ -3671,8 +3671,8 @@
     "renderable": true,
     "sourceLines": 12,
     "cssVarRefs": 0,
-    "docSlug": null,
-    "docPath": null
+    "docSlug": "search-preview-popover",
+    "docPath": "/docs/compositions/search-preview-popover"
   },
   {
     "key": "compositions/SearchCard",
@@ -3686,8 +3686,8 @@
     "renderable": true,
     "sourceLines": 20,
     "cssVarRefs": 0,
-    "docSlug": null,
-    "docPath": null
+    "docSlug": "searchcard",
+    "docPath": "/docs/compositions/searchcard"
   },
   {
     "key": "compositions/SearchPreviewPopover",
@@ -3701,8 +3701,8 @@
     "renderable": true,
     "sourceLines": 20,
     "cssVarRefs": 0,
-    "docSlug": null,
-    "docPath": null
+    "docSlug": "searchpreviewpopover",
+    "docPath": "/docs/compositions/searchpreviewpopover"
   },
   {
     "key": "compositions/Secondary Nav",
@@ -3716,8 +3716,8 @@
     "renderable": true,
     "sourceLines": 12,
     "cssVarRefs": 20,
-    "docSlug": null,
-    "docPath": null
+    "docSlug": "secondary-nav",
+    "docPath": "/docs/compositions/secondary-nav"
   },
   {
     "key": "compositions/SecondaryNavigationBar",
@@ -3731,8 +3731,8 @@
     "renderable": true,
     "sourceLines": 20,
     "cssVarRefs": 0,
-    "docSlug": null,
-    "docPath": null
+    "docSlug": "secondarynavigationbar",
+    "docPath": "/docs/compositions/secondarynavigationbar"
   },
   {
     "key": "compositions/Section",
@@ -3746,8 +3746,8 @@
     "renderable": true,
     "sourceLines": 12,
     "cssVarRefs": 3,
-    "docSlug": null,
-    "docPath": null
+    "docSlug": "section",
+    "docPath": "/docs/compositions/section"
   },
   {
     "key": "compositions/Select",
@@ -3761,8 +3761,8 @@
     "renderable": true,
     "sourceLines": 12,
     "cssVarRefs": 0,
-    "docSlug": null,
-    "docPath": null
+    "docSlug": "select",
+    "docPath": "/docs/compositions/select"
   },
   {
     "key": "compositions/ShadedRow",
@@ -3776,8 +3776,8 @@
     "renderable": true,
     "sourceLines": 20,
     "cssVarRefs": 0,
-    "docSlug": null,
-    "docPath": null
+    "docSlug": "shadedrow",
+    "docPath": "/docs/compositions/shadedrow"
   },
   {
     "key": "compositions/Skeleton loading",
@@ -3791,8 +3791,8 @@
     "renderable": true,
     "sourceLines": 12,
     "cssVarRefs": 0,
-    "docSlug": null,
-    "docPath": null
+    "docSlug": "skeleton-loading",
+    "docPath": "/docs/compositions/skeleton-loading"
   },
   {
     "key": "compositions/Slide show with hero",
@@ -3806,8 +3806,8 @@
     "renderable": true,
     "sourceLines": 12,
     "cssVarRefs": 0,
-    "docSlug": null,
-    "docPath": null
+    "docSlug": "slide-show-with-hero",
+    "docPath": "/docs/compositions/slide-show-with-hero"
   },
   {
     "key": "compositions/SlideShowWithHero",
@@ -3821,8 +3821,8 @@
     "renderable": true,
     "sourceLines": 20,
     "cssVarRefs": 0,
-    "docSlug": null,
-    "docPath": null
+    "docSlug": "slideshowwithhero",
+    "docPath": "/docs/compositions/slideshowwithhero"
   },
   {
     "key": "compositions/Sticker sheet ",
@@ -3836,8 +3836,8 @@
     "renderable": true,
     "sourceLines": 12,
     "cssVarRefs": 0,
-    "docSlug": null,
-    "docPath": null
+    "docSlug": "sticker-sheet",
+    "docPath": "/docs/compositions/sticker-sheet"
   },
   {
     "key": "compositions/TableOfContent",
@@ -3851,8 +3851,8 @@
     "renderable": true,
     "sourceLines": 20,
     "cssVarRefs": 0,
-    "docSlug": null,
-    "docPath": null
+    "docSlug": "tableofcontent",
+    "docPath": "/docs/compositions/tableofcontent"
   },
   {
     "key": "compositions/Tabs 🟢",
@@ -3866,8 +3866,8 @@
     "renderable": true,
     "sourceLines": 12,
     "cssVarRefs": 1,
-    "docSlug": null,
-    "docPath": null
+    "docSlug": "tabs",
+    "docPath": "/docs/compositions/tabs"
   },
   {
     "key": "compositions/Text area",
@@ -3881,8 +3881,8 @@
     "renderable": true,
     "sourceLines": 12,
     "cssVarRefs": 0,
-    "docSlug": null,
-    "docPath": null
+    "docSlug": "text-area",
+    "docPath": "/docs/compositions/text-area"
   },
   {
     "key": "compositions/Text field ",
@@ -3896,8 +3896,8 @@
     "renderable": true,
     "sourceLines": 12,
     "cssVarRefs": 0,
-    "docSlug": null,
-    "docPath": null
+    "docSlug": "text-field",
+    "docPath": "/docs/compositions/text-field"
   },
   {
     "key": "compositions/Tiles (WIP)",
@@ -3911,8 +3911,8 @@
     "renderable": true,
     "sourceLines": 12,
     "cssVarRefs": 0,
-    "docSlug": null,
-    "docPath": null
+    "docSlug": "tiles-wip",
+    "docPath": "/docs/compositions/tiles-wip"
   },
   {
     "key": "compositions/Tool tip 🟢",
@@ -3926,8 +3926,8 @@
     "renderable": true,
     "sourceLines": 12,
     "cssVarRefs": 5,
-    "docSlug": null,
-    "docPath": null
+    "docSlug": "tool-tip",
+    "docPath": "/docs/compositions/tool-tip"
   },
   {
     "key": "compositions/Tooltip",
@@ -3941,8 +3941,8 @@
     "renderable": true,
     "sourceLines": 20,
     "cssVarRefs": 0,
-    "docSlug": null,
-    "docPath": null
+    "docSlug": "tooltip",
+    "docPath": "/docs/compositions/tooltip"
   },
   {
     "key": "compositions/Top Banner 🟢",
@@ -3956,8 +3956,8 @@
     "renderable": true,
     "sourceLines": 12,
     "cssVarRefs": 2,
-    "docSlug": null,
-    "docPath": null
+    "docSlug": "top-banner",
+    "docPath": "/docs/compositions/top-banner"
   },
   {
     "key": "compositions/Typography",
@@ -3971,8 +3971,8 @@
     "renderable": true,
     "sourceLines": 12,
     "cssVarRefs": 0,
-    "docSlug": null,
-    "docPath": null
+    "docSlug": "typography",
+    "docPath": "/docs/compositions/typography"
   },
   {
     "key": "compositions/Vehicle Placeholder 🟠",
@@ -3986,8 +3986,8 @@
     "renderable": true,
     "sourceLines": 12,
     "cssVarRefs": 0,
-    "docSlug": null,
-    "docPath": null
+    "docSlug": "vehicle-placeholder",
+    "docPath": "/docs/compositions/vehicle-placeholder"
   },
   {
     "key": "compositions/Vertical Scroll 🟢",
@@ -4001,8 +4001,8 @@
     "renderable": true,
     "sourceLines": 12,
     "cssVarRefs": 2,
-    "docSlug": null,
-    "docPath": null
+    "docSlug": "vertical-scroll",
+    "docPath": "/docs/compositions/vertical-scroll"
   },
   {
     "key": "layouts/[Old",
@@ -4016,8 +4016,8 @@
     "renderable": true,
     "sourceLines": 12,
     "cssVarRefs": 0,
-    "docSlug": null,
-    "docPath": null
+    "docSlug": "old",
+    "docPath": "/docs/layouts/old"
   },
   {
     "key": "layouts/↳  Documentation template",
@@ -4031,8 +4031,8 @@
     "renderable": true,
     "sourceLines": 12,
     "cssVarRefs": 0,
-    "docSlug": null,
-    "docPath": null
+    "docSlug": "documentation-template",
+    "docPath": "/docs/layouts/documentation-template"
   },
   {
     "key": "layouts/↳ Values",
@@ -4046,8 +4046,8 @@
     "renderable": true,
     "sourceLines": 12,
     "cssVarRefs": 0,
-    "docSlug": null,
-    "docPath": null
+    "docSlug": "values",
+    "docPath": "/docs/layouts/values"
   },
   {
     "key": "layouts/❖ COMPONENTS",
@@ -4061,8 +4061,8 @@
     "renderable": true,
     "sourceLines": 12,
     "cssVarRefs": 2,
-    "docSlug": null,
-    "docPath": null
+    "docSlug": "components",
+    "docPath": "/docs/layouts/components"
   },
   {
     "key": "layouts/Accordion 🟢",
@@ -4076,8 +4076,8 @@
     "renderable": true,
     "sourceLines": 12,
     "cssVarRefs": 0,
-    "docSlug": null,
-    "docPath": null
+    "docSlug": "accordion",
+    "docPath": "/docs/layouts/accordion"
   },
   {
     "key": "layouts/AccordionGroup",
@@ -4091,8 +4091,8 @@
     "renderable": true,
     "sourceLines": 20,
     "cssVarRefs": 0,
-    "docSlug": null,
-    "docPath": null
+    "docSlug": "accordiongroup",
+    "docPath": "/docs/layouts/accordiongroup"
   },
   {
     "key": "layouts/Alert 🟢",
@@ -4106,8 +4106,8 @@
     "renderable": true,
     "sourceLines": 12,
     "cssVarRefs": 38,
-    "docSlug": null,
-    "docPath": null
+    "docSlug": "alert",
+    "docPath": "/docs/layouts/alert"
   },
   {
     "key": "layouts/AnimateInView",
@@ -4121,8 +4121,8 @@
     "renderable": true,
     "sourceLines": 20,
     "cssVarRefs": 0,
-    "docSlug": null,
-    "docPath": null
+    "docSlug": "animateinview",
+    "docPath": "/docs/layouts/animateinview"
   },
   {
     "key": "layouts/Autocomplete 🟢",
@@ -4136,8 +4136,8 @@
     "renderable": true,
     "sourceLines": 12,
     "cssVarRefs": 0,
-    "docSlug": null,
-    "docPath": null
+    "docSlug": "autocomplete",
+    "docPath": "/docs/layouts/autocomplete"
   },
   {
     "key": "layouts/Bar Graph 🟢",
@@ -4151,8 +4151,8 @@
     "renderable": true,
     "sourceLines": 12,
     "cssVarRefs": 2,
-    "docSlug": null,
-    "docPath": null
+    "docSlug": "bar-graph",
+    "docPath": "/docs/layouts/bar-graph"
   },
   {
     "key": "layouts/Box",
@@ -4166,8 +4166,8 @@
     "renderable": true,
     "sourceLines": 20,
     "cssVarRefs": 0,
-    "docSlug": null,
-    "docPath": null
+    "docSlug": "box",
+    "docPath": "/docs/layouts/box"
   },
   {
     "key": "layouts/Breadcrumbs, sticky nav, secondary nav (WIP)",
@@ -4181,8 +4181,8 @@
     "renderable": true,
     "sourceLines": 12,
     "cssVarRefs": 20,
-    "docSlug": null,
-    "docPath": null
+    "docSlug": "breadcrumbs-sticky-nav-secondary-nav-wip",
+    "docPath": "/docs/layouts/breadcrumbs-sticky-nav-secondary-nav-wip"
   },
   {
     "key": "layouts/Button  (docs change requred)🔴",
@@ -4196,8 +4196,8 @@
     "renderable": true,
     "sourceLines": 12,
     "cssVarRefs": 0,
-    "docSlug": null,
-    "docPath": null
+    "docSlug": "button-docs-change-requred",
+    "docPath": "/docs/layouts/button-docs-change-requred"
   },
   {
     "key": "layouts/Car Card",
@@ -4211,8 +4211,8 @@
     "renderable": true,
     "sourceLines": 12,
     "cssVarRefs": 0,
-    "docSlug": null,
-    "docPath": null
+    "docSlug": "car-card",
+    "docPath": "/docs/layouts/car-card"
   },
   {
     "key": "layouts/Card",
@@ -4226,8 +4226,8 @@
     "renderable": true,
     "sourceLines": 20,
     "cssVarRefs": 1,
-    "docSlug": null,
-    "docPath": null
+    "docSlug": "card",
+    "docPath": "/docs/layouts/card"
   },
   {
     "key": "layouts/Card table ",
@@ -4241,8 +4241,8 @@
     "renderable": true,
     "sourceLines": 12,
     "cssVarRefs": 0,
-    "docSlug": null,
-    "docPath": null
+    "docSlug": "card-table",
+    "docPath": "/docs/layouts/card-table"
   },
   {
     "key": "layouts/Card with header ",
@@ -4256,8 +4256,8 @@
     "renderable": true,
     "sourceLines": 12,
     "cssVarRefs": 0,
-    "docSlug": null,
-    "docPath": null
+    "docSlug": "card-with-header",
+    "docPath": "/docs/layouts/card-with-header"
   },
   {
     "key": "layouts/CardTable",
@@ -4271,8 +4271,8 @@
     "renderable": true,
     "sourceLines": 20,
     "cssVarRefs": 0,
-    "docSlug": null,
-    "docPath": null
+    "docSlug": "cardtable",
+    "docPath": "/docs/layouts/cardtable"
   },
   {
     "key": "layouts/Carousel",
@@ -4286,8 +4286,8 @@
     "renderable": true,
     "sourceLines": 20,
     "cssVarRefs": 3,
-    "docSlug": null,
-    "docPath": null
+    "docSlug": "carousel",
+    "docPath": "/docs/layouts/carousel"
   },
   {
     "key": "layouts/Carousel (copy from GX) Docu needs updating",
@@ -4301,8 +4301,8 @@
     "renderable": true,
     "sourceLines": 12,
     "cssVarRefs": 3,
-    "docSlug": null,
-    "docPath": null
+    "docSlug": "carousel-copy-from-gx-docu-needs-updating",
+    "docPath": "/docs/layouts/carousel-copy-from-gx-docu-needs-updating"
   },
   {
     "key": "layouts/Checkbox & Radio 🟢",
@@ -4316,8 +4316,8 @@
     "renderable": true,
     "sourceLines": 12,
     "cssVarRefs": 20,
-    "docSlug": null,
-    "docPath": null
+    "docSlug": "checkbox-radio",
+    "docPath": "/docs/layouts/checkbox-radio"
   },
   {
     "key": "layouts/Chip 🟠(DEV PRE-CHECKED)",
@@ -4331,8 +4331,8 @@
     "renderable": true,
     "sourceLines": 12,
     "cssVarRefs": 39,
-    "docSlug": null,
-    "docPath": null
+    "docSlug": "chip-dev-pre-checked",
+    "docPath": "/docs/layouts/chip-dev-pre-checked"
   },
   {
     "key": "layouts/Colour (Reference)",
@@ -4346,8 +4346,8 @@
     "renderable": true,
     "sourceLines": 12,
     "cssVarRefs": 2,
-    "docSlug": null,
-    "docPath": null
+    "docSlug": "colour-reference",
+    "docPath": "/docs/layouts/colour-reference"
   },
   {
     "key": "layouts/Container",
@@ -4361,8 +4361,8 @@
     "renderable": true,
     "sourceLines": 20,
     "cssVarRefs": 5,
-    "docSlug": null,
-    "docPath": null
+    "docSlug": "container",
+    "docPath": "/docs/layouts/container"
   },
   {
     "key": "layouts/Content layouts",
@@ -4376,8 +4376,8 @@
     "renderable": true,
     "sourceLines": 12,
     "cssVarRefs": 7,
-    "docSlug": null,
-    "docPath": null
+    "docSlug": "content-layouts",
+    "docPath": "/docs/layouts/content-layouts"
   },
   {
     "key": "layouts/ContentBlock",
@@ -4391,8 +4391,8 @@
     "renderable": true,
     "sourceLines": 20,
     "cssVarRefs": 0,
-    "docSlug": null,
-    "docPath": null
+    "docSlug": "contentblock",
+    "docPath": "/docs/layouts/contentblock"
   },
   {
     "key": "layouts/ContentBlockInnerContainer",
@@ -4406,8 +4406,8 @@
     "renderable": true,
     "sourceLines": 20,
     "cssVarRefs": 0,
-    "docSlug": null,
-    "docPath": null
+    "docSlug": "contentblockinnercontainer",
+    "docPath": "/docs/layouts/contentblockinnercontainer"
   },
   {
     "key": "layouts/Date Picker",
@@ -4421,8 +4421,8 @@
     "renderable": true,
     "sourceLines": 12,
     "cssVarRefs": 0,
-    "docSlug": null,
-    "docPath": null
+    "docSlug": "date-picker",
+    "docPath": "/docs/layouts/date-picker"
   },
   {
     "key": "layouts/Decorative Text, Decorative Car Card ",
@@ -4436,8 +4436,8 @@
     "renderable": true,
     "sourceLines": 12,
     "cssVarRefs": 0,
-    "docSlug": null,
-    "docPath": null
+    "docSlug": "decorative-text-decorative-car-card",
+    "docPath": "/docs/layouts/decorative-text-decorative-car-card"
   },
   {
     "key": "layouts/Disclaimer [Sitecore]",
@@ -4451,8 +4451,8 @@
     "renderable": true,
     "sourceLines": 12,
     "cssVarRefs": 0,
-    "docSlug": null,
-    "docPath": null
+    "docSlug": "disclaimer-sitecore",
+    "docPath": "/docs/layouts/disclaimer-sitecore"
   },
   {
     "key": "layouts/Discovery",
@@ -4466,8 +4466,8 @@
     "renderable": true,
     "sourceLines": 12,
     "cssVarRefs": 0,
-    "docSlug": null,
-    "docPath": null
+    "docSlug": "discovery",
+    "docPath": "/docs/layouts/discovery"
   },
   {
     "key": "layouts/Divider 🟢",
@@ -4481,8 +4481,8 @@
     "renderable": true,
     "sourceLines": 12,
     "cssVarRefs": 0,
-    "docSlug": null,
-    "docPath": null
+    "docSlug": "divider",
+    "docPath": "/docs/layouts/divider"
   },
   {
     "key": "layouts/Dot stack",
@@ -4496,8 +4496,8 @@
     "renderable": true,
     "sourceLines": 12,
     "cssVarRefs": 3,
-    "docSlug": null,
-    "docPath": null
+    "docSlug": "dot-stack",
+    "docPath": "/docs/layouts/dot-stack"
   },
   {
     "key": "layouts/Filter Slide",
@@ -4511,8 +4511,8 @@
     "renderable": true,
     "sourceLines": 12,
     "cssVarRefs": 0,
-    "docSlug": null,
-    "docPath": null
+    "docSlug": "filter-slide",
+    "docPath": "/docs/layouts/filter-slide"
   },
   {
     "key": "layouts/Focus Outline 🟢",
@@ -4526,8 +4526,8 @@
     "renderable": true,
     "sourceLines": 12,
     "cssVarRefs": 1,
-    "docSlug": null,
-    "docPath": null
+    "docSlug": "focus-outline",
+    "docPath": "/docs/layouts/focus-outline"
   },
   {
     "key": "layouts/FocusBlocker",
@@ -4541,8 +4541,8 @@
     "renderable": true,
     "sourceLines": 20,
     "cssVarRefs": 0,
-    "docSlug": null,
-    "docPath": null
+    "docSlug": "focusblocker",
+    "docPath": "/docs/layouts/focusblocker"
   },
   {
     "key": "layouts/Form Section",
@@ -4556,8 +4556,8 @@
     "renderable": true,
     "sourceLines": 12,
     "cssVarRefs": 5,
-    "docSlug": null,
-    "docPath": null
+    "docSlug": "form-section",
+    "docPath": "/docs/layouts/form-section"
   },
   {
     "key": "layouts/Form Typography (NO DOC) - under form section right now",
@@ -4571,8 +4571,8 @@
     "renderable": true,
     "sourceLines": 12,
     "cssVarRefs": 0,
-    "docSlug": null,
-    "docPath": null
+    "docSlug": "form-typography-no-doc-under-form-section-right-now",
+    "docPath": "/docs/layouts/form-typography-no-doc-under-form-section-right-now"
   },
   {
     "key": "layouts/FormSection",
@@ -4586,8 +4586,8 @@
     "renderable": true,
     "sourceLines": 20,
     "cssVarRefs": 12,
-    "docSlug": null,
-    "docPath": null
+    "docSlug": "formsection",
+    "docPath": "/docs/layouts/formsection"
   },
   {
     "key": "layouts/Generic Tile ",
@@ -4601,8 +4601,8 @@
     "renderable": true,
     "sourceLines": 12,
     "cssVarRefs": 0,
-    "docSlug": null,
-    "docPath": null
+    "docSlug": "generic-tile",
+    "docPath": "/docs/layouts/generic-tile"
   },
   {
     "key": "layouts/Global Footer, Footer",
@@ -4616,8 +4616,8 @@
     "renderable": true,
     "sourceLines": 12,
     "cssVarRefs": 2,
-    "docSlug": null,
-    "docPath": null
+    "docSlug": "global-footer-footer",
+    "docPath": "/docs/layouts/global-footer-footer"
   },
   {
     "key": "layouts/Global Menu (current components)",
@@ -4631,8 +4631,8 @@
     "renderable": true,
     "sourceLines": 12,
     "cssVarRefs": 2,
-    "docSlug": null,
-    "docPath": null
+    "docSlug": "global-menu-current-components",
+    "docPath": "/docs/layouts/global-menu-current-components"
   },
   {
     "key": "layouts/Global Menu (WIP)",
@@ -4646,8 +4646,8 @@
     "renderable": true,
     "sourceLines": 12,
     "cssVarRefs": 0,
-    "docSlug": null,
-    "docPath": null
+    "docSlug": "global-menu-wip",
+    "docPath": "/docs/layouts/global-menu-wip"
   },
   {
     "key": "layouts/Global Nav ",
@@ -4661,8 +4661,8 @@
     "renderable": true,
     "sourceLines": 12,
     "cssVarRefs": 0,
-    "docSlug": null,
-    "docPath": null
+    "docSlug": "global-nav",
+    "docPath": "/docs/layouts/global-nav"
   },
   {
     "key": "layouts/Graveyard",
@@ -4676,8 +4676,8 @@
     "renderable": true,
     "sourceLines": 12,
     "cssVarRefs": 0,
-    "docSlug": null,
-    "docPath": null
+    "docSlug": "graveyard",
+    "docPath": "/docs/layouts/graveyard"
   },
   {
     "key": "layouts/Grid",
@@ -4691,8 +4691,8 @@
     "renderable": true,
     "sourceLines": 20,
     "cssVarRefs": 1,
-    "docSlug": null,
-    "docPath": null
+    "docSlug": "grid",
+    "docPath": "/docs/layouts/grid"
   },
   {
     "key": "layouts/Grid (copy from GX)",
@@ -4706,8 +4706,8 @@
     "renderable": true,
     "sourceLines": 12,
     "cssVarRefs": 1,
-    "docSlug": null,
-    "docPath": null
+    "docSlug": "grid-copy-from-gx",
+    "docPath": "/docs/layouts/grid-copy-from-gx"
   },
   {
     "key": "layouts/Gx components",
@@ -4721,8 +4721,8 @@
     "renderable": true,
     "sourceLines": 12,
     "cssVarRefs": 2,
-    "docSlug": null,
-    "docPath": null
+    "docSlug": "gx-components",
+    "docPath": "/docs/layouts/gx-components"
   },
   {
     "key": "layouts/Heading and Text 🟢",
@@ -4736,8 +4736,8 @@
     "renderable": true,
     "sourceLines": 12,
     "cssVarRefs": 1,
-    "docSlug": null,
-    "docPath": null
+    "docSlug": "heading-and-text",
+    "docPath": "/docs/layouts/heading-and-text"
   },
   {
     "key": "layouts/Headless but not LK components",
@@ -4751,8 +4751,8 @@
     "renderable": true,
     "sourceLines": 12,
     "cssVarRefs": 2,
-    "docSlug": null,
-    "docPath": null
+    "docSlug": "headless-but-not-lk-components",
+    "docPath": "/docs/layouts/headless-but-not-lk-components"
   },
   {
     "key": "layouts/Hero",
@@ -4766,8 +4766,8 @@
     "renderable": true,
     "sourceLines": 12,
     "cssVarRefs": 6,
-    "docSlug": null,
-    "docPath": null
+    "docSlug": "hero",
+    "docPath": "/docs/layouts/hero"
   },
   {
     "key": "layouts/Horizontal Scroll Control (in dev) [don't need anymore]",
@@ -4781,8 +4781,8 @@
     "renderable": true,
     "sourceLines": 12,
     "cssVarRefs": 0,
-    "docSlug": null,
-    "docPath": null
+    "docSlug": "horizontal-scroll-control-in-dev-don-t-need-anymore",
+    "docPath": "/docs/layouts/horizontal-scroll-control-in-dev-don-t-need-anymore"
   },
   {
     "key": "layouts/Icon Button",
@@ -4796,8 +4796,8 @@
     "renderable": true,
     "sourceLines": 12,
     "cssVarRefs": 0,
-    "docSlug": null,
-    "docPath": null
+    "docSlug": "icon-button",
+    "docPath": "/docs/layouts/icon-button"
   },
   {
     "key": "layouts/Icon Link 🟢",
@@ -4811,8 +4811,8 @@
     "renderable": true,
     "sourceLines": 12,
     "cssVarRefs": 1,
-    "docSlug": null,
-    "docPath": null
+    "docSlug": "icon-link",
+    "docPath": "/docs/layouts/icon-link"
   },
   {
     "key": "layouts/Icons",
@@ -4826,8 +4826,8 @@
     "renderable": true,
     "sourceLines": 12,
     "cssVarRefs": 0,
-    "docSlug": null,
-    "docPath": null
+    "docSlug": "icons",
+    "docPath": "/docs/layouts/icons"
   },
   {
     "key": "layouts/Image 🟢",
@@ -4841,8 +4841,8 @@
     "renderable": true,
     "sourceLines": 12,
     "cssVarRefs": 3,
-    "docSlug": null,
-    "docPath": null
+    "docSlug": "image",
+    "docPath": "/docs/layouts/image"
   },
   {
     "key": "layouts/Item Switcher",
@@ -4856,8 +4856,8 @@
     "renderable": true,
     "sourceLines": 12,
     "cssVarRefs": 0,
-    "docSlug": null,
-    "docPath": null
+    "docSlug": "item-switcher",
+    "docPath": "/docs/layouts/item-switcher"
   },
   {
     "key": "layouts/Labels and Values 🟢",
@@ -4871,8 +4871,8 @@
     "renderable": true,
     "sourceLines": 12,
     "cssVarRefs": 0,
-    "docSlug": null,
-    "docPath": null
+    "docSlug": "labels-and-values",
+    "docPath": "/docs/layouts/labels-and-values"
   },
   {
     "key": "layouts/Layers",
@@ -4886,8 +4886,8 @@
     "renderable": true,
     "sourceLines": 20,
     "cssVarRefs": 0,
-    "docSlug": null,
-    "docPath": null
+    "docSlug": "layers",
+    "docPath": "/docs/layouts/layers"
   },
   {
     "key": "layouts/Layout (container and section) to delete",
@@ -4901,8 +4901,8 @@
     "renderable": true,
     "sourceLines": 12,
     "cssVarRefs": 7,
-    "docSlug": null,
-    "docPath": null
+    "docSlug": "layout-container-and-section-to-delete",
+    "docPath": "/docs/layouts/layout-container-and-section-to-delete"
   },
   {
     "key": "layouts/Layouts Content v2 test",
@@ -4916,8 +4916,8 @@
     "renderable": true,
     "sourceLines": 12,
     "cssVarRefs": 7,
-    "docSlug": null,
-    "docPath": null
+    "docSlug": "layouts-content-v2-test",
+    "docPath": "/docs/layouts/layouts-content-v2-test"
   },
   {
     "key": "layouts/Lexus Logos",
@@ -4931,8 +4931,8 @@
     "renderable": true,
     "sourceLines": 12,
     "cssVarRefs": 0,
-    "docSlug": null,
-    "docPath": null
+    "docSlug": "lexus-logos",
+    "docPath": "/docs/layouts/lexus-logos"
   },
   {
     "key": "layouts/Link, Link List",
@@ -4946,8 +4946,8 @@
     "renderable": true,
     "sourceLines": 12,
     "cssVarRefs": 1,
-    "docSlug": null,
-    "docPath": null
+    "docSlug": "link-link-list",
+    "docPath": "/docs/layouts/link-link-list"
   },
   {
     "key": "layouts/Loading Spinner ",
@@ -4961,8 +4961,8 @@
     "renderable": true,
     "sourceLines": 12,
     "cssVarRefs": 0,
-    "docSlug": null,
-    "docPath": null
+    "docSlug": "loading-spinner",
+    "docPath": "/docs/layouts/loading-spinner"
   },
   {
     "key": "layouts/Modal",
@@ -4976,8 +4976,8 @@
     "renderable": true,
     "sourceLines": 20,
     "cssVarRefs": 0,
-    "docSlug": null,
-    "docPath": null
+    "docSlug": "modal",
+    "docPath": "/docs/layouts/modal"
   },
   {
     "key": "layouts/Modal Sheet",
@@ -4991,8 +4991,8 @@
     "renderable": true,
     "sourceLines": 12,
     "cssVarRefs": 4,
-    "docSlug": null,
-    "docPath": null
+    "docSlug": "modal-sheet",
+    "docPath": "/docs/layouts/modal-sheet"
   },
   {
     "key": "layouts/ModalSheet",
@@ -5006,8 +5006,8 @@
     "renderable": true,
     "sourceLines": 20,
     "cssVarRefs": 8,
-    "docSlug": null,
-    "docPath": null
+    "docSlug": "modalsheet",
+    "docPath": "/docs/layouts/modalsheet"
   },
   {
     "key": "layouts/Oriented",
@@ -5021,8 +5021,8 @@
     "renderable": true,
     "sourceLines": 20,
     "cssVarRefs": 0,
-    "docSlug": null,
-    "docPath": null
+    "docSlug": "oriented",
+    "docPath": "/docs/layouts/oriented"
   },
   {
     "key": "layouts/Page Header 🟢",
@@ -5036,8 +5036,8 @@
     "renderable": true,
     "sourceLines": 12,
     "cssVarRefs": 0,
-    "docSlug": null,
-    "docPath": null
+    "docSlug": "page-header",
+    "docPath": "/docs/layouts/page-header"
   },
   {
     "key": "layouts/Popover",
@@ -5051,8 +5051,8 @@
     "renderable": true,
     "sourceLines": 20,
     "cssVarRefs": 2,
-    "docSlug": null,
-    "docPath": null
+    "docSlug": "popover",
+    "docPath": "/docs/layouts/popover"
   },
   {
     "key": "layouts/Popover (slot is here too)",
@@ -5066,8 +5066,8 @@
     "renderable": true,
     "sourceLines": 12,
     "cssVarRefs": 1,
-    "docSlug": null,
-    "docPath": null
+    "docSlug": "popover-slot-is-here-too",
+    "docPath": "/docs/layouts/popover-slot-is-here-too"
   },
   {
     "key": "layouts/PrimaryNavContainer",
@@ -5081,8 +5081,8 @@
     "renderable": true,
     "sourceLines": 20,
     "cssVarRefs": 2,
-    "docSlug": null,
-    "docPath": null
+    "docSlug": "primarynavcontainer",
+    "docPath": "/docs/layouts/primarynavcontainer"
   },
   {
     "key": "layouts/Progress bar",
@@ -5096,8 +5096,8 @@
     "renderable": true,
     "sourceLines": 12,
     "cssVarRefs": 2,
-    "docSlug": null,
-    "docPath": null
+    "docSlug": "progress-bar",
+    "docPath": "/docs/layouts/progress-bar"
   },
   {
     "key": "layouts/Progress Stepper 🟢",
@@ -5111,8 +5111,8 @@
     "renderable": true,
     "sourceLines": 12,
     "cssVarRefs": 1,
-    "docSlug": null,
-    "docPath": null
+    "docSlug": "progress-stepper",
+    "docPath": "/docs/layouts/progress-stepper"
   },
   {
     "key": "layouts/Row, cell, multirow, container",
@@ -5126,8 +5126,8 @@
     "renderable": true,
     "sourceLines": 12,
     "cssVarRefs": 5,
-    "docSlug": null,
-    "docPath": null
+    "docSlug": "row-cell-multirow-container",
+    "docPath": "/docs/layouts/row-cell-multirow-container"
   },
   {
     "key": "layouts/Scrollable Container 🟠 (Design input required)",
@@ -5141,8 +5141,8 @@
     "renderable": true,
     "sourceLines": 12,
     "cssVarRefs": 12,
-    "docSlug": null,
-    "docPath": null
+    "docSlug": "scrollable-container-design-input-required",
+    "docPath": "/docs/layouts/scrollable-container-design-input-required"
   },
   {
     "key": "layouts/Search card",
@@ -5156,8 +5156,8 @@
     "renderable": true,
     "sourceLines": 12,
     "cssVarRefs": 0,
-    "docSlug": null,
-    "docPath": null
+    "docSlug": "search-card",
+    "docPath": "/docs/layouts/search-card"
   },
   {
     "key": "layouts/Search Preview Popover",
@@ -5171,8 +5171,8 @@
     "renderable": true,
     "sourceLines": 12,
     "cssVarRefs": 0,
-    "docSlug": null,
-    "docPath": null
+    "docSlug": "search-preview-popover",
+    "docPath": "/docs/layouts/search-preview-popover"
   },
   {
     "key": "layouts/Secondary Nav",
@@ -5186,8 +5186,8 @@
     "renderable": true,
     "sourceLines": 12,
     "cssVarRefs": 20,
-    "docSlug": null,
-    "docPath": null
+    "docSlug": "secondary-nav",
+    "docPath": "/docs/layouts/secondary-nav"
   },
   {
     "key": "layouts/Section",
@@ -5201,8 +5201,8 @@
     "renderable": true,
     "sourceLines": 12,
     "cssVarRefs": 3,
-    "docSlug": null,
-    "docPath": null
+    "docSlug": "section",
+    "docPath": "/docs/layouts/section"
   },
   {
     "key": "layouts/Select",
@@ -5216,8 +5216,8 @@
     "renderable": true,
     "sourceLines": 12,
     "cssVarRefs": 0,
-    "docSlug": null,
-    "docPath": null
+    "docSlug": "select",
+    "docPath": "/docs/layouts/select"
   },
   {
     "key": "layouts/Skeleton loading",
@@ -5231,8 +5231,8 @@
     "renderable": true,
     "sourceLines": 12,
     "cssVarRefs": 0,
-    "docSlug": null,
-    "docPath": null
+    "docSlug": "skeleton-loading",
+    "docPath": "/docs/layouts/skeleton-loading"
   },
   {
     "key": "layouts/Slide show with hero",
@@ -5246,8 +5246,8 @@
     "renderable": true,
     "sourceLines": 12,
     "cssVarRefs": 0,
-    "docSlug": null,
-    "docPath": null
+    "docSlug": "slide-show-with-hero",
+    "docPath": "/docs/layouts/slide-show-with-hero"
   },
   {
     "key": "layouts/SlideShow",
@@ -5261,8 +5261,8 @@
     "renderable": true,
     "sourceLines": 20,
     "cssVarRefs": 0,
-    "docSlug": null,
-    "docPath": null
+    "docSlug": "slideshow",
+    "docPath": "/docs/layouts/slideshow"
   },
   {
     "key": "layouts/Stack",
@@ -5276,8 +5276,8 @@
     "renderable": true,
     "sourceLines": 20,
     "cssVarRefs": 0,
-    "docSlug": null,
-    "docPath": null
+    "docSlug": "stack",
+    "docPath": "/docs/layouts/stack"
   },
   {
     "key": "layouts/Sticker sheet ",
@@ -5291,8 +5291,8 @@
     "renderable": true,
     "sourceLines": 12,
     "cssVarRefs": 0,
-    "docSlug": null,
-    "docPath": null
+    "docSlug": "sticker-sheet",
+    "docPath": "/docs/layouts/sticker-sheet"
   },
   {
     "key": "layouts/Tab",
@@ -5306,8 +5306,8 @@
     "renderable": true,
     "sourceLines": 20,
     "cssVarRefs": 1,
-    "docSlug": null,
-    "docPath": null
+    "docSlug": "tab",
+    "docPath": "/docs/layouts/tab"
   },
   {
     "key": "layouts/Tabs",
@@ -5321,8 +5321,8 @@
     "renderable": true,
     "sourceLines": 20,
     "cssVarRefs": 1,
-    "docSlug": null,
-    "docPath": null
+    "docSlug": "tabs",
+    "docPath": "/docs/layouts/tabs"
   },
   {
     "key": "layouts/Tabs 🟢",
@@ -5336,8 +5336,8 @@
     "renderable": true,
     "sourceLines": 12,
     "cssVarRefs": 1,
-    "docSlug": null,
-    "docPath": null
+    "docSlug": "tabs-2",
+    "docPath": "/docs/layouts/tabs-2"
   },
   {
     "key": "layouts/Text area",
@@ -5351,8 +5351,8 @@
     "renderable": true,
     "sourceLines": 12,
     "cssVarRefs": 0,
-    "docSlug": null,
-    "docPath": null
+    "docSlug": "text-area",
+    "docPath": "/docs/layouts/text-area"
   },
   {
     "key": "layouts/Text field ",
@@ -5366,8 +5366,8 @@
     "renderable": true,
     "sourceLines": 12,
     "cssVarRefs": 0,
-    "docSlug": null,
-    "docPath": null
+    "docSlug": "text-field",
+    "docPath": "/docs/layouts/text-field"
   },
   {
     "key": "layouts/Tiles (WIP)",
@@ -5381,8 +5381,8 @@
     "renderable": true,
     "sourceLines": 12,
     "cssVarRefs": 0,
-    "docSlug": null,
-    "docPath": null
+    "docSlug": "tiles-wip",
+    "docPath": "/docs/layouts/tiles-wip"
   },
   {
     "key": "layouts/Tool tip 🟢",
@@ -5396,8 +5396,8 @@
     "renderable": true,
     "sourceLines": 12,
     "cssVarRefs": 5,
-    "docSlug": null,
-    "docPath": null
+    "docSlug": "tool-tip",
+    "docPath": "/docs/layouts/tool-tip"
   },
   {
     "key": "layouts/Top Banner 🟢",
@@ -5411,8 +5411,8 @@
     "renderable": true,
     "sourceLines": 12,
     "cssVarRefs": 2,
-    "docSlug": null,
-    "docPath": null
+    "docSlug": "top-banner",
+    "docPath": "/docs/layouts/top-banner"
   },
   {
     "key": "layouts/Typography",
@@ -5426,8 +5426,8 @@
     "renderable": true,
     "sourceLines": 12,
     "cssVarRefs": 0,
-    "docSlug": null,
-    "docPath": null
+    "docSlug": "typography",
+    "docPath": "/docs/layouts/typography"
   },
   {
     "key": "layouts/TypographyGroup",
@@ -5441,8 +5441,8 @@
     "renderable": true,
     "sourceLines": 20,
     "cssVarRefs": 0,
-    "docSlug": null,
-    "docPath": null
+    "docSlug": "typographygroup",
+    "docPath": "/docs/layouts/typographygroup"
   },
   {
     "key": "layouts/Vehicle Placeholder 🟠",
@@ -5456,8 +5456,8 @@
     "renderable": true,
     "sourceLines": 12,
     "cssVarRefs": 0,
-    "docSlug": null,
-    "docPath": null
+    "docSlug": "vehicle-placeholder",
+    "docPath": "/docs/layouts/vehicle-placeholder"
   },
   {
     "key": "layouts/Vertical Scroll 🟢",
@@ -5471,8 +5471,8 @@
     "renderable": true,
     "sourceLines": 12,
     "cssVarRefs": 2,
-    "docSlug": null,
-    "docPath": null
+    "docSlug": "vertical-scroll",
+    "docPath": "/docs/layouts/vertical-scroll"
   },
   {
     "key": "layouts/VerticalScroll",
@@ -5486,7 +5486,7 @@
     "renderable": true,
     "sourceLines": 20,
     "cssVarRefs": 3,
-    "docSlug": null,
-    "docPath": null
+    "docSlug": "verticalscroll",
+    "docPath": "/docs/layouts/verticalscroll"
   }
 ]

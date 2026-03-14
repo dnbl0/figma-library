@@ -1,47 +1,21 @@
-import React from 'react';
+import React, {useEffect} from 'react';
 import Layout from '@theme/Layout';
-import tokens from '@site/src/generated/design-system/tokens.json';
-import summary from '@site/src/generated/design-system/summary.json';
-import styles from './styles.module.css';
-
-type TokenRecord = {
-  path: string;
-  category: string;
-  type: string;
-  value: string | number | boolean;
-};
+import Link from '@docusaurus/Link';
 
 export default function DesignSystemTokensPage(): React.ReactElement {
-  const rows = tokens as TokenRecord[];
+  useEffect(() => {
+    if (typeof window !== 'undefined') {
+      window.location.replace('/docs/design-tokens');
+    }
+  }, []);
 
   return (
-    <Layout title="Design Tokens" description="Token inventory sourced from exported Figma token JSON.">
+    <Layout title="Redirecting" description="Redirecting to canonical design tokens docs route.">
       <main className="container margin-vert--lg">
-        <h1>Design Tokens</h1>
+        <h1>Redirecting…</h1>
         <p>
-          Total tokens indexed: <strong>{summary.tokensTotal}</strong>
+          This legacy route has moved. Continue to <Link to="/docs/design-tokens">Design Tokens documentation</Link>.
         </p>
-
-        <div className={styles.tableWrap}>
-          <table className={styles.table}>
-            <thead>
-              <tr>
-                <th>Token path</th>
-                <th>Type</th>
-                <th>Value</th>
-              </tr>
-            </thead>
-            <tbody>
-              {rows.map((row) => (
-                <tr key={row.path}>
-                  <td><code>{row.path}</code></td>
-                  <td>{row.type}</td>
-                  <td><code>{String(row.value)}</code></td>
-                </tr>
-              ))}
-            </tbody>
-          </table>
-        </div>
       </main>
     </Layout>
   );

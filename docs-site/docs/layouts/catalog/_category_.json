@@ -1,0 +1,11 @@
+{
+  "label": "Layout reference",
+  "collapsed": true,
+  "collapsible": true,
+  "link": {
+    "type": "generated-index",
+    "title": "Layout reference",
+    "description": "One page per layout with preview and implementation metadata.",
+    "slug": "/layouts/reference"
+  }
+}

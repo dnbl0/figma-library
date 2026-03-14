@@ -1,0 +1,39 @@
+/* Generated from Figma by sync-figma.sh */
+/* No matching Figma component found. Using token-derived fallback styles. */
+.root {
+  --ld-c-input-border-disabled: 0.5;
+  --ld-c-input-border-error-type: inset;
+  --ld-c-input-border-error-spread: 2px;
+  --ld-c-input-border-error-blur: 0;
+  --ld-c-input-border-error-y: 0;
+  --ld-c-input-border-error-x: 0;
+  --ld-c-input-border-success-type: inset;
+  --ld-c-input-border-success-spread: 2px;
+  --ld-c-input-border-success-blur: 0;
+  --ld-c-input-border-success-y: 0;
+  --ld-c-input-border-success-x: 0;
+  --ld-c-input-border-hover-type: inset;
+  --ld-c-input-border-hover-spread: 2px;
+  --ld-c-input-border-hover-blur: 0;
+  --ld-c-input-border-hover-y: 0;
+  --ld-c-input-border-hover-x: 0;
+  --ld-c-input-border-default-type: inset;
+  --ld-c-input-border-default-spread: 1px;
+  --ld-c-input-border-default-blur: 0;
+  --ld-c-input-border-default-y: 0;
+  --ld-c-input-border-default-x: 0;
+  --ld-c-input-border-border-radius-rounded: var(--ld-s-border-radius-rounded);
+  --ld-c-input-border-border-radius-extra-large: var(--ld-s-border-radius-extra-large);
+  --ld-c-input-border-border-radius-large: var(--ld-s-border-radius-large);
+  --ld-c-input-border-border-radius-extra-medium: var(--ld-s-border-radius-extra-medium);
+  --ld-c-input-border-border-radius-medium: var(--ld-s-border-radius-medium);
+  --ld-c-input-border-border-radius-default: var(--ld-s-border-radius-small);
+  --ld-c-input-border-hover-color: var(--ld-s-color-accent-primary-default);
+  --ld-c-input-border-default-color: var(--ld-s-color-accent-primary-default);
+  --ld-c-input-border-border-hover: 2px solid var(--ld-s-color-accent-primary-default);
+  --ld-c-input-border-border-default: 1px solid var(--ld-s-color-accent-primary-default);
+  --ld-c-input-border-error-color: var(--ld-s-color-utility-error-default);
+  --ld-c-input-border-success-color: var(--ld-s-color-utility-success-darker);
+  --ld-c-input-border-border-error: 2px solid var(--ld-s-color-utility-error-default);
+  --ld-c-input-border-border-success: 2px solid var(--ld-s-color-utility-success-darker);
+}

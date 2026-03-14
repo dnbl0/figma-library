@@ -1,0 +1,17 @@
+/* Generated from Figma by sync-figma.sh */
+/* No matching Figma component found. Using token-derived fallback styles. */
+.root {
+  --ld-c-dot-stack-transition-timing-function: ease-out;
+  --ld-c-dot-stack-transition-duration: 200;
+  --ld-c-dot-stack-overlaid-border: 1px solid var(--ld-s-color-utility-modifiers-midlight);
+  --ld-c-dot-stack-gradient-fade: var(--ld-s-dim-static-xs);
+  --ld-c-dot-stack-default: var(--ld-s-color-accent-primary-opacity-default-lighter);
+  --ld-c-dot-stack-gradient-canvas-darker: linear-gradient(0deg,rgba(var(--ld-s-color-canvas-darker),100) 0%,rgba(var(--ld-s-color-canvas-darker),0) 100%);
+  --ld-c-dot-stack-gradient-canvas-lighter: linear-gradient(0deg,rgba(var(--ld-s-color-canvas-lighter),100) 0%,rgba(var(--ld-s-color-canvas-lighter),0) 100%);
+  --ld-c-dot-stack-gradient-canvas-default: linear-gradient(0deg,rgba(var(--ld-s-color-canvas-default),100) 0%,rgba(var(--ld-s-color-canvas-default),0) 100%);
+  --ld-c-dot-stack-overlaid-bg: var(--ld-s-color-foreground-on-accent);
+  --ld-c-dot-stack-active: var(--ld-s-color-accent-primary-default);
+  --ld-c-dot-stack-height: var(--ld-s-dim-static-3xs);
+  --ld-c-dot-stack-width-selected: var(--ld-s-dim-static-l);
+  --ld-c-dot-stack-width-default: var(--ld-s-dim-static-3xs);
+}

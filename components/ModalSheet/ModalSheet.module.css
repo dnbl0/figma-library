@@ -1,0 +1,24 @@
+/* Generated from Figma by sync-figma.sh */
+/* No matching Figma component found. Using token-derived fallback styles. */
+.root {
+  --ld-c-modal-sheet-transition-duration: 400ms;
+  --ld-c-modal-sheet-box-shadow-bottom-type: dropShadow;
+  --ld-c-modal-sheet-box-shadow-bottom-spread: 0;
+  --ld-c-modal-sheet-box-shadow-bottom-blur: 16px;
+  --ld-c-modal-sheet-box-shadow-bottom-y: -8px;
+  --ld-c-modal-sheet-box-shadow-bottom-x: 0;
+  --ld-c-modal-sheet-box-shadow-right-type: dropShadow;
+  --ld-c-modal-sheet-box-shadow-right-spread: 0;
+  --ld-c-modal-sheet-box-shadow-right-blur: 16px;
+  --ld-c-modal-sheet-box-shadow-right-y: 0;
+  --ld-c-modal-sheet-box-shadow-right-x: -8px;
+  --ld-c-modal-sheet-blur-default: 3px;
+  --ld-c-modal-sheet-border: 1px solid var(--ld-s-color-utility-modifiers-midlight);
+  --ld-c-modal-sheet-bottom-v-pad: var(--ld-s-dim-scaled-s-xxl);
+  --ld-c-modal-sheet-box-shadow-bottom-color: var(--ld-s-color-common-opacity-black-lightest);
+  --ld-c-modal-sheet-box-shadow-right-color: var(--ld-s-color-common-opacity-black-lightest);
+  --ld-c-modal-sheet-background-darker: var(--ld-s-color-elevation-raised-darker);
+  --ld-c-modal-sheet-background-lighter: var(--ld-s-color-elevation-raised-lighter);
+  --ld-c-modal-sheet-background-default: var(--ld-s-color-elevation-raised-default);
+  --ld-c-modal-sheet-shadow-default: var(--ld-s-color-common-opacity-true-black-light);
+}

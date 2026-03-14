@@ -1,0 +1,19 @@
+/* Generated from Figma by sync-figma.sh */
+/* No matching Figma component found. Using token-derived fallback styles. */
+.root {
+  --scroll-indicator-transition-duration: 0.3s;
+  width: 290px;
+  height: 129px;
+  position: fixed;
+  left: 50%;
+  bottom: 0;
+  transform: translateX(-50%) translateY(0);
+  z-index: 3;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  opacity: 0;
+  transition: opacity var(--scroll-indicator-transition-duration) ease-in-out;
+  transition-delay: var(--scroll-indicator-transition-duration);
+  pointer-events: none;
+}

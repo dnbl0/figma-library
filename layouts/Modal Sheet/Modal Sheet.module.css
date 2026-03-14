@@ -1,0 +1,9 @@
+/* Generated from Figma by sync-figma.sh */
+/* No matching Figma component found. Using token-derived fallback styles. */
+.root {
+  display: block;
+  color: var(--ld-c-modal-sheet-box-shadow-right-color);
+  border: var(--ld-c-modal-sheet-border);
+  opacity: var(--ld-c-modal-sheet-blur-default);
+  padding: var(--ld-c-modal-sheet-bottom-v-pad);
+}

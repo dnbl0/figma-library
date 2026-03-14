@@ -1,0 +1,13 @@
+/* Generated from Figma by sync-figma.sh */
+/* No matching Figma component found. Using token-derived fallback styles. */
+.root {
+  --lk-private-letter-spacing-offset: 15cqw;
+  -webkit-background-clip: text;
+  background-clip: text;
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: 0;
+  line-height: 100%;
+  text-align: center;
+  font-size: calc(var(--ld-c-decorative-text-font-size) + (100cqw + 2 * var(--lk-private-letter-spacing-offset) - 1cqw - var(--ld-c-cell-min-w)) / 2);
+}

@@ -1,0 +1,9 @@
+/* Generated from Figma by sync-figma.sh */
+/* Source node: 20203:21432 */
+.root {
+  display: flex;
+  flex-direction: column;
+  background-color: var(--ld-color-legacy-deepblue-darkest);
+  width: fit-content;
+  height: fit-content;
+}

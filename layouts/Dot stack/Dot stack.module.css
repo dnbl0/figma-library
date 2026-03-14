@@ -1,0 +1,8 @@
+/* Generated from Figma by sync-figma.sh */
+/* No matching Figma component found. Using token-derived fallback styles. */
+.root {
+  display: block;
+  background-color: var(--ld-c-dot-stack-overlaid-bg);
+  border: var(--ld-c-dot-stack-overlaid-border);
+  opacity: var(--ld-c-dot-stack-default);
+}

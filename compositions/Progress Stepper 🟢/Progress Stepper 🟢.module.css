@@ -1,0 +1,9 @@
+/* Generated from Figma by sync-figma.sh */
+/* No matching Figma component found. Using token-derived fallback styles. */
+.root {
+  flex: 1 1;
+  height: var(--ld-c-stepper-step-width);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}

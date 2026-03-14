@@ -1,0 +1,10 @@
+/* Generated from Figma by sync-figma.sh */
+/* No matching Figma component found. Using token-derived fallback styles. */
+.root {
+  display: block;
+  height: var(--ld-c-vertical-scroll-bar-height);
+  width: var(--ld-c-vertical-scroll-bar-width);
+  position: relative;
+  overflow: hidden;
+  background-color: var(--ld-c-vertical-scroll-bar-default);
+}

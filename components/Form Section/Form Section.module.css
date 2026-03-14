@@ -1,0 +1,10 @@
+/* Generated from Figma by sync-figma.sh */
+/* No matching Figma component found. Using token-derived fallback styles. */
+.root {
+  display: block;
+  background-color: var(--ld-c-form-section-bg);
+  color: var(--ld-c-form-section-box-shadow-focus-color);
+  border-radius: var(--ld-c-form-section-border-radius);
+  opacity: var(--ld-c-form-section-default);
+  padding: var(--ld-c-form-section-h-pad);
+}

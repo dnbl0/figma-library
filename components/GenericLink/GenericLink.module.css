@@ -1,0 +1,19 @@
+/* Generated from Figma by sync-figma.sh */
+/* No matching Figma component found. Using token-derived fallback styles. */
+.root {
+  content: "";
+  margin-left: var(--ld-c-link-external-margin-left);
+  -webkit-mask-image: var(--lk-private-svg-external-link);
+  mask-image: var(--lk-private-svg-external-link);
+  width: var(--lk-private-svg-external-link-width);
+  height: var(--lk-private-svg-external-link-height);
+  display: inline-block;
+  -webkit-mask-repeat: no-repeat;
+  mask-repeat: no-repeat;
+  -webkit-mask-size: contain;
+  mask-size: contain;
+  -webkit-mask-position: center;
+  mask-position: center;
+  background-color: currentColor;
+  transform: translateY(var(--ld-c-link-external-transform-y));
+}

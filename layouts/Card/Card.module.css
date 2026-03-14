@@ -1,0 +1,9 @@
+/* Generated from Figma by sync-figma.sh */
+/* Source node: 18837:37689 */
+.root {
+  display: flex;
+  flex-direction: column;
+  gap: var(--ld-s-dim-d-3);
+  width: fit-content;
+  height: fit-content;
+}

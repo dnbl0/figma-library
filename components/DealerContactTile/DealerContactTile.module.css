@@ -1,0 +1,32 @@
+/* Generated from Figma by sync-figma.sh */
+/* No matching Figma component found. Using token-derived fallback styles. */
+.root {
+  --dealer-contact-tile-spacing: 40px 32px 32px;
+  --dealer-contact-tile-tab-gap: 8px;
+  --dealer-location-padding-top: 40px;
+  --dealer-branch-location-name-font-size: 26px;
+  --dealer-branch-location-name-line-height: 115%;
+  --dealer-branch-location-name-letter-spacing: 1.3px;
+  --dealer-branch-location-name-text-transform: uppercase;
+  --dealer-branch-location-name-spacing-bottom: 4px;
+  --dealer-branch-location-pin-spacing-right: 16px;
+  --dealer-branch-location-pin-icon-position-top: 34.25px;
+  --dealer-branch-location-pin-icon-position-left: 21.25px;
+  --dealer-branch-location-pin-icon-font-size: 12px;
+  --dealer-branch-location-pin-icon-line-height: 150%;
+  --dealer-service-font-size: 18px;
+  --dealer-service-line-height: 150%;
+  --dealer-service-word-break: break-all;
+  --dealer-service-spacing-bottom: 8px;
+  --dealer-service-button-margin-x: 48px;
+  --dealer-service-button-margin: 0 var(--dealer-service-button-margin-x) 32px;
+  --dealer-service-not-last-child-spacing-left: 16px;
+  --dealer-opening-hours-details-font-size: 15px;
+  --dealer-opening-hours-details-line-height: 150%;
+  --dealer-opening-hours-details-padding-left: 32px;
+  --dealer-opening-hours-arrow-spacing-left: 8px;
+  --dealer-opening-hours-more-details-visible-max-height: 500px;
+  --dealer-opening-hours-more-details-visible-spacing-bottom: 16px;
+  --dealer-opening-hours-more-details-highlight-font-weight: 400;
+  padding: var(--dealer-contact-tile-spacing);
+}

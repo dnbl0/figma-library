@@ -1,0 +1,44 @@
+/* Generated from Figma by sync-figma.sh */
+/* No matching Figma component found. Using token-derived fallback styles. */
+.root {
+  --ld-c-form-placeholder-text-offset: 2px;
+  --ld-c-form-transition-easing-default: ease-out;
+  --ld-c-form-transition-duration-slow: var(--ld-s-transition-duration-slow);
+  --ld-c-form-transition-duration-default: var(--ld-s-transition-duration-default);
+  --ld-c-form-transition-duration-fast: var(--ld-s-transition-duration-fast);
+  --ld-c-form-disabled: var(--ld-s-opacity-disabled);
+  --ld-c-form-form-section-box-shadow-focus-type: var(--ld-prim-box-shadow-0-12-24-type);
+  --ld-c-form-form-section-box-shadow-focus-spread: var(--ld-prim-box-shadow-0-12-24-spread);
+  --ld-c-form-form-section-box-shadow-focus-blur: var(--ld-prim-box-shadow-0-12-24-blur);
+  --ld-c-form-form-section-box-shadow-focus-y: var(--ld-prim-box-shadow-0-12-24-y);
+  --ld-c-form-form-section-box-shadow-focus-x: var(--ld-prim-box-shadow-0-12-24-x);
+  --ld-c-form-input-min-w: var(--ld-s-min-w-default);
+  --ld-c-form-name-value-subheader-text-case: var(--ld-s-typography-body1-text-case);
+  --ld-c-form-name-value-subheader-paragraph-spacing: var(--ld-s-typography-body1-paragraph-spacing);
+  --ld-c-form-name-value-subheader-letter-spacing: var(--ld-s-typography-body1-letter-spacing);
+  --ld-c-form-name-value-subheader-font-size: var(--ld-s-typography-body1-font-size);
+  --ld-c-form-name-value-subheader-line-height: var(--ld-s-typography-body1-line-height);
+  --ld-c-form-name-value-subheader-font-weight: var(--ld-s-typography-body1-font-weight);
+  --ld-c-form-name-value-subheader-font-family: var(--ld-s-typography-body1-font-family);
+  --ld-c-form-name-value-header-text-case: var(--ld-s-typography-label2-text-case);
+  --ld-c-form-name-value-header-paragraph-spacing: var(--ld-s-typography-label2-paragraph-spacing);
+  --ld-c-form-name-value-header-letter-spacing: var(--ld-s-typography-label2-letter-spacing);
+  --ld-c-form-name-value-header-font-size: var(--ld-s-typography-label2-font-size);
+  --ld-c-form-name-value-header-line-height: var(--ld-s-typography-label2-line-height);
+  --ld-c-form-name-value-header-font-weight: var(--ld-s-typography-label2-font-weight);
+  --ld-c-form-select-container-border-radius: var(--ld-s-border-radius-small);
+  --ld-c-form-radio-border-radius: var(--ld-s-border-radius-rounded);
+  --ld-c-form-text-info-subheader-text-case: var(--ld-s-typography-body2-text-case);
+  --ld-c-form-text-info-subheader-paragraph-spacing: var(--ld-s-typography-body2-paragraph-spacing);
+  --ld-c-form-text-info-subheader-letter-spacing: var(--ld-s-typography-body2-letter-spacing);
+  --ld-c-form-text-info-subheader-font-size: var(--ld-s-typography-body2-font-size);
+  --ld-c-form-text-info-subheader-line-height: var(--ld-s-typography-body2-line-height);
+  --ld-c-form-text-info-subheader-font-weight: var(--ld-s-typography-body2-font-weight);
+  --ld-c-form-text-info-subheader-font-family: var(--ld-s-typography-body2-font-family);
+  --ld-c-form-text-info-header-text-case: var(--ld-s-typography-subtitle1-text-case);
+  --ld-c-form-text-info-header-paragraph-spacing: var(--ld-s-typography-subtitle1-paragraph-spacing);
+  --ld-c-form-text-info-header-line-height: var(--ld-s-typography-subtitle1-line-height);
+  --ld-c-form-text-info-header-font-weight: var(--ld-s-typography-subtitle1-font-weight);
+  --ld-c-form-form-section-box-shadow-focus-color: var(--ld-prim-box-shadow-0-12-24-color);
+  --ld-c-form-form-section-border-radius: var(--ld-s-border-radius-extra-large);
+}

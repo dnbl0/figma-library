@@ -1,0 +1,44 @@
+/* Generated from Figma by sync-figma.sh */
+/* No matching Figma component found. Using token-derived fallback styles. */
+.root {
+  --ld-c-chip-opacity-disabled: .5;
+  --ld-c-chip-border-radius-round: var(--ld-s-border-radius-rounded);
+  --ld-c-chip-border-ghost: 1px solid var(--ld-s-color-utility-modifiers-midlight);
+  --ld-c-chip-typography-label-text-case: var(--ld-s-typography-label1-text-case);
+  --ld-c-chip-typography-label-paragraph-spacing: var(--ld-s-typography-label1-paragraph-spacing);
+  --ld-c-chip-typography-label-letter-spacing: var(--ld-s-typography-label1-letter-spacing);
+  --ld-c-chip-typography-label-font-size: var(--ld-s-typography-label1-font-size);
+  --ld-c-chip-typography-label-line-height: var(--ld-s-typography-label1-line-height);
+  --ld-c-chip-typography-label-font-weight: var(--ld-s-typography-label1-font-weight);
+  --ld-c-chip-color-ghost-success-border: var(--ld-s-color-utility-modifiers-midlight);
+  --ld-c-chip-color-ghost-success-fg: var(--ld-s-color-default-foreground-on-accent);
+  --ld-c-chip-color-ghost-hover-bg: var(--ld-s-color-utility-modifiers-midlight);
+  --ld-c-chip-outline-focus: 1px dashed var(--ld-s-color-accent-primary-default);
+  --ld-c-chip-focus-offset: var(--ld-s-dim-static-4xs);
+  --ld-c-chip-size-icon: var(--ld-s-dim-static-s);
+  --ld-c-chip-small-v-pad: var(--ld-s-dim-static-4xs);
+  --ld-c-chip-small-h-pad: var(--ld-s-dim-static-2xs);
+  --ld-c-chip-small-height: var(--ld-s-dim-static-s);
+  --ld-c-chip-gap: var(--ld-s-dim-static-3xs);
+  --ld-c-chip-large-v-pad: var(--ld-s-dim-static-2xs);
+  --ld-c-chip-large-h-pad: var(--ld-s-dim-static-xs);
+  --ld-c-chip-large-height: var(--ld-s-dim-static-l);
+  --ld-c-chip-typography-label-font-family: var(--ld-s-typography-label1-font-family);
+  --ld-c-chip-color-ghost-default-border: var(--ld-s-color-accent-primary-disabled);
+  --ld-c-chip-color-ghost-default-fg: var(--ld-s-color-accent-primary-default);
+  --ld-c-chip-color-ghost-disabled-border: var(--ld-s-color-accent-primary-disabled);
+  --ld-c-chip-color-ghost-disabled-fg: var(--ld-s-color-accent-primary-default);
+  --ld-c-chip-color-ghost-selected-bg: var(--ld-s-color-accent-primary-default);
+  --ld-c-chip-color-ghost-selected-fg: var(--ld-s-color-foreground-on-accent);
+  --ld-c-chip-color-ghost-hover-fg: var(--ld-s-color-accent-primary-default);
+  --ld-c-chip-color-ghost-enabled-border: var(--ld-s-color-accent-primary-disabled);
+  --ld-c-chip-color-ghost-enabled-fg: var(--ld-s-color-accent-primary-default);
+  --ld-c-chip-color-solid-default-bg: var(--ld-s-color-accent-primary-default);
+  --ld-c-chip-color-solid-default-fg: var(--ld-s-color-foreground-on-accent);
+  --ld-c-chip-color-solid-disabled-bg: var(--ld-s-color-accent-primary-default);
+  --ld-c-chip-color-solid-disabled-fg: var(--ld-s-color-foreground-on-accent);
+  --ld-c-chip-color-solid-selected-bg: var(--ld-s-color-elevation-raised-default);
+  --ld-c-chip-color-solid-selected-fg: var(--ld-s-color-accent-primary-default);
+  --ld-c-chip-color-solid-hover-bg: var(--ld-s-color-accent-primary-lighter);
+  --ld-c-chip-color-solid-hover-fg: var(--ld-s-color-foreground-on-accent);
+}

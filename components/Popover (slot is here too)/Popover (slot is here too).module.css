@@ -1,0 +1,5 @@
+/* Generated from Figma by sync-figma.sh */
+/* No matching Figma component found. Using token-derived fallback styles. */
+.root {
+  z-index: var(--lk-popover-z-index,1);
+}

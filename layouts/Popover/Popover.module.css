@@ -1,0 +1,7 @@
+/* Generated from Figma by sync-figma.sh */
+/* No matching Figma component found. Using token-derived fallback styles. */
+.root {
+  display: block;
+  color: var(--ld-c-popover-box-shadow-color);
+  border: var(--ld-c-popover-border);
+}

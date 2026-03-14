@@ -1,0 +1,7 @@
+/* Generated from Figma by sync-figma.sh */
+/* No matching Figma component found. Using token-derived fallback styles. */
+.root {
+  display: block;
+  opacity: var(--ld-c-vertical-scroll-bar-default);
+  padding: var(--ld-c-vertical-scroll-desktop-padding);
+}

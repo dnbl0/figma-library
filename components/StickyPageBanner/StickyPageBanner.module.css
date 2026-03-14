@@ -1,0 +1,14 @@
+/* Generated from Figma by sync-figma.sh */
+/* No matching Figma component found. Using token-derived fallback styles. */
+.root {
+  overflow: hidden;
+  display: flex;
+  position: fixed;
+  padding-left: 14px;
+  left: 20px;
+  bottom: 12px;
+  z-index: 100;
+  width: 46px;
+  transition: width .2s;
+  align-items: center;
+}

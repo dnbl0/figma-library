@@ -1,0 +1,14 @@
+/* Generated from Figma by sync-figma.sh */
+/* No matching Figma component found. Using token-derived fallback styles. */
+.root {
+  content: "";
+  display: block;
+  position: absolute;
+  border-bottom: 2px solid var(--ornaments-senkei-border-color);
+  height: 0;
+  transform: translateY(-2px);
+  width: 100%;
+  opacity: 0;
+  max-width: 0;
+  transition: opacity var(--ornaments-senkei-default-transition-duration) ease-in-out,max-width .2s ease-in-out;
+}

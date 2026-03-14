@@ -1,0 +1,9 @@
+/* Generated from Figma by sync-figma.sh */
+/* No matching Figma component found. Using token-derived fallback styles. */
+.root {
+  width: 100%;
+  height: 100%;
+  color: var(--ld-s-color-common-white);
+  display: flex;
+  pointer-events: auto;
+}

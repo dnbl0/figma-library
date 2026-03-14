@@ -1,0 +1,14 @@
+/* Generated from Figma by sync-figma.sh */
+/* Source node: 18874:16084 */
+.root {
+  display: flex;
+  flex-direction: column;
+  gap: var(--ld-s-dim-d-3);
+  padding: var(--ld-s-dim-d-2) var(--ld-s-dim-d-2) var(--ld-s-dim-d-2) var(--ld-s-dim-d-2);
+  border-radius: var(--ld-s-border-radius-small);
+  background-color: var(--ld-s-color-elevation-raised-lighter);
+  border: 1px solid rgba(23, 23, 23, 0.1);
+  width: fit-content;
+  height: fit-content;
+  box-shadow: 0px 8px 16px rgb(214, 211, 200);
+}

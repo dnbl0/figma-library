@@ -1,0 +1,8 @@
+/* Generated from Figma by sync-figma.sh */
+/* No matching Figma component found. Using token-derived fallback styles. */
+.root {
+  display: block;
+  opacity: var(--ld-c-section-color-default);
+  gap: var(--ld-c-section-default-letter-spacing);
+  padding: var(--ld-c-section-pad-less-h-pad);
+}

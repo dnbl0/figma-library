@@ -1,0 +1,11 @@
+/* Generated from Figma by sync-figma.sh */
+/* No matching Figma component found. Using token-derived fallback styles. */
+.root {
+  --ld-c-border-radius-rounded: var(--ld-s-border-radius-rounded);
+  --ld-c-border-radius-extra-large: var(--ld-s-border-radius-extra-large);
+  --ld-c-border-radius-large: var(--ld-s-border-radius-large);
+  --ld-c-border-radius-extra-medium: var(--ld-s-border-radius-extra-medium);
+  --ld-c-border-radius-medium: var(--ld-s-border-radius-medium);
+  --ld-c-border-radius-small: var(--ld-s-border-radius-small);
+  --ld-c-border-radius-none: var(--ld-s-border-radius-none);
+}

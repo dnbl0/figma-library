@@ -1,0 +1,13 @@
+/* Generated from Figma by sync-figma.sh */
+/* No matching Figma component found. Using token-derived fallback styles. */
+.root {
+  --lk-private-default-gap: var(--ld-c-row-gap);
+  --lk-private-column-gap: var(--lk-private-default-gap);
+  --lk-private-row-gap: var(--lk-private-column-gap);
+  container-type: inline-size;
+  display: flex;
+  gap: var(--lk-private-row-gap) var(--lk-private-column-gap);
+  flex-direction: row;
+  flex-wrap: wrap;
+  overflow: hidden;
+}

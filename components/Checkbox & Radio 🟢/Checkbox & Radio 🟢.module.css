@@ -1,0 +1,24 @@
+/* Generated from Figma by sync-figma.sh */
+/* No matching Figma component found. Using token-derived fallback styles. */
+.root {
+  --ld-c-box-pad-scaled-most: var(--ld-s-dim-scaled-most);
+  --ld-c-box-pad-scaled-even-more: var(--ld-s-dim-scaled-even-more);
+  --ld-c-box-pad-scaled-more: var(--ld-s-dim-scaled-more);
+  --ld-c-box-pad-scaled-default: var(--ld-s-dim-scaled-default);
+  --ld-c-box-pad-scaled-less: var(--ld-s-dim-scaled-less);
+  --ld-c-box-pad-scaled-even-less: var(--ld-s-dim-scaled-even-less);
+  --ld-c-box-pad-scaled-least: var(--ld-s-dim-scaled-least);
+  --ld-c-box-pad-static-5xl: var(--ld-s-dim-static-5xl);
+  --ld-c-box-pad-static-4xl: var(--ld-s-dim-static-4xl);
+  --ld-c-box-pad-static-3xl: var(--ld-s-dim-static-3xl);
+  --ld-c-box-pad-static-2xl: var(--ld-s-dim-static-2xl);
+  --ld-c-box-pad-static-xl: var(--ld-s-dim-static-xl);
+  --ld-c-box-pad-static-l: var(--ld-s-dim-static-l);
+  --ld-c-box-pad-static-m: var(--ld-s-dim-static-m);
+  --ld-c-box-pad-static-s: var(--ld-s-dim-static-s);
+  --ld-c-box-pad-static-xs: var(--ld-s-dim-static-xs);
+  --ld-c-box-pad-static-2xs: var(--ld-s-dim-static-2xs);
+  --ld-c-box-pad-static-3xs: var(--ld-s-dim-static-3xs);
+  --ld-c-box-pad-static-4xs: var(--ld-s-dim-static-4xs);
+  --ld-c-box-pad-static-none: var(--ld-s-dim-static-none);
+}

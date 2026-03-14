@@ -1,0 +1,11 @@
+/* Generated from Figma by sync-figma.sh */
+/* No matching Figma component found. Using token-derived fallback styles. */
+.root {
+  display: block;
+  background-color: var(--ld-c-chip-color-solid-hover-bg);
+  color: var(--ld-c-chip-color-ghost-hover-fg);
+  border: var(--ld-c-chip-color-ghost-success-border);
+  opacity: var(--ld-c-chip-opacity-disabled);
+  gap: var(--ld-c-chip-gap);
+  padding: var(--ld-c-chip-large-v-pad);
+}

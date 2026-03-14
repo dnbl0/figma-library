@@ -1,0 +1,17 @@
+/* Generated from Figma by sync-figma.sh */
+/* No matching Figma component found. Using token-derived fallback styles. */
+.root {
+  --ld-c-focus-outline-offset-smallest: -1px;
+  --ld-c-focus-outline-offset-smaller: 2px;
+  --ld-c-focus-outline-none: var(--ld-s-border-radius-none);
+  --ld-c-focus-outline-large: var(--ld-s-border-radius-large);
+  --ld-c-focus-outline-medium: var(--ld-s-border-radius-medium);
+  --ld-c-focus-outline-small: var(--ld-s-border-radius-small);
+  --ld-c-focus-outline-rounded: var(--ld-s-border-radius-rounded);
+  --ld-c-focus-outline-extra-large: var(--ld-s-border-radius-extra-large);
+  --ld-c-focus-outline-default: var(--ld-s-border-radius-extra-medium);
+  --ld-c-focus-outline-outline: 1px dashed var(--ld-s-color-accent-primary-default);
+  --ld-c-focus-outline-offset-default: var(--ld-s-dim-static-4xs);
+  --ld-c-focus-outline-success: 1px dashed var(--ld-s-color-utility-success-darker);
+  --ld-c-focus-outline-error: 1px dashed var(--ld-s-color-utility-error-default);
+}

@@ -1,0 +1,15 @@
+/* Generated from Figma by sync-figma.sh */
+/* No matching Figma component found. Using token-derived fallback styles. */
+.root {
+  position: absolute;
+  z-index: -1;
+  display: block;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: var(--primary-nav-container-shadow-height);
+  pointer-events: none;
+  background: var(--ld-color-legacy-lexus-brand-black);
+  -webkit-mask-image: linear-gradient(rgba(0,0,0,.85),rgba(0,0,0,.541) 34%,rgba(0,0,0,.382) 47%,rgba(0,0,0,.278) 56.5%,rgba(0,0,0,.126) 73%,rgba(0,0,0,.075) 80.2%,rgba(0,0,0,.021) 91%,rgba(0,0,0,.002) 98.2%,transparent);
+  mask-image: linear-gradient(rgba(0,0,0,.85),rgba(0,0,0,.541) 34%,rgba(0,0,0,.382) 47%,rgba(0,0,0,.278) 56.5%,rgba(0,0,0,.126) 73%,rgba(0,0,0,.075) 80.2%,rgba(0,0,0,.021) 91%,rgba(0,0,0,.002) 98.2%,transparent);
+}

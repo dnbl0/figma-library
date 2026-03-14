@@ -1,0 +1,10 @@
+/* Generated from Figma by sync-figma.sh */
+/* No matching Figma component found. Using token-derived fallback styles. */
+.root {
+  display: block;
+  background-color: var(--ld-c-tooltip-popup-background);
+  color: var(--ld-c-tooltip-popup-text);
+  border-radius: var(--ld-c-tooltip-popup-border-radius);
+  border: var(--ld-c-tooltip-popup-border);
+  margin: var(--ld-c-tooltip-popup-margin);
+}

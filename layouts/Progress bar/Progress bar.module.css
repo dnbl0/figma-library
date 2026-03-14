@@ -1,0 +1,8 @@
+/* Generated from Figma by sync-figma.sh */
+/* No matching Figma component found. Using token-derived fallback styles. */
+.root {
+  display: flex;
+  height: var(--ld-c-progress-bar-height);
+  width: 100%;
+  background-color: var(--ld-c-progress-bar-base);
+}

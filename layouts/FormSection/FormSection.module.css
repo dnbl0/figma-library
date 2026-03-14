@@ -1,0 +1,16 @@
+/* Generated from Figma by sync-figma.sh */
+/* No matching Figma component found. Using token-derived fallback styles. */
+.root {
+  --ld-c-form-section-box-shadow-focus-type: var(--ld-s-box-shadow-more-type);
+  --ld-c-form-section-box-shadow-focus-spread: var(--ld-s-box-shadow-more-spread);
+  --ld-c-form-section-box-shadow-focus-blur: var(--ld-s-box-shadow-more-blur);
+  --ld-c-form-section-box-shadow-focus-y: var(--ld-s-box-shadow-more-y);
+  --ld-c-form-section-box-shadow-focus-x: var(--ld-s-box-shadow-more-x);
+  --ld-c-form-section-border-radius: var(--ld-s-border-radius-extra-large);
+  --ld-c-form-section-default: 1px solid var(--ld-s-color-utility-modifiers-midlight);
+  --ld-c-form-section-v-pad: var(--ld-s-dim-scaled-default);
+  --ld-c-form-section-h-pad: var(--ld-s-dim-scaled-default);
+  --ld-c-form-section-box-shadow-focus-color: var(--ld-s-box-shadow-more-color);
+  --ld-c-form-section-focus: 2px solid var(--ld-s-color-accent-primary-default);
+  --ld-c-form-section-bg: var(--ld-s-color-elevation-raised-darker);
+}

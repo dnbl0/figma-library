@@ -1,0 +1,9 @@
+/* Generated from Figma by sync-figma.sh */
+/* No matching Figma component found. Using token-derived fallback styles. */
+.root {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: var(--ld-c-top-banner-bg);
+  color: var(--ld-c-top-banner-fg);
+}

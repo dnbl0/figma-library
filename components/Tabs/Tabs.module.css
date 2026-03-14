@@ -1,0 +1,10 @@
+/* Generated from Figma by sync-figma.sh */
+/* Source node: 2186:32889 */
+.root {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: var(--ld-s-dim-d-2);
+  width: fit-content;
+  height: fit-content;
+}

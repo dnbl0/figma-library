@@ -1,0 +1,16 @@
+/* Generated from Figma by sync-figma.sh */
+/* No matching Figma component found. Using token-derived fallback styles. */
+.root {
+  --ld-c-container-width-3col-max-w: var(--ld-s-sz-columns-3col-max-w);
+  --ld-c-container-width-10col-max-w: var(--ld-s-sz-columns-10col-max-w);
+  --ld-c-container-width-12col-max-w: var(--ld-s-sz-columns-12col-max-w);
+  --ld-c-container-width-12col-min-w: var(--ld-s-sz-columns-12col-min-w);
+  --ld-c-container-width-8col-max-w: var(--ld-s-sz-columns-8col-max-w);
+  --ld-c-container-width-8col-min-w: var(--ld-s-sz-columns-8col-min-w);
+  --ld-c-container-width-6col-max-w: var(--ld-s-sz-columns-6col-max-w);
+  --ld-c-container-width-6col-min-w: var(--ld-s-sz-columns-6col-min-w);
+  --ld-c-container-width-4col-max-w: var(--ld-s-sz-columns-4col-max-w);
+  --ld-c-container-width-4col-min-w: var(--ld-s-sz-columns-4col-min-w);
+  --ld-c-container-width-full-width-max-w: var(--ld-s-sz-columns-full-width-max-w);
+  --ld-c-container-width-full-width-min-w: var(--ld-s-sz-columns-full-width-min-w);
+}

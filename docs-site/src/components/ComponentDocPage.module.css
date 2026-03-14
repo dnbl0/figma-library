@@ -1,0 +1,197 @@
+.section {
+  margin-top: 1rem;
+}
+
+.kicker {
+  color: var(--ifm-color-emphasis-700);
+}
+
+.tabNav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin: 0.75rem 0;
+}
+
+.tabControl {
+  border: 1px solid var(--ifm-color-emphasis-300);
+  border-radius: 999px;
+  background: var(--ifm-background-surface-color);
+  color: inherit;
+  padding: 0.3rem 0.8rem;
+  cursor: pointer;
+}
+
+.tabControlActive {
+  border-color: var(--ifm-color-primary);
+  background: color-mix(in srgb, var(--ifm-color-primary) 10%, transparent);
+}
+
+.metaGrid {
+  display: grid;
+  gap: 0.5rem;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  margin: 0.5rem 0 1rem;
+}
+
+.metaCard {
+  border: 1px solid var(--ifm-color-emphasis-300);
+  border-radius: 10px;
+  padding: 0.75rem;
+  background: var(--ifm-background-surface-color);
+}
+
+.metaLabel {
+  display: block;
+  font-size: 0.75rem;
+  color: var(--ifm-color-emphasis-700);
+  margin-bottom: 0.25rem;
+}
+
+.preview {
+  border: 1px dashed var(--ifm-color-emphasis-300);
+  border-radius: 10px;
+  padding: 1rem;
+  min-height: 90px;
+  display: flex;
+  align-items: center;
+}
+
+.playground {
+  border: 1px dashed var(--ifm-color-emphasis-300);
+  border-radius: 10px;
+  padding: 1rem;
+  margin-bottom: 1rem;
+}
+
+.controls {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  margin-bottom: 0.75rem;
+}
+
+.controlItem {
+  display: flex;
+  align-items: center;
+  gap: 0.45rem;
+}
+
+.controlItemCheckbox {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+}
+
+.previewSurface {
+  border: 1px solid var(--ifm-color-emphasis-300);
+  border-radius: 10px;
+  padding: 0.8rem;
+}
+
+.soft {
+  background: var(--ifm-background-surface-color);
+}
+
+.lego {
+  background: color-mix(in srgb, var(--ifm-color-primary) 8%, var(--ifm-background-surface-color));
+}
+
+.stack {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.accordionItem {
+  border: 1px solid var(--ifm-color-emphasis-300);
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.toggleButton {
+  width: 100%;
+  text-align: left;
+  border: 0;
+  padding: 0.55rem 0.75rem;
+  background: transparent;
+  color: inherit;
+  cursor: pointer;
+}
+
+.panelBody {
+  padding: 0.55rem 0.75rem;
+  border-top: 1px solid var(--ifm-color-emphasis-300);
+}
+
+.tabRow {
+  display: flex;
+  gap: 0.4rem;
+  margin-bottom: 0.5rem;
+}
+
+.tabButton {
+  border: 1px solid var(--ifm-color-emphasis-300);
+  border-radius: 7px;
+  padding: 0.3rem 0.6rem;
+  background: var(--ifm-background-surface-color);
+  color: inherit;
+  cursor: pointer;
+}
+
+.activeTab {
+  border-color: var(--ifm-color-primary);
+}
+
+.modalShell {
+  margin-top: 0.5rem;
+  border: 1px solid var(--ifm-color-emphasis-300);
+  border-radius: 8px;
+  padding: 0.7rem;
+  background: var(--ifm-background-surface-color);
+}
+
+.textInput {
+  border: 1px solid var(--ifm-color-emphasis-400);
+  border-radius: 8px;
+  padding: 0.45rem 0.55rem;
+  width: min(100%, 320px);
+  background: var(--ifm-background-surface-color);
+  color: inherit;
+}
+
+.helperText {
+  font-size: 0.9rem;
+  color: var(--ifm-color-emphasis-700);
+}
+
+.codeBlock {
+  border: 1px solid var(--ifm-color-emphasis-300);
+  border-radius: 10px;
+  padding: 0.75rem;
+  overflow: auto;
+  background: var(--ifm-code-background);
+}
+
+.status {
+  display: inline-flex;
+  align-items: center;
+  border-radius: 999px;
+  padding: 0.15rem 0.6rem;
+  font-size: 0.75rem;
+  border: 1px solid transparent;
+}
+
+.good {
+  background: rgba(46, 204, 113, 0.12);
+  border-color: rgba(46, 204, 113, 0.45);
+}
+
+.warn {
+  background: rgba(243, 156, 18, 0.12);
+  border-color: rgba(243, 156, 18, 0.45);
+}
+
+.linkRow {
+  margin-top: 0.75rem;
+}

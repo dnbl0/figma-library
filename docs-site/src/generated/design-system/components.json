@@ -10,7 +10,9 @@
     "hasCss": true,
     "renderable": true,
     "sourceLines": 12,
-    "cssVarRefs": 0
+    "cssVarRefs": 0,
+    "docSlug": "old",
+    "docPath": "/docs/components/old"
   },
   {
     "key": "components/↳  Documentation template",
@@ -23,7 +25,9 @@
     "hasCss": true,
     "renderable": true,
     "sourceLines": 12,
-    "cssVarRefs": 0
+    "cssVarRefs": 0,
+    "docSlug": "documentation-template",
+    "docPath": "/docs/components/documentation-template"
   },
   {
     "key": "components/↳ Values",
@@ -36,7 +40,9 @@
     "hasCss": true,
     "renderable": true,
     "sourceLines": 12,
-    "cssVarRefs": 0
+    "cssVarRefs": 0,
+    "docSlug": "values",
+    "docPath": "/docs/components/values"
   },
   {
     "key": "components/❖ COMPONENTS",
@@ -49,7 +55,9 @@
     "hasCss": true,
     "renderable": true,
     "sourceLines": 12,
-    "cssVarRefs": 2
+    "cssVarRefs": 2,
+    "docSlug": "components",
+    "docPath": "/docs/components/components"
   },
   {
     "key": "components/Accordion",
@@ -62,7 +70,9 @@
     "hasCss": true,
     "renderable": true,
     "sourceLines": 144,
-    "cssVarRefs": 0
+    "cssVarRefs": 0,
+    "docSlug": "accordion",
+    "docPath": "/docs/components/accordion"
   },
   {
     "key": "components/Accordion 🟢",
@@ -75,7 +85,9 @@
     "hasCss": true,
     "renderable": true,
     "sourceLines": 12,
-    "cssVarRefs": 0
+    "cssVarRefs": 0,
+    "docSlug": "accordion-2",
+    "docPath": "/docs/components/accordion-2"
   },
   {
     "key": "components/AccordionGroup",
@@ -88,7 +100,9 @@
     "hasCss": true,
     "renderable": true,
     "sourceLines": 20,
-    "cssVarRefs": 0
+    "cssVarRefs": 0,
+    "docSlug": "accordiongroup",
+    "docPath": "/docs/components/accordiongroup"
   },
   {
     "key": "components/Alert",
@@ -101,7 +115,9 @@
     "hasCss": true,
     "renderable": true,
     "sourceLines": 20,
-    "cssVarRefs": 0
+    "cssVarRefs": 38,
+    "docSlug": "alert",
+    "docPath": "/docs/components/alert"
   },
   {
     "key": "components/Alert 🟢",
@@ -114,7 +130,9 @@
     "hasCss": true,
     "renderable": true,
     "sourceLines": 12,
-    "cssVarRefs": 0
+    "cssVarRefs": 38,
+    "docSlug": "alert-2",
+    "docPath": "/docs/components/alert-2"
   },
   {
     "key": "components/AnimateInView",
@@ -127,7 +145,9 @@
     "hasCss": true,
     "renderable": true,
     "sourceLines": 20,
-    "cssVarRefs": 0
+    "cssVarRefs": 0,
+    "docSlug": "animateinview",
+    "docPath": "/docs/components/animateinview"
   },
   {
     "key": "components/Autocomplete",
@@ -140,7 +160,9 @@
     "hasCss": true,
     "renderable": true,
     "sourceLines": 20,
-    "cssVarRefs": 0
+    "cssVarRefs": 0,
+    "docSlug": "autocomplete",
+    "docPath": "/docs/components/autocomplete"
   },
   {
     "key": "components/Autocomplete 🟢",
@@ -153,7 +175,9 @@
     "hasCss": true,
     "renderable": true,
     "sourceLines": 12,
-    "cssVarRefs": 0
+    "cssVarRefs": 0,
+    "docSlug": "autocomplete-2",
+    "docPath": "/docs/components/autocomplete-2"
   },
   {
     "key": "components/BackToTop",
@@ -166,7 +190,9 @@
     "hasCss": true,
     "renderable": true,
     "sourceLines": 20,
-    "cssVarRefs": 0
+    "cssVarRefs": 0,
+    "docSlug": "backtotop",
+    "docPath": "/docs/components/backtotop"
   },
   {
     "key": "components/Bar Graph 🟢",
@@ -179,7 +205,9 @@
     "hasCss": true,
     "renderable": true,
     "sourceLines": 12,
-    "cssVarRefs": 0
+    "cssVarRefs": 2,
+    "docSlug": "bar-graph",
+    "docPath": "/docs/components/bar-graph"
   },
   {
     "key": "components/BarGraph",
@@ -192,7 +220,9 @@
     "hasCss": true,
     "renderable": true,
     "sourceLines": 20,
-    "cssVarRefs": 0
+    "cssVarRefs": 20,
+    "docSlug": "bargraph",
+    "docPath": "/docs/components/bargraph"
   },
   {
     "key": "components/BorderRadius",
@@ -205,7 +235,9 @@
     "hasCss": true,
     "renderable": true,
     "sourceLines": 20,
-    "cssVarRefs": 0
+    "cssVarRefs": 7,
+    "docSlug": "borderradius",
+    "docPath": "/docs/components/borderradius"
   },
   {
     "key": "components/Box",
@@ -218,7 +250,9 @@
     "hasCss": true,
     "renderable": true,
     "sourceLines": 20,
-    "cssVarRefs": 0
+    "cssVarRefs": 0,
+    "docSlug": "box",
+    "docPath": "/docs/components/box"
   },
   {
     "key": "components/Breadcrumbs",
@@ -231,7 +265,9 @@
     "hasCss": true,
     "renderable": true,
     "sourceLines": 20,
-    "cssVarRefs": 0
+    "cssVarRefs": 20,
+    "docSlug": "breadcrumbs",
+    "docPath": "/docs/components/breadcrumbs"
   },
   {
     "key": "components/Breadcrumbs, sticky nav, secondary nav (WIP)",
@@ -244,7 +280,9 @@
     "hasCss": true,
     "renderable": true,
     "sourceLines": 12,
-    "cssVarRefs": 0
+    "cssVarRefs": 20,
+    "docSlug": "breadcrumbs-sticky-nav-secondary-nav-wip",
+    "docPath": "/docs/components/breadcrumbs-sticky-nav-secondary-nav-wip"
   },
   {
     "key": "components/Button",
@@ -257,7 +295,9 @@
     "hasCss": true,
     "renderable": true,
     "sourceLines": 20,
-    "cssVarRefs": 0
+    "cssVarRefs": 0,
+    "docSlug": "button",
+    "docPath": "/docs/components/button"
   },
   {
     "key": "components/Button  (docs change requred)🔴",
@@ -270,7 +310,9 @@
     "hasCss": true,
     "renderable": true,
     "sourceLines": 12,
-    "cssVarRefs": 0
+    "cssVarRefs": 0,
+    "docSlug": "button-docs-change-requred",
+    "docPath": "/docs/components/button-docs-change-requred"
   },
   {
     "key": "components/Car Card",
@@ -283,7 +325,9 @@
     "hasCss": true,
     "renderable": true,
     "sourceLines": 12,
-    "cssVarRefs": 0
+    "cssVarRefs": 0,
+    "docSlug": "car-card",
+    "docPath": "/docs/components/car-card"
   },
   {
     "key": "components/Card",
@@ -296,7 +340,9 @@
     "hasCss": true,
     "renderable": true,
     "sourceLines": 20,
-    "cssVarRefs": 1
+    "cssVarRefs": 1,
+    "docSlug": "card",
+    "docPath": "/docs/components/card"
   },
   {
     "key": "components/Card table ",
@@ -309,7 +355,9 @@
     "hasCss": true,
     "renderable": true,
     "sourceLines": 12,
-    "cssVarRefs": 0
+    "cssVarRefs": 0,
+    "docSlug": "card-table",
+    "docPath": "/docs/components/card-table"
   },
   {
     "key": "components/Card with header ",
@@ -322,7 +370,9 @@
     "hasCss": true,
     "renderable": true,
     "sourceLines": 12,
-    "cssVarRefs": 0
+    "cssVarRefs": 0,
+    "docSlug": "card-with-header",
+    "docPath": "/docs/components/card-with-header"
   },
   {
     "key": "components/CardTable",
@@ -335,7 +385,9 @@
     "hasCss": true,
     "renderable": true,
     "sourceLines": 20,
-    "cssVarRefs": 0
+    "cssVarRefs": 0,
+    "docSlug": "cardtable",
+    "docPath": "/docs/components/cardtable"
   },
   {
     "key": "components/Carousel",
@@ -348,7 +400,9 @@
     "hasCss": true,
     "renderable": true,
     "sourceLines": 20,
-    "cssVarRefs": 3
+    "cssVarRefs": 3,
+    "docSlug": "carousel",
+    "docPath": "/docs/components/carousel"
   },
   {
     "key": "components/Carousel (copy from GX) Docu needs updating",
@@ -361,7 +415,9 @@
     "hasCss": true,
     "renderable": true,
     "sourceLines": 12,
-    "cssVarRefs": 3
+    "cssVarRefs": 3,
+    "docSlug": "carousel-copy-from-gx-docu-needs-updating",
+    "docPath": "/docs/components/carousel-copy-from-gx-docu-needs-updating"
   },
   {
     "key": "components/Cell",
@@ -374,7 +430,9 @@
     "hasCss": true,
     "renderable": true,
     "sourceLines": 20,
-    "cssVarRefs": 0
+    "cssVarRefs": 1,
+    "docSlug": "cell",
+    "docPath": "/docs/components/cell"
   },
   {
     "key": "components/Checkbox & Radio 🟢",
@@ -387,7 +445,9 @@
     "hasCss": true,
     "renderable": true,
     "sourceLines": 12,
-    "cssVarRefs": 0
+    "cssVarRefs": 20,
+    "docSlug": "checkbox-radio",
+    "docPath": "/docs/components/checkbox-radio"
   },
   {
     "key": "components/CheckboxGroup",
@@ -400,7 +460,9 @@
     "hasCss": true,
     "renderable": true,
     "sourceLines": 20,
-    "cssVarRefs": 0
+    "cssVarRefs": 20,
+    "docSlug": "checkboxgroup",
+    "docPath": "/docs/components/checkboxgroup"
   },
   {
     "key": "components/CheckList",
@@ -413,7 +475,9 @@
     "hasCss": true,
     "renderable": true,
     "sourceLines": 20,
-    "cssVarRefs": 0
+    "cssVarRefs": 0,
+    "docSlug": "checklist",
+    "docPath": "/docs/components/checklist"
   },
   {
     "key": "components/Chip",
@@ -426,7 +490,9 @@
     "hasCss": true,
     "renderable": true,
     "sourceLines": 20,
-    "cssVarRefs": 0
+    "cssVarRefs": 6,
+    "docSlug": "chip",
+    "docPath": "/docs/components/chip"
   },
   {
     "key": "components/Chip 🟠(DEV PRE-CHECKED)",
@@ -439,7 +505,9 @@
     "hasCss": true,
     "renderable": true,
     "sourceLines": 12,
-    "cssVarRefs": 0
+    "cssVarRefs": 39,
+    "docSlug": "chip-dev-pre-checked",
+    "docPath": "/docs/components/chip-dev-pre-checked"
   },
   {
     "key": "components/Colour (Reference)",
@@ -452,7 +520,9 @@
     "hasCss": true,
     "renderable": true,
     "sourceLines": 12,
-    "cssVarRefs": 2
+    "cssVarRefs": 2,
+    "docSlug": "colour-reference",
+    "docPath": "/docs/components/colour-reference"
   },
   {
     "key": "components/common",
@@ -465,7 +535,9 @@
     "hasCss": true,
     "renderable": true,
     "sourceLines": 20,
-    "cssVarRefs": 0
+    "cssVarRefs": 0,
+    "docSlug": "common",
+    "docPath": "/docs/components/common"
   },
   {
     "key": "components/Container",
@@ -478,7 +550,9 @@
     "hasCss": true,
     "renderable": true,
     "sourceLines": 20,
-    "cssVarRefs": 5
+    "cssVarRefs": 5,
+    "docSlug": "container",
+    "docPath": "/docs/components/container"
   },
   {
     "key": "components/Content layouts",
@@ -491,7 +565,9 @@
     "hasCss": true,
     "renderable": true,
     "sourceLines": 12,
-    "cssVarRefs": 7
+    "cssVarRefs": 7,
+    "docSlug": "content-layouts",
+    "docPath": "/docs/components/content-layouts"
   },
   {
     "key": "components/ContentBlock",
@@ -504,7 +580,9 @@
     "hasCss": true,
     "renderable": true,
     "sourceLines": 20,
-    "cssVarRefs": 0
+    "cssVarRefs": 0,
+    "docSlug": "contentblock",
+    "docPath": "/docs/components/contentblock"
   },
   {
     "key": "components/ContentBlockInnerContainer",
@@ -517,7 +595,9 @@
     "hasCss": true,
     "renderable": true,
     "sourceLines": 20,
-    "cssVarRefs": 0
+    "cssVarRefs": 0,
+    "docSlug": "contentblockinnercontainer",
+    "docPath": "/docs/components/contentblockinnercontainer"
   },
   {
     "key": "components/Date Picker",
@@ -530,7 +610,9 @@
     "hasCss": true,
     "renderable": true,
     "sourceLines": 12,
-    "cssVarRefs": 0
+    "cssVarRefs": 0,
+    "docSlug": "date-picker",
+    "docPath": "/docs/components/date-picker"
   },
   {
     "key": "components/DatePicker",
@@ -543,7 +625,9 @@
     "hasCss": true,
     "renderable": true,
     "sourceLines": 20,
-    "cssVarRefs": 0
+    "cssVarRefs": 38,
+    "docSlug": "datepicker",
+    "docPath": "/docs/components/datepicker"
   },
   {
     "key": "components/DealerContactTile",
@@ -556,7 +640,9 @@
     "hasCss": true,
     "renderable": true,
     "sourceLines": 20,
-    "cssVarRefs": 0
+    "cssVarRefs": 2,
+    "docSlug": "dealercontacttile",
+    "docPath": "/docs/components/dealercontacttile"
   },
   {
     "key": "components/Decorative Text, Decorative Car Card ",
@@ -569,7 +655,9 @@
     "hasCss": true,
     "renderable": true,
     "sourceLines": 12,
-    "cssVarRefs": 0
+    "cssVarRefs": 0,
+    "docSlug": "decorative-text-decorative-car-card",
+    "docPath": "/docs/components/decorative-text-decorative-car-card"
   },
   {
     "key": "components/DecorativeCarCard",
@@ -582,7 +670,9 @@
     "hasCss": true,
     "renderable": true,
     "sourceLines": 20,
-    "cssVarRefs": 0
+    "cssVarRefs": 0,
+    "docSlug": "decorativecarcard",
+    "docPath": "/docs/components/decorativecarcard"
   },
   {
     "key": "components/DecorativeText",
@@ -595,7 +685,9 @@
     "hasCss": true,
     "renderable": true,
     "sourceLines": 20,
-    "cssVarRefs": 0
+    "cssVarRefs": 3,
+    "docSlug": "decorativetext",
+    "docPath": "/docs/components/decorativetext"
   },
   {
     "key": "components/Disclaimer",
@@ -608,7 +700,9 @@
     "hasCss": true,
     "renderable": true,
     "sourceLines": 20,
-    "cssVarRefs": 0
+    "cssVarRefs": 0,
+    "docSlug": "disclaimer",
+    "docPath": "/docs/components/disclaimer"
   },
   {
     "key": "components/Disclaimer [Sitecore]",
@@ -621,7 +715,9 @@
     "hasCss": true,
     "renderable": true,
     "sourceLines": 12,
-    "cssVarRefs": 0
+    "cssVarRefs": 0,
+    "docSlug": "disclaimer-sitecore",
+    "docPath": "/docs/components/disclaimer-sitecore"
   },
   {
     "key": "components/Discovery",
@@ -634,7 +730,9 @@
     "hasCss": true,
     "renderable": true,
     "sourceLines": 12,
-    "cssVarRefs": 0
+    "cssVarRefs": 0,
+    "docSlug": "discovery",
+    "docPath": "/docs/components/discovery"
   },
   {
     "key": "components/Divider",
@@ -647,7 +745,9 @@
     "hasCss": true,
     "renderable": true,
     "sourceLines": 20,
-    "cssVarRefs": 0
+    "cssVarRefs": 0,
+    "docSlug": "divider",
+    "docPath": "/docs/components/divider"
   },
   {
     "key": "components/Divider 🟢",
@@ -660,7 +760,9 @@
     "hasCss": true,
     "renderable": true,
     "sourceLines": 12,
-    "cssVarRefs": 0
+    "cssVarRefs": 0,
+    "docSlug": "divider-2",
+    "docPath": "/docs/components/divider-2"
   },
   {
     "key": "components/Dot stack",
@@ -673,7 +775,9 @@
     "hasCss": true,
     "renderable": true,
     "sourceLines": 12,
-    "cssVarRefs": 0
+    "cssVarRefs": 3,
+    "docSlug": "dot-stack",
+    "docPath": "/docs/components/dot-stack"
   },
   {
     "key": "components/DotStack",
@@ -686,7 +790,9 @@
     "hasCss": true,
     "renderable": true,
     "sourceLines": 20,
-    "cssVarRefs": 0
+    "cssVarRefs": 14,
+    "docSlug": "dotstack",
+    "docPath": "/docs/components/dotstack"
   },
   {
     "key": "components/DynamicMedia",
@@ -699,7 +805,9 @@
     "hasCss": true,
     "renderable": true,
     "sourceLines": 20,
-    "cssVarRefs": 0
+    "cssVarRefs": 1,
+    "docSlug": "dynamicmedia",
+    "docPath": "/docs/components/dynamicmedia"
   },
   {
     "key": "components/Filter Slide",
@@ -712,7 +820,9 @@
     "hasCss": true,
     "renderable": true,
     "sourceLines": 12,
-    "cssVarRefs": 0
+    "cssVarRefs": 0,
+    "docSlug": "filter-slide",
+    "docPath": "/docs/components/filter-slide"
   },
   {
     "key": "components/Focus Outline 🟢",
@@ -725,7 +835,9 @@
     "hasCss": true,
     "renderable": true,
     "sourceLines": 12,
-    "cssVarRefs": 0
+    "cssVarRefs": 1,
+    "docSlug": "focus-outline",
+    "docPath": "/docs/components/focus-outline"
   },
   {
     "key": "components/FocusBlocker",
@@ -738,7 +850,9 @@
     "hasCss": true,
     "renderable": true,
     "sourceLines": 20,
-    "cssVarRefs": 0
+    "cssVarRefs": 0,
+    "docSlug": "focusblocker",
+    "docPath": "/docs/components/focusblocker"
   },
   {
     "key": "components/FocusCatcher",
@@ -751,7 +865,9 @@
     "hasCss": true,
     "renderable": true,
     "sourceLines": 20,
-    "cssVarRefs": 0
+    "cssVarRefs": 0,
+    "docSlug": "focuscatcher",
+    "docPath": "/docs/components/focuscatcher"
   },
   {
     "key": "components/FocusOutline",
@@ -764,7 +880,9 @@
     "hasCss": true,
     "renderable": true,
     "sourceLines": 20,
-    "cssVarRefs": 0
+    "cssVarRefs": 11,
+    "docSlug": "focusoutline",
+    "docPath": "/docs/components/focusoutline"
   },
   {
     "key": "components/Footer",
@@ -777,7 +895,9 @@
     "hasCss": true,
     "renderable": true,
     "sourceLines": 20,
-    "cssVarRefs": 0
+    "cssVarRefs": 2,
+    "docSlug": "footer",
+    "docPath": "/docs/components/footer"
   },
   {
     "key": "components/Form Section",
@@ -790,7 +910,9 @@
     "hasCss": true,
     "renderable": true,
     "sourceLines": 12,
-    "cssVarRefs": 0
+    "cssVarRefs": 5,
+    "docSlug": "form-section",
+    "docPath": "/docs/components/form-section"
   },
   {
     "key": "components/Form Typography (NO DOC) - under form section right now",
@@ -803,7 +925,9 @@
     "hasCss": true,
     "renderable": true,
     "sourceLines": 12,
-    "cssVarRefs": 0
+    "cssVarRefs": 0,
+    "docSlug": "form-typography-no-doc-under-form-section-right-now",
+    "docPath": "/docs/components/form-typography-no-doc-under-form-section-right-now"
   },
   {
     "key": "components/FormContainer",
@@ -816,7 +940,9 @@
     "hasCss": true,
     "renderable": true,
     "sourceLines": 20,
-    "cssVarRefs": 0
+    "cssVarRefs": 38,
+    "docSlug": "formcontainer",
+    "docPath": "/docs/components/formcontainer"
   },
   {
     "key": "components/FormHelperText",
@@ -829,7 +955,9 @@
     "hasCss": true,
     "renderable": true,
     "sourceLines": 20,
-    "cssVarRefs": 0
+    "cssVarRefs": 1,
+    "docSlug": "formhelpertext",
+    "docPath": "/docs/components/formhelpertext"
   },
   {
     "key": "components/FormSection",
@@ -842,7 +970,9 @@
     "hasCss": true,
     "renderable": true,
     "sourceLines": 20,
-    "cssVarRefs": 0
+    "cssVarRefs": 12,
+    "docSlug": "formsection",
+    "docPath": "/docs/components/formsection"
   },
   {
     "key": "components/FormTypography",
@@ -855,7 +985,9 @@
     "hasCss": true,
     "renderable": true,
     "sourceLines": 20,
-    "cssVarRefs": 0
+    "cssVarRefs": 0,
+    "docSlug": "formtypography",
+    "docPath": "/docs/components/formtypography"
   },
   {
     "key": "components/Generic Tile ",
@@ -868,7 +1000,9 @@
     "hasCss": true,
     "renderable": true,
     "sourceLines": 12,
-    "cssVarRefs": 0
+    "cssVarRefs": 0,
+    "docSlug": "generic-tile",
+    "docPath": "/docs/components/generic-tile"
   },
   {
     "key": "components/GenericLink",
@@ -881,7 +1015,9 @@
     "hasCss": true,
     "renderable": true,
     "sourceLines": 20,
-    "cssVarRefs": 0
+    "cssVarRefs": 6,
+    "docSlug": "genericlink",
+    "docPath": "/docs/components/genericlink"
   },
   {
     "key": "components/Global Footer, Footer",
@@ -894,7 +1030,9 @@
     "hasCss": true,
     "renderable": true,
     "sourceLines": 12,
-    "cssVarRefs": 0
+    "cssVarRefs": 2,
+    "docSlug": "global-footer-footer",
+    "docPath": "/docs/components/global-footer-footer"
   },
   {
     "key": "components/Global Menu (current components)",
@@ -907,7 +1045,9 @@
     "hasCss": true,
     "renderable": true,
     "sourceLines": 12,
-    "cssVarRefs": 2
+    "cssVarRefs": 2,
+    "docSlug": "global-menu-current-components",
+    "docPath": "/docs/components/global-menu-current-components"
   },
   {
     "key": "components/Global Menu (WIP)",
@@ -920,7 +1060,9 @@
     "hasCss": true,
     "renderable": true,
     "sourceLines": 12,
-    "cssVarRefs": 0
+    "cssVarRefs": 0,
+    "docSlug": "global-menu-wip",
+    "docPath": "/docs/components/global-menu-wip"
   },
   {
     "key": "components/Global Nav ",
@@ -933,7 +1075,9 @@
     "hasCss": true,
     "renderable": true,
     "sourceLines": 12,
-    "cssVarRefs": 0
+    "cssVarRefs": 0,
+    "docSlug": "global-nav",
+    "docPath": "/docs/components/global-nav"
   },
   {
     "key": "components/GlobalFooter",
@@ -946,7 +1090,9 @@
     "hasCss": true,
     "renderable": true,
     "sourceLines": 20,
-    "cssVarRefs": 0
+    "cssVarRefs": 2,
+    "docSlug": "globalfooter",
+    "docPath": "/docs/components/globalfooter"
   },
   {
     "key": "components/GlobalStylesScope",
@@ -959,7 +1105,9 @@
     "hasCss": true,
     "renderable": true,
     "sourceLines": 20,
-    "cssVarRefs": 0
+    "cssVarRefs": 0,
+    "docSlug": "globalstylesscope",
+    "docPath": "/docs/components/globalstylesscope"
   },
   {
     "key": "components/Graveyard",
@@ -972,7 +1120,9 @@
     "hasCss": true,
     "renderable": true,
     "sourceLines": 12,
-    "cssVarRefs": 0
+    "cssVarRefs": 0,
+    "docSlug": "graveyard",
+    "docPath": "/docs/components/graveyard"
   },
   {
     "key": "components/Grid",
@@ -985,7 +1135,9 @@
     "hasCss": true,
     "renderable": true,
     "sourceLines": 20,
-    "cssVarRefs": 0
+    "cssVarRefs": 1,
+    "docSlug": "grid",
+    "docPath": "/docs/components/grid"
   },
   {
     "key": "components/Grid (copy from GX)",
@@ -998,7 +1150,9 @@
     "hasCss": true,
     "renderable": true,
     "sourceLines": 12,
-    "cssVarRefs": 0
+    "cssVarRefs": 1,
+    "docSlug": "grid-copy-from-gx",
+    "docPath": "/docs/components/grid-copy-from-gx"
   },
   {
     "key": "components/Gx components",
@@ -1011,7 +1165,9 @@
     "hasCss": true,
     "renderable": true,
     "sourceLines": 12,
-    "cssVarRefs": 2
+    "cssVarRefs": 2,
+    "docSlug": "gx-components",
+    "docPath": "/docs/components/gx-components"
   },
   {
     "key": "components/Heading and Text 🟢",
@@ -1024,7 +1180,9 @@
     "hasCss": true,
     "renderable": true,
     "sourceLines": 12,
-    "cssVarRefs": 1
+    "cssVarRefs": 1,
+    "docSlug": "heading-and-text",
+    "docPath": "/docs/components/heading-and-text"
   },
   {
     "key": "components/HeadingProvider",
@@ -1037,7 +1195,9 @@
     "hasCss": true,
     "renderable": true,
     "sourceLines": 20,
-    "cssVarRefs": 0
+    "cssVarRefs": 0,
+    "docSlug": "headingprovider",
+    "docPath": "/docs/components/headingprovider"
   },
   {
     "key": "components/Headless but not LK components",
@@ -1050,7 +1210,9 @@
     "hasCss": true,
     "renderable": true,
     "sourceLines": 12,
-    "cssVarRefs": 2
+    "cssVarRefs": 2,
+    "docSlug": "headless-but-not-lk-components",
+    "docPath": "/docs/components/headless-but-not-lk-components"
   },
   {
     "key": "components/Hero",
@@ -1063,7 +1225,9 @@
     "hasCss": true,
     "renderable": true,
     "sourceLines": 12,
-    "cssVarRefs": 6
+    "cssVarRefs": 6,
+    "docSlug": "hero",
+    "docPath": "/docs/components/hero"
   },
   {
     "key": "components/Horizontal Scroll Control (in dev) [don't need anymore]",
@@ -1076,7 +1240,9 @@
     "hasCss": true,
     "renderable": true,
     "sourceLines": 12,
-    "cssVarRefs": 0
+    "cssVarRefs": 0,
+    "docSlug": "horizontal-scroll-control-in-dev-don-t-need-anymore",
+    "docPath": "/docs/components/horizontal-scroll-control-in-dev-don-t-need-anymore"
   },
   {
     "key": "components/Icon Button",
@@ -1089,7 +1255,9 @@
     "hasCss": true,
     "renderable": true,
     "sourceLines": 12,
-    "cssVarRefs": 0
+    "cssVarRefs": 0,
+    "docSlug": "icon-button",
+    "docPath": "/docs/components/icon-button"
   },
   {
     "key": "components/Icon Link 🟢",
@@ -1102,7 +1270,9 @@
     "hasCss": true,
     "renderable": true,
     "sourceLines": 12,
-    "cssVarRefs": 1
+    "cssVarRefs": 1,
+    "docSlug": "icon-link",
+    "docPath": "/docs/components/icon-link"
   },
   {
     "key": "components/IconButton",
@@ -1115,7 +1285,9 @@
     "hasCss": true,
     "renderable": true,
     "sourceLines": 20,
-    "cssVarRefs": 0
+    "cssVarRefs": 0,
+    "docSlug": "iconbutton",
+    "docPath": "/docs/components/iconbutton"
   },
   {
     "key": "components/IconLink",
@@ -1128,7 +1300,9 @@
     "hasCss": true,
     "renderable": true,
     "sourceLines": 20,
-    "cssVarRefs": 0
+    "cssVarRefs": 0,
+    "docSlug": "iconlink",
+    "docPath": "/docs/components/iconlink"
   },
   {
     "key": "components/Icons",
@@ -1141,7 +1315,9 @@
     "hasCss": true,
     "renderable": true,
     "sourceLines": 12,
-    "cssVarRefs": 0
+    "cssVarRefs": 0,
+    "docSlug": "icons",
+    "docPath": "/docs/components/icons"
   },
   {
     "key": "components/Image 🟢",
@@ -1154,7 +1330,9 @@
     "hasCss": true,
     "renderable": true,
     "sourceLines": 12,
-    "cssVarRefs": 3
+    "cssVarRefs": 3,
+    "docSlug": "image",
+    "docPath": "/docs/components/image"
   },
   {
     "key": "components/ImageWithTooltip",
@@ -1167,7 +1345,9 @@
     "hasCss": true,
     "renderable": true,
     "sourceLines": 20,
-    "cssVarRefs": 0
+    "cssVarRefs": 0,
+    "docSlug": "imagewithtooltip",
+    "docPath": "/docs/components/imagewithtooltip"
   },
   {
     "key": "components/InputBorder",
@@ -1180,7 +1360,9 @@
     "hasCss": true,
     "renderable": true,
     "sourceLines": 20,
-    "cssVarRefs": 0
+    "cssVarRefs": 14,
+    "docSlug": "inputborder",
+    "docPath": "/docs/components/inputborder"
   },
   {
     "key": "components/InputLabel",
@@ -1193,7 +1375,9 @@
     "hasCss": true,
     "renderable": true,
     "sourceLines": 20,
-    "cssVarRefs": 0
+    "cssVarRefs": 0,
+    "docSlug": "inputlabel",
+    "docPath": "/docs/components/inputlabel"
   },
   {
     "key": "components/Item Switcher",
@@ -1206,7 +1390,9 @@
     "hasCss": true,
     "renderable": true,
     "sourceLines": 12,
-    "cssVarRefs": 0
+    "cssVarRefs": 0,
+    "docSlug": "item-switcher",
+    "docPath": "/docs/components/item-switcher"
   },
   {
     "key": "components/ItemSwitcher",
@@ -1219,7 +1405,9 @@
     "hasCss": true,
     "renderable": true,
     "sourceLines": 20,
-    "cssVarRefs": 0
+    "cssVarRefs": 0,
+    "docSlug": "itemswitcher",
+    "docPath": "/docs/components/itemswitcher"
   },
   {
     "key": "components/Label",
@@ -1232,7 +1420,9 @@
     "hasCss": true,
     "renderable": true,
     "sourceLines": 20,
-    "cssVarRefs": 0
+    "cssVarRefs": 0,
+    "docSlug": "label",
+    "docPath": "/docs/components/label"
   },
   {
     "key": "components/LabelAndValues",
@@ -1245,7 +1435,9 @@
     "hasCss": true,
     "renderable": true,
     "sourceLines": 20,
-    "cssVarRefs": 0
+    "cssVarRefs": 0,
+    "docSlug": "labelandvalues",
+    "docPath": "/docs/components/labelandvalues"
   },
   {
     "key": "components/Labels and Values 🟢",
@@ -1258,7 +1450,9 @@
     "hasCss": true,
     "renderable": true,
     "sourceLines": 12,
-    "cssVarRefs": 0
+    "cssVarRefs": 0,
+    "docSlug": "labels-and-values",
+    "docPath": "/docs/components/labels-and-values"
   },
   {
     "key": "components/Layers",
@@ -1271,7 +1465,9 @@
     "hasCss": true,
     "renderable": true,
     "sourceLines": 20,
-    "cssVarRefs": 0
+    "cssVarRefs": 0,
+    "docSlug": "layers",
+    "docPath": "/docs/components/layers"
   },
   {
     "key": "components/Layout (container and section) to delete",
@@ -1284,7 +1480,9 @@
     "hasCss": true,
     "renderable": true,
     "sourceLines": 12,
-    "cssVarRefs": 7
+    "cssVarRefs": 7,
+    "docSlug": "layout-container-and-section-to-delete",
+    "docPath": "/docs/components/layout-container-and-section-to-delete"
   },
   {
     "key": "components/Layouts Content v2 test",
@@ -1297,7 +1495,9 @@
     "hasCss": true,
     "renderable": true,
     "sourceLines": 12,
-    "cssVarRefs": 7
+    "cssVarRefs": 7,
+    "docSlug": "layouts-content-v2-test",
+    "docPath": "/docs/components/layouts-content-v2-test"
   },
   {
     "key": "components/Lexus Logos",
@@ -1310,7 +1510,9 @@
     "hasCss": true,
     "renderable": true,
     "sourceLines": 12,
-    "cssVarRefs": 0
+    "cssVarRefs": 0,
+    "docSlug": "lexus-logos",
+    "docPath": "/docs/components/lexus-logos"
   },
   {
     "key": "components/LexusMap",
@@ -1323,7 +1525,9 @@
     "hasCss": true,
     "renderable": true,
     "sourceLines": 20,
-    "cssVarRefs": 0
+    "cssVarRefs": 1,
+    "docSlug": "lexusmap",
+    "docPath": "/docs/components/lexusmap"
   },
   {
     "key": "components/Link, Link List",
@@ -1336,7 +1540,9 @@
     "hasCss": true,
     "renderable": true,
     "sourceLines": 12,
-    "cssVarRefs": 0
+    "cssVarRefs": 1,
+    "docSlug": "link-link-list",
+    "docPath": "/docs/components/link-link-list"
   },
   {
     "key": "components/List",
@@ -1349,7 +1555,9 @@
     "hasCss": true,
     "renderable": true,
     "sourceLines": 20,
-    "cssVarRefs": 0
+    "cssVarRefs": 1,
+    "docSlug": "list",
+    "docPath": "/docs/components/list"
   },
   {
     "key": "components/Loading Spinner ",
@@ -1362,7 +1570,9 @@
     "hasCss": true,
     "renderable": true,
     "sourceLines": 12,
-    "cssVarRefs": 0
+    "cssVarRefs": 0,
+    "docSlug": "loading-spinner",
+    "docPath": "/docs/components/loading-spinner"
   },
   {
     "key": "components/LoadingSpinner",
@@ -1375,7 +1585,9 @@
     "hasCss": true,
     "renderable": true,
     "sourceLines": 20,
-    "cssVarRefs": 0
+    "cssVarRefs": 0,
+    "docSlug": "loadingspinner",
+    "docPath": "/docs/components/loadingspinner"
   },
   {
     "key": "components/Modal",
@@ -1388,7 +1600,9 @@
     "hasCss": true,
     "renderable": true,
     "sourceLines": 20,
-    "cssVarRefs": 0
+    "cssVarRefs": 0,
+    "docSlug": "modal",
+    "docPath": "/docs/components/modal"
   },
   {
     "key": "components/Modal Sheet",
@@ -1401,7 +1615,9 @@
     "hasCss": true,
     "renderable": true,
     "sourceLines": 12,
-    "cssVarRefs": 0
+    "cssVarRefs": 4,
+    "docSlug": "modal-sheet",
+    "docPath": "/docs/components/modal-sheet"
   },
   {
     "key": "components/ModalSheet",
@@ -1414,7 +1630,9 @@
     "hasCss": true,
     "renderable": true,
     "sourceLines": 20,
-    "cssVarRefs": 0
+    "cssVarRefs": 8,
+    "docSlug": "modalsheet",
+    "docPath": "/docs/components/modalsheet"
   },
   {
     "key": "components/Oriented",
@@ -1427,7 +1645,9 @@
     "hasCss": true,
     "renderable": true,
     "sourceLines": 20,
-    "cssVarRefs": 0
+    "cssVarRefs": 0,
+    "docSlug": "oriented",
+    "docPath": "/docs/components/oriented"
   },
   {
     "key": "components/Page Header 🟢",
@@ -1440,7 +1660,9 @@
     "hasCss": true,
     "renderable": true,
     "sourceLines": 12,
-    "cssVarRefs": 0
+    "cssVarRefs": 0,
+    "docSlug": "page-header",
+    "docPath": "/docs/components/page-header"
   },
   {
     "key": "components/PageHeader",
@@ -1453,7 +1675,9 @@
     "hasCss": true,
     "renderable": true,
     "sourceLines": 20,
-    "cssVarRefs": 0
+    "cssVarRefs": 0,
+    "docSlug": "pageheader",
+    "docPath": "/docs/components/pageheader"
   },
   {
     "key": "components/Popover",
@@ -1466,7 +1690,9 @@
     "hasCss": true,
     "renderable": true,
     "sourceLines": 20,
-    "cssVarRefs": 0
+    "cssVarRefs": 2,
+    "docSlug": "popover",
+    "docPath": "/docs/components/popover"
   },
   {
     "key": "components/Popover (slot is here too)",
@@ -1479,7 +1705,9 @@
     "hasCss": true,
     "renderable": true,
     "sourceLines": 12,
-    "cssVarRefs": 0
+    "cssVarRefs": 1,
+    "docSlug": "popover-slot-is-here-too",
+    "docPath": "/docs/components/popover-slot-is-here-too"
   },
   {
     "key": "components/PrimaryNav",
@@ -1492,7 +1720,9 @@
     "hasCss": true,
     "renderable": true,
     "sourceLines": 20,
-    "cssVarRefs": 0
+    "cssVarRefs": 3,
+    "docSlug": "primarynav",
+    "docPath": "/docs/components/primarynav"
   },
   {
     "key": "components/PrimaryNavContainer",
@@ -1505,7 +1735,9 @@
     "hasCss": true,
     "renderable": true,
     "sourceLines": 20,
-    "cssVarRefs": 0
+    "cssVarRefs": 2,
+    "docSlug": "primarynavcontainer",
+    "docPath": "/docs/components/primarynavcontainer"
   },
   {
     "key": "components/Progress bar",
@@ -1518,7 +1750,9 @@
     "hasCss": true,
     "renderable": true,
     "sourceLines": 12,
-    "cssVarRefs": 0
+    "cssVarRefs": 2,
+    "docSlug": "progress-bar",
+    "docPath": "/docs/components/progress-bar"
   },
   {
     "key": "components/Progress Stepper 🟢",
@@ -1531,7 +1765,9 @@
     "hasCss": true,
     "renderable": true,
     "sourceLines": 12,
-    "cssVarRefs": 0
+    "cssVarRefs": 1,
+    "docSlug": "progress-stepper",
+    "docPath": "/docs/components/progress-stepper"
   },
   {
     "key": "components/ProgressBar",
@@ -1544,7 +1780,9 @@
     "hasCss": true,
     "renderable": true,
     "sourceLines": 20,
-    "cssVarRefs": 0
+    "cssVarRefs": 2,
+    "docSlug": "progressbar",
+    "docPath": "/docs/components/progressbar"
   },
   {
     "key": "components/ProgressStepper",
@@ -1557,7 +1795,9 @@
     "hasCss": true,
     "renderable": true,
     "sourceLines": 20,
-    "cssVarRefs": 0
+    "cssVarRefs": 1,
+    "docSlug": "progressstepper",
+    "docPath": "/docs/components/progressstepper"
   },
   {
     "key": "components/RadioGroup",
@@ -1570,7 +1810,9 @@
     "hasCss": true,
     "renderable": true,
     "sourceLines": 20,
-    "cssVarRefs": 0
+    "cssVarRefs": 0,
+    "docSlug": "radiogroup",
+    "docPath": "/docs/components/radiogroup"
   },
   {
     "key": "components/Responsive",
@@ -1583,7 +1825,9 @@
     "hasCss": true,
     "renderable": true,
     "sourceLines": 20,
-    "cssVarRefs": 0
+    "cssVarRefs": 0,
+    "docSlug": "responsive",
+    "docPath": "/docs/components/responsive"
   },
   {
     "key": "components/RichText",
@@ -1596,7 +1840,9 @@
     "hasCss": true,
     "renderable": true,
     "sourceLines": 20,
-    "cssVarRefs": 0
+    "cssVarRefs": 0,
+    "docSlug": "richtext",
+    "docPath": "/docs/components/richtext"
   },
   {
     "key": "components/Row",
@@ -1609,7 +1855,9 @@
     "hasCss": true,
     "renderable": true,
     "sourceLines": 20,
-    "cssVarRefs": 0
+    "cssVarRefs": 0,
+    "docSlug": "row",
+    "docPath": "/docs/components/row"
   },
   {
     "key": "components/Row, cell, multirow, container",
@@ -1622,7 +1870,9 @@
     "hasCss": true,
     "renderable": true,
     "sourceLines": 12,
-    "cssVarRefs": 0
+    "cssVarRefs": 5,
+    "docSlug": "row-cell-multirow-container",
+    "docPath": "/docs/components/row-cell-multirow-container"
   },
   {
     "key": "components/Scrollable Container 🟠 (Design input required)",
@@ -1635,7 +1885,9 @@
     "hasCss": true,
     "renderable": true,
     "sourceLines": 12,
-    "cssVarRefs": 0
+    "cssVarRefs": 12,
+    "docSlug": "scrollable-container-design-input-required",
+    "docPath": "/docs/components/scrollable-container-design-input-required"
   },
   {
     "key": "components/ScrollIndicator",
@@ -1648,7 +1900,9 @@
     "hasCss": true,
     "renderable": true,
     "sourceLines": 20,
-    "cssVarRefs": 0
+    "cssVarRefs": 2,
+    "docSlug": "scrollindicator",
+    "docPath": "/docs/components/scrollindicator"
   },
   {
     "key": "components/Search card",
@@ -1661,7 +1915,9 @@
     "hasCss": true,
     "renderable": true,
     "sourceLines": 12,
-    "cssVarRefs": 0
+    "cssVarRefs": 0,
+    "docSlug": "search-card",
+    "docPath": "/docs/components/search-card"
   },
   {
     "key": "components/Search Preview Popover",
@@ -1674,7 +1930,9 @@
     "hasCss": true,
     "renderable": true,
     "sourceLines": 12,
-    "cssVarRefs": 0
+    "cssVarRefs": 0,
+    "docSlug": "search-preview-popover",
+    "docPath": "/docs/components/search-preview-popover"
   },
   {
     "key": "components/Secondary Nav",
@@ -1687,7 +1945,9 @@
     "hasCss": true,
     "renderable": true,
     "sourceLines": 12,
-    "cssVarRefs": 0
+    "cssVarRefs": 20,
+    "docSlug": "secondary-nav",
+    "docPath": "/docs/components/secondary-nav"
   },
   {
     "key": "components/SecondaryNav",
@@ -1700,7 +1960,9 @@
     "hasCss": true,
     "renderable": true,
     "sourceLines": 20,
-    "cssVarRefs": 0
+    "cssVarRefs": 20,
+    "docSlug": "secondarynav",
+    "docPath": "/docs/components/secondarynav"
   },
   {
     "key": "components/Section",
@@ -1713,7 +1975,9 @@
     "hasCss": true,
     "renderable": true,
     "sourceLines": 12,
-    "cssVarRefs": 0
+    "cssVarRefs": 3,
+    "docSlug": "section",
+    "docPath": "/docs/components/section"
   },
   {
     "key": "components/Select",
@@ -1726,7 +1990,9 @@
     "hasCss": true,
     "renderable": true,
     "sourceLines": 20,
-    "cssVarRefs": 0
+    "cssVarRefs": 0,
+    "docSlug": "select",
+    "docPath": "/docs/components/select"
   },
   {
     "key": "components/Shadow",
@@ -1739,7 +2005,9 @@
     "hasCss": true,
     "renderable": true,
     "sourceLines": 20,
-    "cssVarRefs": 1
+    "cssVarRefs": 1,
+    "docSlug": "shadow",
+    "docPath": "/docs/components/shadow"
   },
   {
     "key": "components/Skeleton loading",
@@ -1752,7 +2020,9 @@
     "hasCss": true,
     "renderable": true,
     "sourceLines": 12,
-    "cssVarRefs": 0
+    "cssVarRefs": 0,
+    "docSlug": "skeleton-loading",
+    "docPath": "/docs/components/skeleton-loading"
   },
   {
     "key": "components/Slide show with hero",
@@ -1765,7 +2035,9 @@
     "hasCss": true,
     "renderable": true,
     "sourceLines": 12,
-    "cssVarRefs": 0
+    "cssVarRefs": 0,
+    "docSlug": "slide-show-with-hero",
+    "docPath": "/docs/components/slide-show-with-hero"
   },
   {
     "key": "components/SlideShow",
@@ -1778,7 +2050,9 @@
     "hasCss": true,
     "renderable": true,
     "sourceLines": 20,
-    "cssVarRefs": 0
+    "cssVarRefs": 0,
+    "docSlug": "slideshow",
+    "docPath": "/docs/components/slideshow"
   },
   {
     "key": "components/Stack",
@@ -1791,7 +2065,9 @@
     "hasCss": true,
     "renderable": true,
     "sourceLines": 20,
-    "cssVarRefs": 0
+    "cssVarRefs": 0,
+    "docSlug": "stack",
+    "docPath": "/docs/components/stack"
   },
   {
     "key": "components/Sticker sheet ",
@@ -1804,7 +2080,9 @@
     "hasCss": true,
     "renderable": true,
     "sourceLines": 12,
-    "cssVarRefs": 0
+    "cssVarRefs": 0,
+    "docSlug": "sticker-sheet",
+    "docPath": "/docs/components/sticker-sheet"
   },
   {
     "key": "components/StickyNavBar",
@@ -1817,7 +2095,9 @@
     "hasCss": true,
     "renderable": true,
     "sourceLines": 20,
-    "cssVarRefs": 0
+    "cssVarRefs": 20,
+    "docSlug": "stickynavbar",
+    "docPath": "/docs/components/stickynavbar"
   },
   {
     "key": "components/StickyPageBanner",
@@ -1830,7 +2110,9 @@
     "hasCss": true,
     "renderable": true,
     "sourceLines": 20,
-    "cssVarRefs": 0
+    "cssVarRefs": 0,
+    "docSlug": "stickypagebanner",
+    "docPath": "/docs/components/stickypagebanner"
   },
   {
     "key": "components/Surface",
@@ -1843,7 +2125,9 @@
     "hasCss": true,
     "renderable": true,
     "sourceLines": 20,
-    "cssVarRefs": 0
+    "cssVarRefs": 0,
+    "docSlug": "surface",
+    "docPath": "/docs/components/surface"
   },
   {
     "key": "components/SVGIcon",
@@ -1856,7 +2140,9 @@
     "hasCss": true,
     "renderable": true,
     "sourceLines": 20,
-    "cssVarRefs": 0
+    "cssVarRefs": 0,
+    "docSlug": "svgicon",
+    "docPath": "/docs/components/svgicon"
   },
   {
     "key": "components/Tab",
@@ -1869,7 +2155,9 @@
     "hasCss": true,
     "renderable": true,
     "sourceLines": 20,
-    "cssVarRefs": 1
+    "cssVarRefs": 1,
+    "docSlug": "tab",
+    "docPath": "/docs/components/tab"
   },
   {
     "key": "components/Table",
@@ -1882,7 +2170,9 @@
     "hasCss": true,
     "renderable": true,
     "sourceLines": 20,
-    "cssVarRefs": 1
+    "cssVarRefs": 1,
+    "docSlug": "table",
+    "docPath": "/docs/components/table"
   },
   {
     "key": "components/Tabs",
@@ -1895,7 +2185,9 @@
     "hasCss": true,
     "renderable": true,
     "sourceLines": 20,
-    "cssVarRefs": 1
+    "cssVarRefs": 1,
+    "docSlug": "tabs",
+    "docPath": "/docs/components/tabs"
   },
   {
     "key": "components/Tabs 🟢",
@@ -1908,7 +2200,9 @@
     "hasCss": true,
     "renderable": true,
     "sourceLines": 12,
-    "cssVarRefs": 1
+    "cssVarRefs": 1,
+    "docSlug": "tabs-2",
+    "docPath": "/docs/components/tabs-2"
   },
   {
     "key": "components/Text area",
@@ -1921,7 +2215,9 @@
     "hasCss": true,
     "renderable": true,
     "sourceLines": 12,
-    "cssVarRefs": 0
+    "cssVarRefs": 0,
+    "docSlug": "text-area",
+    "docPath": "/docs/components/text-area"
   },
   {
     "key": "components/Text field ",
@@ -1934,7 +2230,9 @@
     "hasCss": true,
     "renderable": true,
     "sourceLines": 12,
-    "cssVarRefs": 0
+    "cssVarRefs": 0,
+    "docSlug": "text-field",
+    "docPath": "/docs/components/text-field"
   },
   {
     "key": "components/TextField",
@@ -1947,7 +2245,9 @@
     "hasCss": true,
     "renderable": true,
     "sourceLines": 20,
-    "cssVarRefs": 0
+    "cssVarRefs": 20,
+    "docSlug": "textfield",
+    "docPath": "/docs/components/textfield"
   },
   {
     "key": "components/TextFieldWithPopover",
@@ -1960,7 +2260,9 @@
     "hasCss": true,
     "renderable": true,
     "sourceLines": 20,
-    "cssVarRefs": 0
+    "cssVarRefs": 0,
+    "docSlug": "textfieldwithpopover",
+    "docPath": "/docs/components/textfieldwithpopover"
   },
   {
     "key": "components/TextInput",
@@ -1973,7 +2275,9 @@
     "hasCss": true,
     "renderable": true,
     "sourceLines": 20,
-    "cssVarRefs": 0
+    "cssVarRefs": 20,
+    "docSlug": "textinput",
+    "docPath": "/docs/components/textinput"
   },
   {
     "key": "components/ThemeVariantScope",
@@ -1986,7 +2290,9 @@
     "hasCss": true,
     "renderable": true,
     "sourceLines": 20,
-    "cssVarRefs": 0
+    "cssVarRefs": 0,
+    "docSlug": "themevariantscope",
+    "docPath": "/docs/components/themevariantscope"
   },
   {
     "key": "components/Tiles (WIP)",
@@ -1999,7 +2305,9 @@
     "hasCss": true,
     "renderable": true,
     "sourceLines": 12,
-    "cssVarRefs": 0
+    "cssVarRefs": 0,
+    "docSlug": "tiles-wip",
+    "docPath": "/docs/components/tiles-wip"
   },
   {
     "key": "components/Tool tip 🟢",
@@ -2012,7 +2320,9 @@
     "hasCss": true,
     "renderable": true,
     "sourceLines": 12,
-    "cssVarRefs": 0
+    "cssVarRefs": 5,
+    "docSlug": "tool-tip",
+    "docPath": "/docs/components/tool-tip"
   },
   {
     "key": "components/Tooltip",
@@ -2025,7 +2335,9 @@
     "hasCss": true,
     "renderable": true,
     "sourceLines": 20,
-    "cssVarRefs": 0
+    "cssVarRefs": 0,
+    "docSlug": "tooltip",
+    "docPath": "/docs/components/tooltip"
   },
   {
     "key": "components/TooltipWithIcon",
@@ -2038,7 +2350,9 @@
     "hasCss": true,
     "renderable": true,
     "sourceLines": 20,
-    "cssVarRefs": 0
+    "cssVarRefs": 0,
+    "docSlug": "tooltipwithicon",
+    "docPath": "/docs/components/tooltipwithicon"
   },
   {
     "key": "components/Top Banner 🟢",
@@ -2051,7 +2365,9 @@
     "hasCss": true,
     "renderable": true,
     "sourceLines": 12,
-    "cssVarRefs": 0
+    "cssVarRefs": 2,
+    "docSlug": "top-banner",
+    "docPath": "/docs/components/top-banner"
   },
   {
     "key": "components/TopBanner",
@@ -2064,7 +2380,9 @@
     "hasCss": true,
     "renderable": true,
     "sourceLines": 20,
-    "cssVarRefs": 0
+    "cssVarRefs": 2,
+    "docSlug": "topbanner",
+    "docPath": "/docs/components/topbanner"
   },
   {
     "key": "components/Typography",
@@ -2077,7 +2395,9 @@
     "hasCss": true,
     "renderable": true,
     "sourceLines": 20,
-    "cssVarRefs": 0
+    "cssVarRefs": 0,
+    "docSlug": "typography",
+    "docPath": "/docs/components/typography"
   },
   {
     "key": "components/TypographyGroup",
@@ -2090,7 +2410,9 @@
     "hasCss": true,
     "renderable": true,
     "sourceLines": 20,
-    "cssVarRefs": 0
+    "cssVarRefs": 0,
+    "docSlug": "typographygroup",
+    "docPath": "/docs/components/typographygroup"
   },
   {
     "key": "components/Vehicle Placeholder 🟠",
@@ -2103,7 +2425,9 @@
     "hasCss": true,
     "renderable": true,
     "sourceLines": 12,
-    "cssVarRefs": 0
+    "cssVarRefs": 0,
+    "docSlug": "vehicle-placeholder",
+    "docPath": "/docs/components/vehicle-placeholder"
   },
   {
     "key": "components/VehiclePlaceholder",
@@ -2116,7 +2440,9 @@
     "hasCss": true,
     "renderable": true,
     "sourceLines": 20,
-    "cssVarRefs": 0
+    "cssVarRefs": 0,
+    "docSlug": "vehicleplaceholder",
+    "docPath": "/docs/components/vehicleplaceholder"
   },
   {
     "key": "components/Vertical Scroll 🟢",
@@ -2129,7 +2455,9 @@
     "hasCss": true,
     "renderable": true,
     "sourceLines": 12,
-    "cssVarRefs": 0
+    "cssVarRefs": 2,
+    "docSlug": "vertical-scroll",
+    "docPath": "/docs/components/vertical-scroll"
   },
   {
     "key": "components/VerticalScroll",
@@ -2142,7 +2470,9 @@
     "hasCss": true,
     "renderable": true,
     "sourceLines": 20,
-    "cssVarRefs": 0
+    "cssVarRefs": 3,
+    "docSlug": "verticalscroll",
+    "docPath": "/docs/components/verticalscroll"
   },
   {
     "key": "components/Video",
@@ -2155,7 +2485,9 @@
     "hasCss": true,
     "renderable": true,
     "sourceLines": 20,
-    "cssVarRefs": 3
+    "cssVarRefs": 3,
+    "docSlug": "video",
+    "docPath": "/docs/components/video"
   },
   {
     "key": "compositions/[Old",
@@ -2168,7 +2500,9 @@
     "hasCss": true,
     "renderable": true,
     "sourceLines": 12,
-    "cssVarRefs": 0
+    "cssVarRefs": 0,
+    "docSlug": null,
+    "docPath": null
   },
   {
     "key": "compositions/↳  Documentation template",
@@ -2181,7 +2515,9 @@
     "hasCss": true,
     "renderable": true,
     "sourceLines": 12,
-    "cssVarRefs": 0
+    "cssVarRefs": 0,
+    "docSlug": null,
+    "docPath": null
   },
   {
     "key": "compositions/↳ Values",
@@ -2194,20 +2530,9 @@
     "hasCss": true,
     "renderable": true,
     "sourceLines": 12,
-    "cssVarRefs": 0
-  },
-  {
-    "key": "compositions/❖ COMPONENTS",
-    "group": "compositions",
-    "name": "❖ COMPONENTS",
-    "dirPath": "compositions/❖ COMPONENTS",
-    "tsxPath": "compositions/❖ COMPONENTS/❖ COMPONENTS.tsx",
-    "cssPath": "compositions/❖ COMPONENTS/❖ COMPONENTS.module.css",
-    "hasTsx": true,
-    "hasCss": true,
-    "renderable": true,
-    "sourceLines": 12,
-    "cssVarRefs": 2
+    "cssVarRefs": 0,
+    "docSlug": null,
+    "docPath": null
   },
   {
     "key": "compositions/Accordion 🟢",
@@ -2220,7 +2545,9 @@
     "hasCss": true,
     "renderable": true,
     "sourceLines": 12,
-    "cssVarRefs": 0
+    "cssVarRefs": 0,
+    "docSlug": null,
+    "docPath": null
   },
   {
     "key": "compositions/AdvancedCheckbox",
@@ -2233,7 +2560,9 @@
     "hasCss": true,
     "renderable": true,
     "sourceLines": 20,
-    "cssVarRefs": 0
+    "cssVarRefs": 0,
+    "docSlug": null,
+    "docPath": null
   },
   {
     "key": "compositions/AdvancedRadio",
@@ -2246,7 +2575,9 @@
     "hasCss": true,
     "renderable": true,
     "sourceLines": 20,
-    "cssVarRefs": 0
+    "cssVarRefs": 0,
+    "docSlug": null,
+    "docPath": null
   },
   {
     "key": "compositions/Alert 🟢",
@@ -2259,7 +2590,9 @@
     "hasCss": true,
     "renderable": true,
     "sourceLines": 12,
-    "cssVarRefs": 0
+    "cssVarRefs": 38,
+    "docSlug": null,
+    "docPath": null
   },
   {
     "key": "compositions/Autocomplete 🟢",
@@ -2272,7 +2605,9 @@
     "hasCss": true,
     "renderable": true,
     "sourceLines": 12,
-    "cssVarRefs": 0
+    "cssVarRefs": 0,
+    "docSlug": null,
+    "docPath": null
   },
   {
     "key": "compositions/Bar Graph 🟢",
@@ -2285,7 +2620,9 @@
     "hasCss": true,
     "renderable": true,
     "sourceLines": 12,
-    "cssVarRefs": 0
+    "cssVarRefs": 2,
+    "docSlug": null,
+    "docPath": null
   },
   {
     "key": "compositions/Breadcrumbs, sticky nav, secondary nav (WIP)",
@@ -2298,7 +2635,9 @@
     "hasCss": true,
     "renderable": true,
     "sourceLines": 12,
-    "cssVarRefs": 0
+    "cssVarRefs": 20,
+    "docSlug": null,
+    "docPath": null
   },
   {
     "key": "compositions/Button  (docs change requred)🔴",
@@ -2311,7 +2650,9 @@
     "hasCss": true,
     "renderable": true,
     "sourceLines": 12,
-    "cssVarRefs": 0
+    "cssVarRefs": 0,
+    "docSlug": null,
+    "docPath": null
   },
   {
     "key": "compositions/ButtonGroup",
@@ -2324,7 +2665,9 @@
     "hasCss": true,
     "renderable": true,
     "sourceLines": 20,
-    "cssVarRefs": 0
+    "cssVarRefs": 0,
+    "docSlug": null,
+    "docPath": null
   },
   {
     "key": "compositions/Car Card",
@@ -2337,7 +2680,9 @@
     "hasCss": true,
     "renderable": true,
     "sourceLines": 12,
-    "cssVarRefs": 0
+    "cssVarRefs": 0,
+    "docSlug": null,
+    "docPath": null
   },
   {
     "key": "compositions/CarCard",
@@ -2350,7 +2695,9 @@
     "hasCss": true,
     "renderable": true,
     "sourceLines": 20,
-    "cssVarRefs": 0
+    "cssVarRefs": 0,
+    "docSlug": null,
+    "docPath": null
   },
   {
     "key": "compositions/Card table ",
@@ -2363,7 +2710,9 @@
     "hasCss": true,
     "renderable": true,
     "sourceLines": 12,
-    "cssVarRefs": 0
+    "cssVarRefs": 0,
+    "docSlug": null,
+    "docPath": null
   },
   {
     "key": "compositions/Card with header ",
@@ -2376,7 +2725,9 @@
     "hasCss": true,
     "renderable": true,
     "sourceLines": 12,
-    "cssVarRefs": 0
+    "cssVarRefs": 0,
+    "docSlug": null,
+    "docPath": null
   },
   {
     "key": "compositions/CardWithHeader",
@@ -2389,7 +2740,9 @@
     "hasCss": true,
     "renderable": true,
     "sourceLines": 20,
-    "cssVarRefs": 0
+    "cssVarRefs": 0,
+    "docSlug": null,
+    "docPath": null
   },
   {
     "key": "compositions/Carousel",
@@ -2402,7 +2755,9 @@
     "hasCss": true,
     "renderable": true,
     "sourceLines": 20,
-    "cssVarRefs": 3
+    "cssVarRefs": 3,
+    "docSlug": null,
+    "docPath": null
   },
   {
     "key": "compositions/Carousel (copy from GX) Docu needs updating",
@@ -2415,7 +2770,9 @@
     "hasCss": true,
     "renderable": true,
     "sourceLines": 12,
-    "cssVarRefs": 3
+    "cssVarRefs": 3,
+    "docSlug": null,
+    "docPath": null
   },
   {
     "key": "compositions/CarouselWithCards",
@@ -2428,7 +2785,9 @@
     "hasCss": true,
     "renderable": true,
     "sourceLines": 20,
-    "cssVarRefs": 3
+    "cssVarRefs": 3,
+    "docSlug": null,
+    "docPath": null
   },
   {
     "key": "compositions/Checkbox & Radio 🟢",
@@ -2441,7 +2800,9 @@
     "hasCss": true,
     "renderable": true,
     "sourceLines": 12,
-    "cssVarRefs": 0
+    "cssVarRefs": 20,
+    "docSlug": null,
+    "docPath": null
   },
   {
     "key": "compositions/Chip 🟠(DEV PRE-CHECKED)",
@@ -2454,7 +2815,9 @@
     "hasCss": true,
     "renderable": true,
     "sourceLines": 12,
-    "cssVarRefs": 0
+    "cssVarRefs": 39,
+    "docSlug": null,
+    "docPath": null
   },
   {
     "key": "compositions/Colour (Reference)",
@@ -2467,7 +2830,9 @@
     "hasCss": true,
     "renderable": true,
     "sourceLines": 12,
-    "cssVarRefs": 2
+    "cssVarRefs": 2,
+    "docSlug": null,
+    "docPath": null
   },
   {
     "key": "compositions/Content layouts",
@@ -2480,7 +2845,9 @@
     "hasCss": true,
     "renderable": true,
     "sourceLines": 12,
-    "cssVarRefs": 7
+    "cssVarRefs": 7,
+    "docSlug": null,
+    "docPath": null
   },
   {
     "key": "compositions/CookieConsent",
@@ -2493,7 +2860,9 @@
     "hasCss": true,
     "renderable": true,
     "sourceLines": 20,
-    "cssVarRefs": 0
+    "cssVarRefs": 0,
+    "docSlug": null,
+    "docPath": null
   },
   {
     "key": "compositions/Date Picker",
@@ -2506,7 +2875,9 @@
     "hasCss": true,
     "renderable": true,
     "sourceLines": 12,
-    "cssVarRefs": 0
+    "cssVarRefs": 0,
+    "docSlug": null,
+    "docPath": null
   },
   {
     "key": "compositions/Decorative Text, Decorative Car Card ",
@@ -2519,7 +2890,9 @@
     "hasCss": true,
     "renderable": true,
     "sourceLines": 12,
-    "cssVarRefs": 0
+    "cssVarRefs": 0,
+    "docSlug": null,
+    "docPath": null
   },
   {
     "key": "compositions/Disclaimer [Sitecore]",
@@ -2532,7 +2905,9 @@
     "hasCss": true,
     "renderable": true,
     "sourceLines": 12,
-    "cssVarRefs": 0
+    "cssVarRefs": 0,
+    "docSlug": null,
+    "docPath": null
   },
   {
     "key": "compositions/Discovery",
@@ -2545,7 +2920,9 @@
     "hasCss": true,
     "renderable": true,
     "sourceLines": 12,
-    "cssVarRefs": 0
+    "cssVarRefs": 0,
+    "docSlug": null,
+    "docPath": null
   },
   {
     "key": "compositions/Divider 🟢",
@@ -2558,7 +2935,9 @@
     "hasCss": true,
     "renderable": true,
     "sourceLines": 12,
-    "cssVarRefs": 0
+    "cssVarRefs": 0,
+    "docSlug": null,
+    "docPath": null
   },
   {
     "key": "compositions/Dot stack",
@@ -2571,7 +2950,9 @@
     "hasCss": true,
     "renderable": true,
     "sourceLines": 12,
-    "cssVarRefs": 0
+    "cssVarRefs": 3,
+    "docSlug": null,
+    "docPath": null
   },
   {
     "key": "compositions/Filter Slide",
@@ -2584,7 +2965,9 @@
     "hasCss": true,
     "renderable": true,
     "sourceLines": 12,
-    "cssVarRefs": 0
+    "cssVarRefs": 0,
+    "docSlug": null,
+    "docPath": null
   },
   {
     "key": "compositions/FilterSlide",
@@ -2597,7 +2980,9 @@
     "hasCss": true,
     "renderable": true,
     "sourceLines": 20,
-    "cssVarRefs": 0
+    "cssVarRefs": 0,
+    "docSlug": null,
+    "docPath": null
   },
   {
     "key": "compositions/Focus Outline 🟢",
@@ -2610,7 +2995,9 @@
     "hasCss": true,
     "renderable": true,
     "sourceLines": 12,
-    "cssVarRefs": 0
+    "cssVarRefs": 1,
+    "docSlug": null,
+    "docPath": null
   },
   {
     "key": "compositions/Form Section",
@@ -2623,7 +3010,9 @@
     "hasCss": true,
     "renderable": true,
     "sourceLines": 12,
-    "cssVarRefs": 0
+    "cssVarRefs": 5,
+    "docSlug": null,
+    "docPath": null
   },
   {
     "key": "compositions/Form Typography (NO DOC) - under form section right now",
@@ -2636,7 +3025,9 @@
     "hasCss": true,
     "renderable": true,
     "sourceLines": 12,
-    "cssVarRefs": 0
+    "cssVarRefs": 0,
+    "docSlug": null,
+    "docPath": null
   },
   {
     "key": "compositions/Generic Tile ",
@@ -2649,7 +3040,9 @@
     "hasCss": true,
     "renderable": true,
     "sourceLines": 12,
-    "cssVarRefs": 0
+    "cssVarRefs": 0,
+    "docSlug": null,
+    "docPath": null
   },
   {
     "key": "compositions/GenericTile",
@@ -2662,7 +3055,9 @@
     "hasCss": true,
     "renderable": true,
     "sourceLines": 20,
-    "cssVarRefs": 0
+    "cssVarRefs": 0,
+    "docSlug": null,
+    "docPath": null
   },
   {
     "key": "compositions/Global Footer, Footer",
@@ -2675,7 +3070,9 @@
     "hasCss": true,
     "renderable": true,
     "sourceLines": 12,
-    "cssVarRefs": 0
+    "cssVarRefs": 2,
+    "docSlug": null,
+    "docPath": null
   },
   {
     "key": "compositions/Global Menu (current components)",
@@ -2688,7 +3085,9 @@
     "hasCss": true,
     "renderable": true,
     "sourceLines": 12,
-    "cssVarRefs": 2
+    "cssVarRefs": 2,
+    "docSlug": null,
+    "docPath": null
   },
   {
     "key": "compositions/Global Menu (WIP)",
@@ -2701,7 +3100,9 @@
     "hasCss": true,
     "renderable": true,
     "sourceLines": 12,
-    "cssVarRefs": 0
+    "cssVarRefs": 0,
+    "docSlug": null,
+    "docPath": null
   },
   {
     "key": "compositions/Global Nav ",
@@ -2714,7 +3115,9 @@
     "hasCss": true,
     "renderable": true,
     "sourceLines": 12,
-    "cssVarRefs": 0
+    "cssVarRefs": 0,
+    "docSlug": null,
+    "docPath": null
   },
   {
     "key": "compositions/Graveyard",
@@ -2727,7 +3130,9 @@
     "hasCss": true,
     "renderable": true,
     "sourceLines": 12,
-    "cssVarRefs": 0
+    "cssVarRefs": 0,
+    "docSlug": null,
+    "docPath": null
   },
   {
     "key": "compositions/Grid (copy from GX)",
@@ -2740,7 +3145,9 @@
     "hasCss": true,
     "renderable": true,
     "sourceLines": 12,
-    "cssVarRefs": 0
+    "cssVarRefs": 1,
+    "docSlug": null,
+    "docPath": null
   },
   {
     "key": "compositions/GridWithCards",
@@ -2753,7 +3160,9 @@
     "hasCss": true,
     "renderable": true,
     "sourceLines": 20,
-    "cssVarRefs": 0
+    "cssVarRefs": 0,
+    "docSlug": null,
+    "docPath": null
   },
   {
     "key": "compositions/Gx components",
@@ -2766,7 +3175,9 @@
     "hasCss": true,
     "renderable": true,
     "sourceLines": 12,
-    "cssVarRefs": 2
+    "cssVarRefs": 2,
+    "docSlug": null,
+    "docPath": null
   },
   {
     "key": "compositions/Heading and Text 🟢",
@@ -2779,7 +3190,9 @@
     "hasCss": true,
     "renderable": true,
     "sourceLines": 12,
-    "cssVarRefs": 1
+    "cssVarRefs": 1,
+    "docSlug": null,
+    "docPath": null
   },
   {
     "key": "compositions/HeadingAndText",
@@ -2792,7 +3205,9 @@
     "hasCss": true,
     "renderable": true,
     "sourceLines": 20,
-    "cssVarRefs": 0
+    "cssVarRefs": 0,
+    "docSlug": null,
+    "docPath": null
   },
   {
     "key": "compositions/Headless but not LK components",
@@ -2805,7 +3220,9 @@
     "hasCss": true,
     "renderable": true,
     "sourceLines": 12,
-    "cssVarRefs": 2
+    "cssVarRefs": 2,
+    "docSlug": null,
+    "docPath": null
   },
   {
     "key": "compositions/Hero",
@@ -2818,7 +3235,9 @@
     "hasCss": true,
     "renderable": true,
     "sourceLines": 20,
-    "cssVarRefs": 6
+    "cssVarRefs": 6,
+    "docSlug": null,
+    "docPath": null
   },
   {
     "key": "compositions/Horizontal Scroll Control (in dev) [don't need anymore]",
@@ -2831,7 +3250,9 @@
     "hasCss": true,
     "renderable": true,
     "sourceLines": 12,
-    "cssVarRefs": 0
+    "cssVarRefs": 0,
+    "docSlug": null,
+    "docPath": null
   },
   {
     "key": "compositions/Icon Button",
@@ -2844,7 +3265,9 @@
     "hasCss": true,
     "renderable": true,
     "sourceLines": 12,
-    "cssVarRefs": 0
+    "cssVarRefs": 0,
+    "docSlug": null,
+    "docPath": null
   },
   {
     "key": "compositions/Icon Link 🟢",
@@ -2857,7 +3280,9 @@
     "hasCss": true,
     "renderable": true,
     "sourceLines": 12,
-    "cssVarRefs": 1
+    "cssVarRefs": 1,
+    "docSlug": null,
+    "docPath": null
   },
   {
     "key": "compositions/Icons",
@@ -2870,7 +3295,9 @@
     "hasCss": true,
     "renderable": true,
     "sourceLines": 12,
-    "cssVarRefs": 0
+    "cssVarRefs": 0,
+    "docSlug": null,
+    "docPath": null
   },
   {
     "key": "compositions/Image 🟢",
@@ -2883,7 +3310,9 @@
     "hasCss": true,
     "renderable": true,
     "sourceLines": 12,
-    "cssVarRefs": 3
+    "cssVarRefs": 3,
+    "docSlug": null,
+    "docPath": null
   },
   {
     "key": "compositions/Item Switcher",
@@ -2896,7 +3325,9 @@
     "hasCss": true,
     "renderable": true,
     "sourceLines": 12,
-    "cssVarRefs": 0
+    "cssVarRefs": 0,
+    "docSlug": null,
+    "docPath": null
   },
   {
     "key": "compositions/Labels and Values 🟢",
@@ -2909,7 +3340,9 @@
     "hasCss": true,
     "renderable": true,
     "sourceLines": 12,
-    "cssVarRefs": 0
+    "cssVarRefs": 0,
+    "docSlug": null,
+    "docPath": null
   },
   {
     "key": "compositions/Layout (container and section) to delete",
@@ -2922,7 +3355,9 @@
     "hasCss": true,
     "renderable": true,
     "sourceLines": 12,
-    "cssVarRefs": 7
+    "cssVarRefs": 7,
+    "docSlug": null,
+    "docPath": null
   },
   {
     "key": "compositions/Layouts Content v2 test",
@@ -2935,7 +3370,9 @@
     "hasCss": true,
     "renderable": true,
     "sourceLines": 12,
-    "cssVarRefs": 7
+    "cssVarRefs": 7,
+    "docSlug": null,
+    "docPath": null
   },
   {
     "key": "compositions/Lexus Logos",
@@ -2948,7 +3385,9 @@
     "hasCss": true,
     "renderable": true,
     "sourceLines": 12,
-    "cssVarRefs": 0
+    "cssVarRefs": 0,
+    "docSlug": null,
+    "docPath": null
   },
   {
     "key": "compositions/Link, Link List",
@@ -2961,7 +3400,9 @@
     "hasCss": true,
     "renderable": true,
     "sourceLines": 12,
-    "cssVarRefs": 0
+    "cssVarRefs": 1,
+    "docSlug": null,
+    "docPath": null
   },
   {
     "key": "compositions/LinkList",
@@ -2974,7 +3415,9 @@
     "hasCss": true,
     "renderable": true,
     "sourceLines": 20,
-    "cssVarRefs": 0
+    "cssVarRefs": 0,
+    "docSlug": null,
+    "docPath": null
   },
   {
     "key": "compositions/Loading Spinner ",
@@ -2987,7 +3430,9 @@
     "hasCss": true,
     "renderable": true,
     "sourceLines": 12,
-    "cssVarRefs": 0
+    "cssVarRefs": 0,
+    "docSlug": null,
+    "docPath": null
   },
   {
     "key": "compositions/LookupForm",
@@ -3000,7 +3445,9 @@
     "hasCss": true,
     "renderable": true,
     "sourceLines": 20,
-    "cssVarRefs": 0
+    "cssVarRefs": 0,
+    "docSlug": null,
+    "docPath": null
   },
   {
     "key": "compositions/Modal",
@@ -3013,7 +3460,9 @@
     "hasCss": true,
     "renderable": true,
     "sourceLines": 12,
-    "cssVarRefs": 0
+    "cssVarRefs": 0,
+    "docSlug": null,
+    "docPath": null
   },
   {
     "key": "compositions/Modal Sheet",
@@ -3026,7 +3475,9 @@
     "hasCss": true,
     "renderable": true,
     "sourceLines": 12,
-    "cssVarRefs": 0
+    "cssVarRefs": 4,
+    "docSlug": null,
+    "docPath": null
   },
   {
     "key": "compositions/ModalSheet",
@@ -3039,7 +3490,9 @@
     "hasCss": true,
     "renderable": true,
     "sourceLines": 20,
-    "cssVarRefs": 0
+    "cssVarRefs": 8,
+    "docSlug": null,
+    "docPath": null
   },
   {
     "key": "compositions/MultiRow",
@@ -3052,7 +3505,9 @@
     "hasCss": true,
     "renderable": true,
     "sourceLines": 20,
-    "cssVarRefs": 0
+    "cssVarRefs": 0,
+    "docSlug": null,
+    "docPath": null
   },
   {
     "key": "compositions/Page Header 🟢",
@@ -3065,7 +3520,9 @@
     "hasCss": true,
     "renderable": true,
     "sourceLines": 12,
-    "cssVarRefs": 0
+    "cssVarRefs": 0,
+    "docSlug": null,
+    "docPath": null
   },
   {
     "key": "compositions/PageHeader",
@@ -3078,7 +3535,9 @@
     "hasCss": true,
     "renderable": true,
     "sourceLines": 20,
-    "cssVarRefs": 0
+    "cssVarRefs": 0,
+    "docSlug": null,
+    "docPath": null
   },
   {
     "key": "compositions/Popover (slot is here too)",
@@ -3091,7 +3550,9 @@
     "hasCss": true,
     "renderable": true,
     "sourceLines": 12,
-    "cssVarRefs": 0
+    "cssVarRefs": 1,
+    "docSlug": null,
+    "docPath": null
   },
   {
     "key": "compositions/Progress bar",
@@ -3104,7 +3565,9 @@
     "hasCss": true,
     "renderable": true,
     "sourceLines": 12,
-    "cssVarRefs": 0
+    "cssVarRefs": 2,
+    "docSlug": null,
+    "docPath": null
   },
   {
     "key": "compositions/Progress Stepper 🟢",
@@ -3117,7 +3580,9 @@
     "hasCss": true,
     "renderable": true,
     "sourceLines": 12,
-    "cssVarRefs": 0
+    "cssVarRefs": 1,
+    "docSlug": null,
+    "docPath": null
   },
   {
     "key": "compositions/PWABottomNav",
@@ -3130,7 +3595,9 @@
     "hasCss": true,
     "renderable": true,
     "sourceLines": 20,
-    "cssVarRefs": 0
+    "cssVarRefs": 0,
+    "docSlug": null,
+    "docPath": null
   },
   {
     "key": "compositions/Row",
@@ -3143,7 +3610,9 @@
     "hasCss": true,
     "renderable": true,
     "sourceLines": 20,
-    "cssVarRefs": 0
+    "cssVarRefs": 0,
+    "docSlug": null,
+    "docPath": null
   },
   {
     "key": "compositions/Row, cell, multirow, container",
@@ -3156,7 +3625,9 @@
     "hasCss": true,
     "renderable": true,
     "sourceLines": 12,
-    "cssVarRefs": 0
+    "cssVarRefs": 5,
+    "docSlug": null,
+    "docPath": null
   },
   {
     "key": "compositions/Scrollable Container 🟠 (Design input required)",
@@ -3169,7 +3640,9 @@
     "hasCss": true,
     "renderable": true,
     "sourceLines": 12,
-    "cssVarRefs": 0
+    "cssVarRefs": 12,
+    "docSlug": null,
+    "docPath": null
   },
   {
     "key": "compositions/Search card",
@@ -3182,7 +3655,9 @@
     "hasCss": true,
     "renderable": true,
     "sourceLines": 12,
-    "cssVarRefs": 0
+    "cssVarRefs": 0,
+    "docSlug": null,
+    "docPath": null
   },
   {
     "key": "compositions/Search Preview Popover",
@@ -3195,7 +3670,9 @@
     "hasCss": true,
     "renderable": true,
     "sourceLines": 12,
-    "cssVarRefs": 0
+    "cssVarRefs": 0,
+    "docSlug": null,
+    "docPath": null
   },
   {
     "key": "compositions/SearchCard",
@@ -3208,7 +3685,9 @@
     "hasCss": true,
     "renderable": true,
     "sourceLines": 20,
-    "cssVarRefs": 0
+    "cssVarRefs": 0,
+    "docSlug": null,
+    "docPath": null
   },
   {
     "key": "compositions/SearchPreviewPopover",
@@ -3221,7 +3700,9 @@
     "hasCss": true,
     "renderable": true,
     "sourceLines": 20,
-    "cssVarRefs": 0
+    "cssVarRefs": 0,
+    "docSlug": null,
+    "docPath": null
   },
   {
     "key": "compositions/Secondary Nav",
@@ -3234,7 +3715,9 @@
     "hasCss": true,
     "renderable": true,
     "sourceLines": 12,
-    "cssVarRefs": 0
+    "cssVarRefs": 20,
+    "docSlug": null,
+    "docPath": null
   },
   {
     "key": "compositions/SecondaryNavigationBar",
@@ -3247,7 +3730,9 @@
     "hasCss": true,
     "renderable": true,
     "sourceLines": 20,
-    "cssVarRefs": 0
+    "cssVarRefs": 0,
+    "docSlug": null,
+    "docPath": null
   },
   {
     "key": "compositions/Section",
@@ -3260,7 +3745,9 @@
     "hasCss": true,
     "renderable": true,
     "sourceLines": 12,
-    "cssVarRefs": 0
+    "cssVarRefs": 3,
+    "docSlug": null,
+    "docPath": null
   },
   {
     "key": "compositions/Select",
@@ -3273,7 +3760,9 @@
     "hasCss": true,
     "renderable": true,
     "sourceLines": 12,
-    "cssVarRefs": 0
+    "cssVarRefs": 0,
+    "docSlug": null,
+    "docPath": null
   },
   {
     "key": "compositions/ShadedRow",
@@ -3286,7 +3775,9 @@
     "hasCss": true,
     "renderable": true,
     "sourceLines": 20,
-    "cssVarRefs": 0
+    "cssVarRefs": 0,
+    "docSlug": null,
+    "docPath": null
   },
   {
     "key": "compositions/Skeleton loading",
@@ -3299,7 +3790,9 @@
     "hasCss": true,
     "renderable": true,
     "sourceLines": 12,
-    "cssVarRefs": 0
+    "cssVarRefs": 0,
+    "docSlug": null,
+    "docPath": null
   },
   {
     "key": "compositions/Slide show with hero",
@@ -3312,7 +3805,9 @@
     "hasCss": true,
     "renderable": true,
     "sourceLines": 12,
-    "cssVarRefs": 0
+    "cssVarRefs": 0,
+    "docSlug": null,
+    "docPath": null
   },
   {
     "key": "compositions/SlideShowWithHero",
@@ -3325,7 +3820,9 @@
     "hasCss": true,
     "renderable": true,
     "sourceLines": 20,
-    "cssVarRefs": 0
+    "cssVarRefs": 0,
+    "docSlug": null,
+    "docPath": null
   },
   {
     "key": "compositions/Sticker sheet ",
@@ -3338,7 +3835,9 @@
     "hasCss": true,
     "renderable": true,
     "sourceLines": 12,
-    "cssVarRefs": 0
+    "cssVarRefs": 0,
+    "docSlug": null,
+    "docPath": null
   },
   {
     "key": "compositions/TableOfContent",
@@ -3351,7 +3850,9 @@
     "hasCss": true,
     "renderable": true,
     "sourceLines": 20,
-    "cssVarRefs": 0
+    "cssVarRefs": 0,
+    "docSlug": null,
+    "docPath": null
   },
   {
     "key": "compositions/Tabs 🟢",
@@ -3364,7 +3865,9 @@
     "hasCss": true,
     "renderable": true,
     "sourceLines": 12,
-    "cssVarRefs": 1
+    "cssVarRefs": 1,
+    "docSlug": null,
+    "docPath": null
   },
   {
     "key": "compositions/Text area",
@@ -3377,7 +3880,9 @@
     "hasCss": true,
     "renderable": true,
     "sourceLines": 12,
-    "cssVarRefs": 0
+    "cssVarRefs": 0,
+    "docSlug": null,
+    "docPath": null
   },
   {
     "key": "compositions/Text field ",
@@ -3390,7 +3895,9 @@
     "hasCss": true,
     "renderable": true,
     "sourceLines": 12,
-    "cssVarRefs": 0
+    "cssVarRefs": 0,
+    "docSlug": null,
+    "docPath": null
   },
   {
     "key": "compositions/Tiles (WIP)",
@@ -3403,7 +3910,9 @@
     "hasCss": true,
     "renderable": true,
     "sourceLines": 12,
-    "cssVarRefs": 0
+    "cssVarRefs": 0,
+    "docSlug": null,
+    "docPath": null
   },
   {
     "key": "compositions/Tool tip 🟢",
@@ -3416,7 +3925,9 @@
     "hasCss": true,
     "renderable": true,
     "sourceLines": 12,
-    "cssVarRefs": 0
+    "cssVarRefs": 5,
+    "docSlug": null,
+    "docPath": null
   },
   {
     "key": "compositions/Tooltip",
@@ -3429,7 +3940,9 @@
     "hasCss": true,
     "renderable": true,
     "sourceLines": 20,
-    "cssVarRefs": 0
+    "cssVarRefs": 0,
+    "docSlug": null,
+    "docPath": null
   },
   {
     "key": "compositions/Top Banner 🟢",
@@ -3442,7 +3955,9 @@
     "hasCss": true,
     "renderable": true,
     "sourceLines": 12,
-    "cssVarRefs": 0
+    "cssVarRefs": 2,
+    "docSlug": null,
+    "docPath": null
   },
   {
     "key": "compositions/Typography",
@@ -3455,7 +3970,9 @@
     "hasCss": true,
     "renderable": true,
     "sourceLines": 12,
-    "cssVarRefs": 0
+    "cssVarRefs": 0,
+    "docSlug": null,
+    "docPath": null
   },
   {
     "key": "compositions/Vehicle Placeholder 🟠",
@@ -3468,7 +3985,9 @@
     "hasCss": true,
     "renderable": true,
     "sourceLines": 12,
-    "cssVarRefs": 0
+    "cssVarRefs": 0,
+    "docSlug": null,
+    "docPath": null
   },
   {
     "key": "compositions/Vertical Scroll 🟢",
@@ -3481,7 +4000,9 @@
     "hasCss": true,
     "renderable": true,
     "sourceLines": 12,
-    "cssVarRefs": 0
+    "cssVarRefs": 2,
+    "docSlug": null,
+    "docPath": null
   },
   {
     "key": "layouts/[Old",
@@ -3494,7 +4015,9 @@
     "hasCss": true,
     "renderable": true,
     "sourceLines": 12,
-    "cssVarRefs": 0
+    "cssVarRefs": 0,
+    "docSlug": null,
+    "docPath": null
   },
   {
     "key": "layouts/↳  Documentation template",
@@ -3507,7 +4030,9 @@
     "hasCss": true,
     "renderable": true,
     "sourceLines": 12,
-    "cssVarRefs": 0
+    "cssVarRefs": 0,
+    "docSlug": null,
+    "docPath": null
   },
   {
     "key": "layouts/↳ Values",
@@ -3520,7 +4045,9 @@
     "hasCss": true,
     "renderable": true,
     "sourceLines": 12,
-    "cssVarRefs": 0
+    "cssVarRefs": 0,
+    "docSlug": null,
+    "docPath": null
   },
   {
     "key": "layouts/❖ COMPONENTS",
@@ -3533,7 +4060,9 @@
     "hasCss": true,
     "renderable": true,
     "sourceLines": 12,
-    "cssVarRefs": 2
+    "cssVarRefs": 2,
+    "docSlug": null,
+    "docPath": null
   },
   {
     "key": "layouts/Accordion 🟢",
@@ -3546,7 +4075,9 @@
     "hasCss": true,
     "renderable": true,
     "sourceLines": 12,
-    "cssVarRefs": 0
+    "cssVarRefs": 0,
+    "docSlug": null,
+    "docPath": null
   },
   {
     "key": "layouts/AccordionGroup",
@@ -3559,7 +4090,9 @@
     "hasCss": true,
     "renderable": true,
     "sourceLines": 20,
-    "cssVarRefs": 0
+    "cssVarRefs": 0,
+    "docSlug": null,
+    "docPath": null
   },
   {
     "key": "layouts/Alert 🟢",
@@ -3572,7 +4105,9 @@
     "hasCss": true,
     "renderable": true,
     "sourceLines": 12,
-    "cssVarRefs": 0
+    "cssVarRefs": 38,
+    "docSlug": null,
+    "docPath": null
   },
   {
     "key": "layouts/AnimateInView",
@@ -3585,7 +4120,9 @@
     "hasCss": true,
     "renderable": true,
     "sourceLines": 20,
-    "cssVarRefs": 0
+    "cssVarRefs": 0,
+    "docSlug": null,
+    "docPath": null
   },
   {
     "key": "layouts/Autocomplete 🟢",
@@ -3598,7 +4135,9 @@
     "hasCss": true,
     "renderable": true,
     "sourceLines": 12,
-    "cssVarRefs": 0
+    "cssVarRefs": 0,
+    "docSlug": null,
+    "docPath": null
   },
   {
     "key": "layouts/Bar Graph 🟢",
@@ -3611,7 +4150,9 @@
     "hasCss": true,
     "renderable": true,
     "sourceLines": 12,
-    "cssVarRefs": 0
+    "cssVarRefs": 2,
+    "docSlug": null,
+    "docPath": null
   },
   {
     "key": "layouts/Box",
@@ -3624,7 +4165,9 @@
     "hasCss": true,
     "renderable": true,
     "sourceLines": 20,
-    "cssVarRefs": 0
+    "cssVarRefs": 0,
+    "docSlug": null,
+    "docPath": null
   },
   {
     "key": "layouts/Breadcrumbs, sticky nav, secondary nav (WIP)",
@@ -3637,7 +4180,9 @@
     "hasCss": true,
     "renderable": true,
     "sourceLines": 12,
-    "cssVarRefs": 0
+    "cssVarRefs": 20,
+    "docSlug": null,
+    "docPath": null
   },
   {
     "key": "layouts/Button  (docs change requred)🔴",
@@ -3650,7 +4195,9 @@
     "hasCss": true,
     "renderable": true,
     "sourceLines": 12,
-    "cssVarRefs": 0
+    "cssVarRefs": 0,
+    "docSlug": null,
+    "docPath": null
   },
   {
     "key": "layouts/Car Card",
@@ -3663,7 +4210,9 @@
     "hasCss": true,
     "renderable": true,
     "sourceLines": 12,
-    "cssVarRefs": 0
+    "cssVarRefs": 0,
+    "docSlug": null,
+    "docPath": null
   },
   {
     "key": "layouts/Card",
@@ -3676,7 +4225,9 @@
     "hasCss": true,
     "renderable": true,
     "sourceLines": 20,
-    "cssVarRefs": 1
+    "cssVarRefs": 1,
+    "docSlug": null,
+    "docPath": null
   },
   {
     "key": "layouts/Card table ",
@@ -3689,7 +4240,9 @@
     "hasCss": true,
     "renderable": true,
     "sourceLines": 12,
-    "cssVarRefs": 0
+    "cssVarRefs": 0,
+    "docSlug": null,
+    "docPath": null
   },
   {
     "key": "layouts/Card with header ",
@@ -3702,7 +4255,9 @@
     "hasCss": true,
     "renderable": true,
     "sourceLines": 12,
-    "cssVarRefs": 0
+    "cssVarRefs": 0,
+    "docSlug": null,
+    "docPath": null
   },
   {
     "key": "layouts/CardTable",
@@ -3715,7 +4270,9 @@
     "hasCss": true,
     "renderable": true,
     "sourceLines": 20,
-    "cssVarRefs": 0
+    "cssVarRefs": 0,
+    "docSlug": null,
+    "docPath": null
   },
   {
     "key": "layouts/Carousel",
@@ -3728,7 +4285,9 @@
     "hasCss": true,
     "renderable": true,
     "sourceLines": 20,
-    "cssVarRefs": 3
+    "cssVarRefs": 3,
+    "docSlug": null,
+    "docPath": null
   },
   {
     "key": "layouts/Carousel (copy from GX) Docu needs updating",
@@ -3741,7 +4300,9 @@
     "hasCss": true,
     "renderable": true,
     "sourceLines": 12,
-    "cssVarRefs": 3
+    "cssVarRefs": 3,
+    "docSlug": null,
+    "docPath": null
   },
   {
     "key": "layouts/Checkbox & Radio 🟢",
@@ -3754,7 +4315,9 @@
     "hasCss": true,
     "renderable": true,
     "sourceLines": 12,
-    "cssVarRefs": 0
+    "cssVarRefs": 20,
+    "docSlug": null,
+    "docPath": null
   },
   {
     "key": "layouts/Chip 🟠(DEV PRE-CHECKED)",
@@ -3767,7 +4330,9 @@
     "hasCss": true,
     "renderable": true,
     "sourceLines": 12,
-    "cssVarRefs": 0
+    "cssVarRefs": 39,
+    "docSlug": null,
+    "docPath": null
   },
   {
     "key": "layouts/Colour (Reference)",
@@ -3780,7 +4345,9 @@
     "hasCss": true,
     "renderable": true,
     "sourceLines": 12,
-    "cssVarRefs": 2
+    "cssVarRefs": 2,
+    "docSlug": null,
+    "docPath": null
   },
   {
     "key": "layouts/Container",
@@ -3793,7 +4360,9 @@
     "hasCss": true,
     "renderable": true,
     "sourceLines": 20,
-    "cssVarRefs": 5
+    "cssVarRefs": 5,
+    "docSlug": null,
+    "docPath": null
   },
   {
     "key": "layouts/Content layouts",
@@ -3806,7 +4375,9 @@
     "hasCss": true,
     "renderable": true,
     "sourceLines": 12,
-    "cssVarRefs": 7
+    "cssVarRefs": 7,
+    "docSlug": null,
+    "docPath": null
   },
   {
     "key": "layouts/ContentBlock",
@@ -3819,7 +4390,9 @@
     "hasCss": true,
     "renderable": true,
     "sourceLines": 20,
-    "cssVarRefs": 0
+    "cssVarRefs": 0,
+    "docSlug": null,
+    "docPath": null
   },
   {
     "key": "layouts/ContentBlockInnerContainer",
@@ -3832,7 +4405,9 @@
     "hasCss": true,
     "renderable": true,
     "sourceLines": 20,
-    "cssVarRefs": 0
+    "cssVarRefs": 0,
+    "docSlug": null,
+    "docPath": null
   },
   {
     "key": "layouts/Date Picker",
@@ -3845,7 +4420,9 @@
     "hasCss": true,
     "renderable": true,
     "sourceLines": 12,
-    "cssVarRefs": 0
+    "cssVarRefs": 0,
+    "docSlug": null,
+    "docPath": null
   },
   {
     "key": "layouts/Decorative Text, Decorative Car Card ",
@@ -3858,7 +4435,9 @@
     "hasCss": true,
     "renderable": true,
     "sourceLines": 12,
-    "cssVarRefs": 0
+    "cssVarRefs": 0,
+    "docSlug": null,
+    "docPath": null
   },
   {
     "key": "layouts/Disclaimer [Sitecore]",
@@ -3871,7 +4450,9 @@
     "hasCss": true,
     "renderable": true,
     "sourceLines": 12,
-    "cssVarRefs": 0
+    "cssVarRefs": 0,
+    "docSlug": null,
+    "docPath": null
   },
   {
     "key": "layouts/Discovery",
@@ -3884,7 +4465,9 @@
     "hasCss": true,
     "renderable": true,
     "sourceLines": 12,
-    "cssVarRefs": 0
+    "cssVarRefs": 0,
+    "docSlug": null,
+    "docPath": null
   },
   {
     "key": "layouts/Divider 🟢",
@@ -3897,7 +4480,9 @@
     "hasCss": true,
     "renderable": true,
     "sourceLines": 12,
-    "cssVarRefs": 0
+    "cssVarRefs": 0,
+    "docSlug": null,
+    "docPath": null
   },
   {
     "key": "layouts/Dot stack",
@@ -3910,7 +4495,9 @@
     "hasCss": true,
     "renderable": true,
     "sourceLines": 12,
-    "cssVarRefs": 0
+    "cssVarRefs": 3,
+    "docSlug": null,
+    "docPath": null
   },
   {
     "key": "layouts/Filter Slide",
@@ -3923,7 +4510,9 @@
     "hasCss": true,
     "renderable": true,
     "sourceLines": 12,
-    "cssVarRefs": 0
+    "cssVarRefs": 0,
+    "docSlug": null,
+    "docPath": null
   },
   {
     "key": "layouts/Focus Outline 🟢",
@@ -3936,7 +4525,9 @@
     "hasCss": true,
     "renderable": true,
     "sourceLines": 12,
-    "cssVarRefs": 0
+    "cssVarRefs": 1,
+    "docSlug": null,
+    "docPath": null
   },
   {
     "key": "layouts/FocusBlocker",
@@ -3949,7 +4540,9 @@
     "hasCss": true,
     "renderable": true,
     "sourceLines": 20,
-    "cssVarRefs": 0
+    "cssVarRefs": 0,
+    "docSlug": null,
+    "docPath": null
   },
   {
     "key": "layouts/Form Section",
@@ -3962,7 +4555,9 @@
     "hasCss": true,
     "renderable": true,
     "sourceLines": 12,
-    "cssVarRefs": 0
+    "cssVarRefs": 5,
+    "docSlug": null,
+    "docPath": null
   },
   {
     "key": "layouts/Form Typography (NO DOC) - under form section right now",
@@ -3975,7 +4570,9 @@
     "hasCss": true,
     "renderable": true,
     "sourceLines": 12,
-    "cssVarRefs": 0
+    "cssVarRefs": 0,
+    "docSlug": null,
+    "docPath": null
   },
   {
     "key": "layouts/FormSection",
@@ -3988,7 +4585,9 @@
     "hasCss": true,
     "renderable": true,
     "sourceLines": 20,
-    "cssVarRefs": 0
+    "cssVarRefs": 12,
+    "docSlug": null,
+    "docPath": null
   },
   {
     "key": "layouts/Generic Tile ",
@@ -4001,7 +4600,9 @@
     "hasCss": true,
     "renderable": true,
     "sourceLines": 12,
-    "cssVarRefs": 0
+    "cssVarRefs": 0,
+    "docSlug": null,
+    "docPath": null
   },
   {
     "key": "layouts/Global Footer, Footer",
@@ -4014,7 +4615,9 @@
     "hasCss": true,
     "renderable": true,
     "sourceLines": 12,
-    "cssVarRefs": 0
+    "cssVarRefs": 2,
+    "docSlug": null,
+    "docPath": null
   },
   {
     "key": "layouts/Global Menu (current components)",
@@ -4027,7 +4630,9 @@
     "hasCss": true,
     "renderable": true,
     "sourceLines": 12,
-    "cssVarRefs": 2
+    "cssVarRefs": 2,
+    "docSlug": null,
+    "docPath": null
   },
   {
     "key": "layouts/Global Menu (WIP)",
@@ -4040,7 +4645,9 @@
     "hasCss": true,
     "renderable": true,
     "sourceLines": 12,
-    "cssVarRefs": 0
+    "cssVarRefs": 0,
+    "docSlug": null,
+    "docPath": null
   },
   {
     "key": "layouts/Global Nav ",
@@ -4053,7 +4660,9 @@
     "hasCss": true,
     "renderable": true,
     "sourceLines": 12,
-    "cssVarRefs": 0
+    "cssVarRefs": 0,
+    "docSlug": null,
+    "docPath": null
   },
   {
     "key": "layouts/Graveyard",
@@ -4066,7 +4675,9 @@
     "hasCss": true,
     "renderable": true,
     "sourceLines": 12,
-    "cssVarRefs": 0
+    "cssVarRefs": 0,
+    "docSlug": null,
+    "docPath": null
   },
   {
     "key": "layouts/Grid",
@@ -4079,7 +4690,9 @@
     "hasCss": true,
     "renderable": true,
     "sourceLines": 20,
-    "cssVarRefs": 0
+    "cssVarRefs": 1,
+    "docSlug": null,
+    "docPath": null
   },
   {
     "key": "layouts/Grid (copy from GX)",
@@ -4092,7 +4705,9 @@
     "hasCss": true,
     "renderable": true,
     "sourceLines": 12,
-    "cssVarRefs": 0
+    "cssVarRefs": 1,
+    "docSlug": null,
+    "docPath": null
   },
   {
     "key": "layouts/Gx components",
@@ -4105,7 +4720,9 @@
     "hasCss": true,
     "renderable": true,
     "sourceLines": 12,
-    "cssVarRefs": 2
+    "cssVarRefs": 2,
+    "docSlug": null,
+    "docPath": null
   },
   {
     "key": "layouts/Heading and Text 🟢",
@@ -4118,7 +4735,9 @@
     "hasCss": true,
     "renderable": true,
     "sourceLines": 12,
-    "cssVarRefs": 1
+    "cssVarRefs": 1,
+    "docSlug": null,
+    "docPath": null
   },
   {
     "key": "layouts/Headless but not LK components",
@@ -4131,7 +4750,9 @@
     "hasCss": true,
     "renderable": true,
     "sourceLines": 12,
-    "cssVarRefs": 2
+    "cssVarRefs": 2,
+    "docSlug": null,
+    "docPath": null
   },
   {
     "key": "layouts/Hero",
@@ -4144,7 +4765,9 @@
     "hasCss": true,
     "renderable": true,
     "sourceLines": 12,
-    "cssVarRefs": 6
+    "cssVarRefs": 6,
+    "docSlug": null,
+    "docPath": null
   },
   {
     "key": "layouts/Horizontal Scroll Control (in dev) [don't need anymore]",
@@ -4157,7 +4780,9 @@
     "hasCss": true,
     "renderable": true,
     "sourceLines": 12,
-    "cssVarRefs": 0
+    "cssVarRefs": 0,
+    "docSlug": null,
+    "docPath": null
   },
   {
     "key": "layouts/Icon Button",
@@ -4170,7 +4795,9 @@
     "hasCss": true,
     "renderable": true,
     "sourceLines": 12,
-    "cssVarRefs": 0
+    "cssVarRefs": 0,
+    "docSlug": null,
+    "docPath": null
   },
   {
     "key": "layouts/Icon Link 🟢",
@@ -4183,7 +4810,9 @@
     "hasCss": true,
     "renderable": true,
     "sourceLines": 12,
-    "cssVarRefs": 1
+    "cssVarRefs": 1,
+    "docSlug": null,
+    "docPath": null
   },
   {
     "key": "layouts/Icons",
@@ -4196,7 +4825,9 @@
     "hasCss": true,
     "renderable": true,
     "sourceLines": 12,
-    "cssVarRefs": 0
+    "cssVarRefs": 0,
+    "docSlug": null,
+    "docPath": null
   },
   {
     "key": "layouts/Image 🟢",
@@ -4209,7 +4840,9 @@
     "hasCss": true,
     "renderable": true,
     "sourceLines": 12,
-    "cssVarRefs": 3
+    "cssVarRefs": 3,
+    "docSlug": null,
+    "docPath": null
   },
   {
     "key": "layouts/Item Switcher",
@@ -4222,7 +4855,9 @@
     "hasCss": true,
     "renderable": true,
     "sourceLines": 12,
-    "cssVarRefs": 0
+    "cssVarRefs": 0,
+    "docSlug": null,
+    "docPath": null
   },
   {
     "key": "layouts/Labels and Values 🟢",
@@ -4235,7 +4870,9 @@
     "hasCss": true,
     "renderable": true,
     "sourceLines": 12,
-    "cssVarRefs": 0
+    "cssVarRefs": 0,
+    "docSlug": null,
+    "docPath": null
   },
   {
     "key": "layouts/Layers",
@@ -4248,7 +4885,9 @@
     "hasCss": true,
     "renderable": true,
     "sourceLines": 20,
-    "cssVarRefs": 0
+    "cssVarRefs": 0,
+    "docSlug": null,
+    "docPath": null
   },
   {
     "key": "layouts/Layout (container and section) to delete",
@@ -4261,7 +4900,9 @@
     "hasCss": true,
     "renderable": true,
     "sourceLines": 12,
-    "cssVarRefs": 7
+    "cssVarRefs": 7,
+    "docSlug": null,
+    "docPath": null
   },
   {
     "key": "layouts/Layouts Content v2 test",
@@ -4274,7 +4915,9 @@
     "hasCss": true,
     "renderable": true,
     "sourceLines": 12,
-    "cssVarRefs": 7
+    "cssVarRefs": 7,
+    "docSlug": null,
+    "docPath": null
   },
   {
     "key": "layouts/Lexus Logos",
@@ -4287,7 +4930,9 @@
     "hasCss": true,
     "renderable": true,
     "sourceLines": 12,
-    "cssVarRefs": 0
+    "cssVarRefs": 0,
+    "docSlug": null,
+    "docPath": null
   },
   {
     "key": "layouts/Link, Link List",
@@ -4300,7 +4945,9 @@
     "hasCss": true,
     "renderable": true,
     "sourceLines": 12,
-    "cssVarRefs": 0
+    "cssVarRefs": 1,
+    "docSlug": null,
+    "docPath": null
   },
   {
     "key": "layouts/Loading Spinner ",
@@ -4313,7 +4960,9 @@
     "hasCss": true,
     "renderable": true,
     "sourceLines": 12,
-    "cssVarRefs": 0
+    "cssVarRefs": 0,
+    "docSlug": null,
+    "docPath": null
   },
   {
     "key": "layouts/Modal",
@@ -4326,7 +4975,9 @@
     "hasCss": true,
     "renderable": true,
     "sourceLines": 20,
-    "cssVarRefs": 0
+    "cssVarRefs": 0,
+    "docSlug": null,
+    "docPath": null
   },
   {
     "key": "layouts/Modal Sheet",
@@ -4339,7 +4990,9 @@
     "hasCss": true,
     "renderable": true,
     "sourceLines": 12,
-    "cssVarRefs": 0
+    "cssVarRefs": 4,
+    "docSlug": null,
+    "docPath": null
   },
   {
     "key": "layouts/ModalSheet",
@@ -4352,7 +5005,9 @@
     "hasCss": true,
     "renderable": true,
     "sourceLines": 20,
-    "cssVarRefs": 0
+    "cssVarRefs": 8,
+    "docSlug": null,
+    "docPath": null
   },
   {
     "key": "layouts/Oriented",
@@ -4365,7 +5020,9 @@
     "hasCss": true,
     "renderable": true,
     "sourceLines": 20,
-    "cssVarRefs": 0
+    "cssVarRefs": 0,
+    "docSlug": null,
+    "docPath": null
   },
   {
     "key": "layouts/Page Header 🟢",
@@ -4378,7 +5035,9 @@
     "hasCss": true,
     "renderable": true,
     "sourceLines": 12,
-    "cssVarRefs": 0
+    "cssVarRefs": 0,
+    "docSlug": null,
+    "docPath": null
   },
   {
     "key": "layouts/Popover",
@@ -4391,7 +5050,9 @@
     "hasCss": true,
     "renderable": true,
     "sourceLines": 20,
-    "cssVarRefs": 0
+    "cssVarRefs": 2,
+    "docSlug": null,
+    "docPath": null
   },
   {
     "key": "layouts/Popover (slot is here too)",
@@ -4404,7 +5065,9 @@
     "hasCss": true,
     "renderable": true,
     "sourceLines": 12,
-    "cssVarRefs": 0
+    "cssVarRefs": 1,
+    "docSlug": null,
+    "docPath": null
   },
   {
     "key": "layouts/PrimaryNavContainer",
@@ -4417,7 +5080,9 @@
     "hasCss": true,
     "renderable": true,
     "sourceLines": 20,
-    "cssVarRefs": 0
+    "cssVarRefs": 2,
+    "docSlug": null,
+    "docPath": null
   },
   {
     "key": "layouts/Progress bar",
@@ -4430,7 +5095,9 @@
     "hasCss": true,
     "renderable": true,
     "sourceLines": 12,
-    "cssVarRefs": 0
+    "cssVarRefs": 2,
+    "docSlug": null,
+    "docPath": null
   },
   {
     "key": "layouts/Progress Stepper 🟢",
@@ -4443,7 +5110,9 @@
     "hasCss": true,
     "renderable": true,
     "sourceLines": 12,
-    "cssVarRefs": 0
+    "cssVarRefs": 1,
+    "docSlug": null,
+    "docPath": null
   },
   {
     "key": "layouts/Row, cell, multirow, container",
@@ -4456,7 +5125,9 @@
     "hasCss": true,
     "renderable": true,
     "sourceLines": 12,
-    "cssVarRefs": 0
+    "cssVarRefs": 5,
+    "docSlug": null,
+    "docPath": null
   },
   {
     "key": "layouts/Scrollable Container 🟠 (Design input required)",
@@ -4469,7 +5140,9 @@
     "hasCss": true,
     "renderable": true,
     "sourceLines": 12,
-    "cssVarRefs": 0
+    "cssVarRefs": 12,
+    "docSlug": null,
+    "docPath": null
   },
   {
     "key": "layouts/Search card",
@@ -4482,7 +5155,9 @@
     "hasCss": true,
     "renderable": true,
     "sourceLines": 12,
-    "cssVarRefs": 0
+    "cssVarRefs": 0,
+    "docSlug": null,
+    "docPath": null
   },
   {
     "key": "layouts/Search Preview Popover",
@@ -4495,7 +5170,9 @@
     "hasCss": true,
     "renderable": true,
     "sourceLines": 12,
-    "cssVarRefs": 0
+    "cssVarRefs": 0,
+    "docSlug": null,
+    "docPath": null
   },
   {
     "key": "layouts/Secondary Nav",
@@ -4508,7 +5185,9 @@
     "hasCss": true,
     "renderable": true,
     "sourceLines": 12,
-    "cssVarRefs": 0
+    "cssVarRefs": 20,
+    "docSlug": null,
+    "docPath": null
   },
   {
     "key": "layouts/Section",
@@ -4521,7 +5200,9 @@
     "hasCss": true,
     "renderable": true,
     "sourceLines": 12,
-    "cssVarRefs": 0
+    "cssVarRefs": 3,
+    "docSlug": null,
+    "docPath": null
   },
   {
     "key": "layouts/Select",
@@ -4534,7 +5215,9 @@
     "hasCss": true,
     "renderable": true,
     "sourceLines": 12,
-    "cssVarRefs": 0
+    "cssVarRefs": 0,
+    "docSlug": null,
+    "docPath": null
   },
   {
     "key": "layouts/Skeleton loading",
@@ -4547,7 +5230,9 @@
     "hasCss": true,
     "renderable": true,
     "sourceLines": 12,
-    "cssVarRefs": 0
+    "cssVarRefs": 0,
+    "docSlug": null,
+    "docPath": null
   },
   {
     "key": "layouts/Slide show with hero",
@@ -4560,7 +5245,9 @@
     "hasCss": true,
     "renderable": true,
     "sourceLines": 12,
-    "cssVarRefs": 0
+    "cssVarRefs": 0,
+    "docSlug": null,
+    "docPath": null
   },
   {
     "key": "layouts/SlideShow",
@@ -4573,7 +5260,9 @@
     "hasCss": true,
     "renderable": true,
     "sourceLines": 20,
-    "cssVarRefs": 0
+    "cssVarRefs": 0,
+    "docSlug": null,
+    "docPath": null
   },
   {
     "key": "layouts/Stack",
@@ -4586,7 +5275,9 @@
     "hasCss": true,
     "renderable": true,
     "sourceLines": 20,
-    "cssVarRefs": 0
+    "cssVarRefs": 0,
+    "docSlug": null,
+    "docPath": null
   },
   {
     "key": "layouts/Sticker sheet ",
@@ -4599,7 +5290,9 @@
     "hasCss": true,
     "renderable": true,
     "sourceLines": 12,
-    "cssVarRefs": 0
+    "cssVarRefs": 0,
+    "docSlug": null,
+    "docPath": null
   },
   {
     "key": "layouts/Tab",
@@ -4612,7 +5305,9 @@
     "hasCss": true,
     "renderable": true,
     "sourceLines": 20,
-    "cssVarRefs": 1
+    "cssVarRefs": 1,
+    "docSlug": null,
+    "docPath": null
   },
   {
     "key": "layouts/Tabs",
@@ -4625,7 +5320,9 @@
     "hasCss": true,
     "renderable": true,
     "sourceLines": 20,
-    "cssVarRefs": 1
+    "cssVarRefs": 1,
+    "docSlug": null,
+    "docPath": null
   },
   {
     "key": "layouts/Tabs 🟢",
@@ -4638,7 +5335,9 @@
     "hasCss": true,
     "renderable": true,
     "sourceLines": 12,
-    "cssVarRefs": 1
+    "cssVarRefs": 1,
+    "docSlug": null,
+    "docPath": null
   },
   {
     "key": "layouts/Text area",
@@ -4651,7 +5350,9 @@
     "hasCss": true,
     "renderable": true,
     "sourceLines": 12,
-    "cssVarRefs": 0
+    "cssVarRefs": 0,
+    "docSlug": null,
+    "docPath": null
   },
   {
     "key": "layouts/Text field ",
@@ -4664,7 +5365,9 @@
     "hasCss": true,
     "renderable": true,
     "sourceLines": 12,
-    "cssVarRefs": 0
+    "cssVarRefs": 0,
+    "docSlug": null,
+    "docPath": null
   },
   {
     "key": "layouts/Tiles (WIP)",
@@ -4677,7 +5380,9 @@
     "hasCss": true,
     "renderable": true,
     "sourceLines": 12,
-    "cssVarRefs": 0
+    "cssVarRefs": 0,
+    "docSlug": null,
+    "docPath": null
   },
   {
     "key": "layouts/Tool tip 🟢",
@@ -4690,7 +5395,9 @@
     "hasCss": true,
     "renderable": true,
     "sourceLines": 12,
-    "cssVarRefs": 0
+    "cssVarRefs": 5,
+    "docSlug": null,
+    "docPath": null
   },
   {
     "key": "layouts/Top Banner 🟢",
@@ -4703,7 +5410,9 @@
     "hasCss": true,
     "renderable": true,
     "sourceLines": 12,
-    "cssVarRefs": 0
+    "cssVarRefs": 2,
+    "docSlug": null,
+    "docPath": null
   },
   {
     "key": "layouts/Typography",
@@ -4716,7 +5425,9 @@
     "hasCss": true,
     "renderable": true,
     "sourceLines": 12,
-    "cssVarRefs": 0
+    "cssVarRefs": 0,
+    "docSlug": null,
+    "docPath": null
   },
   {
     "key": "layouts/TypographyGroup",
@@ -4729,7 +5440,9 @@
     "hasCss": true,
     "renderable": true,
     "sourceLines": 20,
-    "cssVarRefs": 0
+    "cssVarRefs": 0,
+    "docSlug": null,
+    "docPath": null
   },
   {
     "key": "layouts/Vehicle Placeholder 🟠",
@@ -4742,7 +5455,9 @@
     "hasCss": true,
     "renderable": true,
     "sourceLines": 12,
-    "cssVarRefs": 0
+    "cssVarRefs": 0,
+    "docSlug": null,
+    "docPath": null
   },
   {
     "key": "layouts/Vertical Scroll 🟢",
@@ -4755,7 +5470,9 @@
     "hasCss": true,
     "renderable": true,
     "sourceLines": 12,
-    "cssVarRefs": 0
+    "cssVarRefs": 2,
+    "docSlug": null,
+    "docPath": null
   },
   {
     "key": "layouts/VerticalScroll",
@@ -4768,6 +5485,8 @@
     "hasCss": true,
     "renderable": true,
     "sourceLines": 20,
-    "cssVarRefs": 0
+    "cssVarRefs": 3,
+    "docSlug": null,
+    "docPath": null
   }
 ]

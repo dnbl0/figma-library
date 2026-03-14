@@ -1,0 +1,64 @@
+{
+  "siteName": "IE Design Systems",
+  "defaultBrand": "tmca",
+  "defaultSystemByBrand": {
+    "tmca": "lexus"
+  },
+  "brands": [
+    {
+      "id": "tmca",
+      "label": "TMCA",
+      "status": "active",
+      "logo": "tmca",
+      "systems": [
+        {
+          "id": "lexus",
+          "label": "Lexus",
+          "status": "active",
+          "logo": "lexus",
+          "tokenSource": "data/tokens.json",
+          "styleSources": [
+            "styles/styles.css",
+            "styles/lexus-styles.css"
+          ]
+        },
+        {
+          "id": "toyota",
+          "label": "Toyota",
+          "status": "active",
+          "logo": "toyota",
+          "tokenSource": "data/tokens.json",
+          "styleSources": [
+            "https://www.toyota.com.au/bundles/toyota/mainsite/css?v=2LUZk4_GRDJ4GlmjpPMxIJC3v3na2Fl6VB-E-yIhWQs1"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bupa",
+      "label": "Bupa",
+      "status": "coming_soon",
+      "systems": []
+    },
+    {
+      "id": "dulux",
+      "label": "Dulux",
+      "status": "coming_soon",
+      "systems": []
+    },
+    {
+      "id": "ie",
+      "label": "IE",
+      "status": "coming_soon",
+      "systems": []
+    }
+  ],
+  "sections": [
+    "getting-started",
+    "foundations",
+    "components",
+    "layouts",
+    "compositions",
+    "resources-tools"
+  ]
+}

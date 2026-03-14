@@ -1,0 +1,11 @@
+{
+  "label": "Component reference",
+  "collapsed": true,
+  "collapsible": true,
+  "link": {
+    "type": "generated-index",
+    "title": "Component reference",
+    "description": "One page per component with preview and implementation metadata.",
+    "slug": "/components/reference"
+  }
+}

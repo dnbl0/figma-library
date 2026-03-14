@@ -11,7 +11,9 @@ const sourceGroups = [
 ];
 
 const outputDir = path.join(siteRoot, 'src', 'generated', 'design-system');
+const componentDocsDir = path.join(siteRoot, 'docs', 'components', 'catalog');
 const tokensJsonPath = path.join(repoRoot, 'data', 'tokens.json');
+const brandsManifestPath = path.join(repoRoot, 'data', 'brands.manifest.json');
 
 function ensureDir(dir) {
   fs.mkdirSync(dir, {recursive: true});
@@ -35,6 +37,16 @@ function toPosix(p) {
 
 function safeKey(group, name) {
   return `${group}/${name}`;
+}
+
+function slugifyName(name) {
+  return name
+    .toLowerCase()
+    .normalize('NFKD')
+    .replace(/[\u0300-\u036f]/g, '')
+    .replace(/[^a-z0-9]+/g, '-')
+    .replace(/^-+|-+$/g, '')
+    .replace(/-{2,}/g, '-') || 'item';
 }
 
 function collectComponents() {
@@ -76,6 +88,24 @@ function collectComponents() {
   }
 
   records.sort((a, b) => a.group.localeCompare(b.group) || a.name.localeCompare(b.name));
+
+  const componentSlugCounts = new Map();
+  for (const record of records) {
+    if (record.group !== 'components') {
+      record.docSlug = null;
+      record.docPath = null;
+      continue;
+    }
+
+    const baseSlug = slugifyName(record.name);
+    const next = (componentSlugCounts.get(baseSlug) || 0) + 1;
+    componentSlugCounts.set(baseSlug, next);
+    const docSlug = next === 1 ? baseSlug : `${baseSlug}-${next}`;
+
+    record.docSlug = docSlug;
+    record.docPath = `/docs/components/${docSlug}`;
+  }
+
   return records;
 }
 
@@ -135,15 +165,8 @@ function writeRenderableRegistry(components) {
   lines.push('export const renderables: RenderableRegistry = {');
 
   for (const c of renderables) {
-    const cssImportPath = c.cssPath ? `../../../../${c.cssPath}` : null;
     lines.push(`  ${JSON.stringify(c.key)}: (() => {`);
-    if (cssImportPath) {
-      lines.push(`    const cssModule = require(${JSON.stringify(cssImportPath)});`);
-      lines.push('    const styles = cssModule?.default ?? cssModule ?? {};');
-      lines.push("    const rootClass = typeof styles.root === 'string' ? styles.root : ''; ");
-    } else {
-      lines.push('    const rootClass = "";');
-    }
+    lines.push('    const rootClass = "";');
     lines.push(`    const label = ${JSON.stringify(c.name)};`);
     lines.push('    const Preview: ComponentType<any> = ({children, ...props}) => React.createElement(');
     lines.push("      'div',");
@@ -160,15 +183,73 @@ function writeRenderableRegistry(components) {
   fs.writeFileSync(path.join(outputDir, 'renderables.tsx'), lines.join('\n'));
 }
 
+function writeComponentDocs(components) {
+  ensureDir(componentDocsDir);
+
+  for (const entry of fs.readdirSync(componentDocsDir, {withFileTypes: true})) {
+    if (entry.isFile() && entry.name.endsWith('.mdx')) {
+      fs.unlinkSync(path.join(componentDocsDir, entry.name));
+    }
+  }
+
+  const categoryMeta = {
+    label: 'Component reference',
+    collapsed: true,
+    collapsible: true,
+    link: {
+      type: 'generated-index',
+      title: 'Component reference',
+      description: 'One page per component with preview and implementation metadata.',
+      slug: '/components/reference',
+    },
+  };
+
+  fs.writeFileSync(path.join(componentDocsDir, '_category_.json'), JSON.stringify(categoryMeta, null, 2));
+
+  const componentItems = components
+    .filter((c) => c.group === 'components' && c.docSlug)
+    .sort((a, b) => a.name.localeCompare(b.name));
+
+  for (const c of componentItems) {
+    const frontmatter = [
+      '---',
+      `title: ${JSON.stringify(c.name)}`,
+      `slug: ${JSON.stringify(`/components/${c.docSlug}`)}`,
+      '---',
+      '',
+    ];
+
+    const body = [
+      "import {ComponentDocPage} from '@site/src/components/ComponentDocPage';",
+      '',
+      `<ComponentDocPage componentKey={${JSON.stringify(c.key)}} />`,
+      '',
+    ];
+
+    fs.writeFileSync(path.join(componentDocsDir, `${c.docSlug}.mdx`), [...frontmatter, ...body].join('\n'));
+  }
+}
+
 function main() {
   ensureDir(outputDir);
 
   const components = collectComponents();
   const tokens = collectTokens();
+  const brandsManifest = fs.existsSync(brandsManifestPath)
+    ? JSON.parse(readText(brandsManifestPath))
+    : {
+        siteName: 'IE Design Systems',
+        defaultBrand: 'tmca',
+        defaultSystemByBrand: {tmca: 'lexus'},
+        brands: [],
+        sections: [],
+      };
 
   fs.writeFileSync(path.join(outputDir, 'components.json'), JSON.stringify(components, null, 2));
   fs.writeFileSync(path.join(outputDir, 'tokens.json'), JSON.stringify(tokens, null, 2));
+  fs.writeFileSync(path.join(outputDir, 'brands.manifest.json'), JSON.stringify(brandsManifest, null, 2));
   writeRenderableRegistry(components);
+  writeComponentDocs(components);
 
   const summary = {
     generatedAt: new Date().toISOString(),

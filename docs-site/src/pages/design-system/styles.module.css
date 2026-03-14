@@ -46,6 +46,11 @@
   color: var(--ifm-color-emphasis-700);
 }
 
+.linkRow {
+  margin-top: 0.45rem;
+  font-size: 0.9rem;
+}
+
 .preview {
   margin-top: 0.75rem;
   border: 1px dashed var(--ifm-color-emphasis-300);

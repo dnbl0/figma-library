@@ -5,7 +5,7 @@ import type * as Preset from '@docusaurus/preset-classic';
 // This runs in Node.js - Don't use client-side code here (browser APIs, JSX...)
 
 const config: Config = {
-  title: 'Figma Library Design System',
+  title: 'IE Design Systems',
   tagline: 'Components, compositions, layouts and tokens in one place',
   favicon: 'img/favicon.ico',
 
@@ -69,20 +69,21 @@ const config: Config = {
       respectPrefersColorScheme: true,
     },
     navbar: {
-      title: 'Design System',
+      title: 'IE Design Systems',
       logo: {
         alt: 'Design System Logo',
         src: 'img/logo.svg',
       },
       items: [
-        {
-          type: 'docSidebar',
-          sidebarId: 'tutorialSidebar',
-          position: 'left',
-          label: 'Docs',
-        },
-        {to: '/design-system/components', label: 'Components', position: 'left'},
-        {to: '/design-system/tokens', label: 'Tokens', position: 'left'},
+        {to: '/brands', label: 'Brands', position: 'left'},
+        {to: '/tmca/lexus', label: 'TMCA · Lexus', position: 'left'},
+        {to: '/tmca/toyota', label: 'TMCA · Toyota', position: 'left'},
+        {to: '/docs/getting-started/value-of-a-design-system', label: 'Getting Started', position: 'left'},
+        {to: '/docs/foundations', label: 'Foundations', position: 'left'},
+        {to: '/docs/components', label: 'Components', position: 'left'},
+        {to: '/docs/layouts', label: 'Layouts', position: 'left'},
+        {to: '/docs/compositions', label: 'Compositions', position: 'left'},
+        {to: '/docs/resources-tools', label: 'Resources & Tools', position: 'left'},
         {
           href: 'https://github.com/',
           label: 'GitHub',
@@ -101,12 +102,16 @@ const config: Config = {
               to: '/docs/intro',
             },
             {
-              label: 'Components',
-              to: '/design-system/components',
+              label: 'Getting Started',
+              to: '/docs/getting-started/value-of-a-design-system',
             },
             {
-              label: 'Tokens',
-              to: '/design-system/tokens',
+              label: 'Foundations',
+              to: '/docs/foundations',
+            },
+            {
+              label: 'Brands',
+              to: '/brands',
             },
           ],
         },

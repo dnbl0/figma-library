@@ -1,5 +1,6 @@
 import React from 'react';
 import Layout from '@theme/Layout';
+import Link from '@docusaurus/Link';
 import clsx from 'clsx';
 import components from '@site/src/generated/design-system/components.json';
 import summary from '@site/src/generated/design-system/summary.json';
@@ -18,6 +19,8 @@ type ComponentRecord = {
   renderable: boolean;
   sourceLines: number;
   cssVarRefs: number;
+  docSlug: string | null;
+  docPath: string | null;
 };
 
 function PreviewCard({item}: {item: ComponentRecord}) {
@@ -34,6 +37,11 @@ function PreviewCard({item}: {item: ComponentRecord}) {
       <div className={styles.meta}>Group: {item.group}</div>
       <div className={styles.meta}>Path: <code>{item.dirPath}</code></div>
       <div className={styles.meta}>TSX lines: {item.sourceLines} · CSS var refs: {item.cssVarRefs}</div>
+      {item.docPath ? (
+        <div className={styles.linkRow}>
+          <Link to={item.docPath}>Open component page</Link>
+        </div>
+      ) : null}
 
       <div className={styles.preview}>
         {Renderable ? (

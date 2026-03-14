@@ -1,0 +1,51 @@
+import React from 'react';
+import Link from '@docusaurus/Link';
+import Layout from '@theme/Layout';
+import styles from '../styles.module.css';
+
+export default function TmcaToyotaPage(): React.ReactElement {
+  return (
+    <Layout title="TMCA · Toyota" description="TMCA Toyota design system context.">
+      <main className="container margin-vert--lg">
+        <h1>TMCA · Toyota</h1>
+        <p className={styles.wordmark}>TOYOTA</p>
+        <p>Toyota is active. Shared components and layouts are reused with Toyota brand styling applied by tokens.</p>
+
+        <section className={styles.cardGrid}>
+          <article className={styles.surfaceCard}>
+            <h2>Workflows</h2>
+            <div className={styles.actions}>
+              <Link className="button button--primary button--sm" to="/docs/components">
+                Component docs
+              </Link>
+              <Link className="button button--secondary button--sm" to="/design-system/components">
+                Visual catalog
+              </Link>
+              <Link className="button button--secondary button--sm" to="/docs/resources-tools/figma-ui-kits">
+                Figma UI kits
+              </Link>
+            </div>
+          </article>
+
+          <article className={styles.surfaceCard}>
+            <h2>Documentation paths</h2>
+            <ul>
+              <li><Link to="/docs/foundations">Foundations</Link></li>
+              <li><Link to="/docs/components">Components</Link></li>
+              <li><Link to="/docs/layouts">Layouts</Link></li>
+              <li><Link to="/docs/compositions">Compositions</Link></li>
+            </ul>
+          </article>
+
+          <article className={styles.surfaceCard}>
+            <h2>Contribute improvements</h2>
+            <p>Have a new component or iteration idea? Propose it through the governance flow.</p>
+            <Link className="button button--outline button--primary button--sm" to="/docs/getting-started/propose-a-change">
+              Propose a change
+            </Link>
+          </article>
+        </section>
+      </main>
+    </Layout>
+  );
+}
